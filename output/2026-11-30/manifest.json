@@ -1,0 +1,69 @@
+{
+  "week": "2026-11-30",
+  "baseUrl": "https://properwhiteboy.github.io/Rep-carousel/",
+  "posts": [
+    {
+      "day": "MON",
+      "date": "2026-11-30",
+      "slug": "biceps-tier-list",
+      "folder": "output/2026-11-30/mon-biceps-tier-list/",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/mon-biceps-tier-list/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/mon-biceps-tier-list/reel-01.png"
+        },
+        {
+          "n": 2,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/mon-biceps-tier-list/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/mon-biceps-tier-list/reel-02.png"
+        },
+        {
+          "n": 3,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/mon-biceps-tier-list/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/mon-biceps-tier-list/reel-03.png"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/mon-biceps-tier-list/video.mp4",
+      "videoSeconds": 7.5,
+      "warnings": [
+        "Slide 3 [cta]: no image for Product / REP image (left blank)."
+      ]
+    },
+    {
+      "day": "WED",
+      "date": "2026-12-02",
+      "slug": "preacher-curl-tips",
+      "folder": "output/2026-11-30/wed-preacher-curl-tips/",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/wed-preacher-curl-tips/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/wed-preacher-curl-tips/reel-01.png"
+        },
+        {
+          "n": 2,
+          "type": "tip",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/wed-preacher-curl-tips/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/wed-preacher-curl-tips/reel-02.png"
+        },
+        {
+          "n": 3,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/wed-preacher-curl-tips/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/wed-preacher-curl-tips/reel-03.png"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/wed-preacher-curl-tips/video.mp4",
+      "videoSeconds": 7.5,
+      "warnings": [
+        "Slide 3 [cta]: no image for Product / REP image (left blank)."
+      ]
+    }
+  ],
+  "skipped": []
+}
