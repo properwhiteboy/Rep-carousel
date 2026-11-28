@@ -1,37 +1,222 @@
 === MON | biceps-tier-list ===
 [cover]
-title: Biceps exercises
-accent: **tier list**
-sub: ranked for growth, not ego
-image: barbell-curl
+title: Your **barbell curl** is a B-tier biceps exercise
+accent: Biceps ranked
+sub: (here's what beat it)
+image: biceps-cover
+---
+[explainer]
+label: How I ranked them
+headline: Stretch + stability = **growth**
+body: Curls that load your biceps with your arm straight, and keep your body still, build more. Swinging the weight up builds ego.
+corner: right
+image: incline-db-curl
+---
+[tiergroup]
+letter: C
+- 21s: impossible to track progress
+- Drag curl: skips the stretch
+- Reverse curl: trains forearms more than biceps
+image: twenty-ones, drag-curl, reverse-curl
+---
+[tiergroup]
+letter: B
+- Barbell curl: easy to swing, light at the bottom
+- Standing DB curl: solid, but easy when arms straight
+- Spider curl: great squeeze, no stretch
+image: barbell-curl, standing-db-curl, spider-curl
+---
+[tiergroup]
+letter: A
+- Incline DB curl: long head fully stretched
+- Hammer curl: brachialis work for thicker arms
+- Cable curl: tension the whole rep
+image: incline-db-curl, hammer-curl, cable-curl
 ---
 [tiergroup]
 letter: S
-items:
-- Barbell Curl: Easy to load heavy and progress every week
-- Preacher Curl: Big stretch, no cheating with your back
-image: barbell-curl, preacher-curl
+- Preacher curl: heavy stretch, zero cheating
+- Bayesian cable curl: hardest right at the stretch
+image: preacher-curl, bayesian-curl
 ---
 [cta]
-headline: Want the full **arm plan**?
-body: Every exercise, sets and reps.
-action: Comment "ARMS" and I'll DM you the link
+headline: Pick **2**. Not 11.
+body: One S tier, one A tier. 2 hard sets each, 6-10 reps, twice a week. Simple wins.
+action: Save this for arm day
+image: rep-thumbs-up
 
-=== WED | preacher-curl-tips ===
+=== TUE | push-day ===
 [cover]
-title: 3 preacher curl
-accent: **mistakes**
-sub: fix these for bigger arms
-image: preacher-curl
+title: Stopped growing? Fix your **push day**
+accent: Push day
+sub: (exactly how to program it)
+fit: contain
+image: push-day-cover
+---
+[explainer]
+label: The problem
+headline: 7 exercises. **21 sets.** Same chest.
+body: Past a point, extra sets mostly add fatigue. If the weight isn't going up, more sets won't save you.
+corner: left
+image: push-day-clipboard
+---
+[reference]
+headline: REP's **Push Day**
+number: 10 sets
+breakdown: Pec deck 2 x 6-10 | Incline DB press 2 x 6-10 | Machine shoulder press 2 x 6-10 | Cable lateral raise 2 x 6-10 | Overhead cable triceps extension 2 x 6-10
+labels: Every set: 0-1 reps left | Rest 2-3 min
 ---
 [tip]
-number: 1
-headline: Go all the way down
-bullets:
-- The **bottom stretch** is where the growth is
-- Stop 1–2 cm before your elbows lock
-image: preacher-curl
+headline: How to **progress**
+- Start with a weight you can do 6-10 reps with
+- Hit 10 reps on both sets? Add weight next time
+- Drop back to 6-8 reps and build up again
+- Same exercises for 8 weeks. Write every set down
+---
+[explainer]
+label: How often
+headline: Run it **twice** a week
+body: Push, pull, legs, repeat. Every muscle gets hit 2x a week. Once a week chest day is outdated.
+corner: right
+image: rep-pointing
 ---
 [cta]
-headline: Save this for **arm day**
-action: Follow @repexplains for more
+headline: Only have **4 days**?
+body: REP's Simple Split is a free 4-day upper/lower program. Same rules, every day written out.
+action: Comment "SPLIT"
+image: rep-thumbs-up
+
+=== WED | triceps-quiz ===
+[cover]
+title: Which builds more **triceps**? | Comment your answer
+accent: Quiz
+sub: (answer on slide 5)
+image: triceps-quiz-cover
+---
+[explainer]
+label: Option A
+headline: Overhead cable **extension**
+body: Arms overhead. Your triceps long head gets stretched at the bottom of every rep.
+corner: left
+image: overhead-extension
+---
+[explainer]
+label: Option B
+headline: Triceps **pushdown**
+body: Arms by your sides. Easy to go heavy, easy to feel.
+corner: right
+image: rope-pushdown
+---
+[explainer]
+label: Lock it in
+headline: **A** or **B**?
+body: Comment your answer before you swipe. No cheating.
+corner: center
+image: rep-pointing
+---
+[explainer]
+label: The answer
+headline: **Overhead** wins
+body: In a 12-week study (Maeo et al., 2023), overhead extensions built about 40% more triceps than pushdowns. The long head grew the most.
+corner: right
+image: overhead-extension
+---
+[explainer]
+label: So drop pushdowns?
+headline: Keep them. Just pick **overhead** first.
+body: Pushdowns still build triceps. If you only do one, go overhead. 2 hard sets, 6-10 reps. Simple wins.
+corner: left
+image: rope-pushdown
+---
+[cta]
+headline: Triceps **ranked** next week
+body: Every triceps exercise, C to S tier.
+action: Follow @repexplains
+image: rep-thumbs-up
+
+=== THU | preworkout-ranked ===
+[cover]
+title: You're paying for the wrong **pre-workout** ingredients
+accent: Supplements ranked
+sub: (only one is S tier)
+image: preworkout-cover
+---
+[explainer]
+label: Real talk
+headline: Ignore the **flavor**. Read the back.
+body: Every tub looks the same on the front. The doses on the label decide if it does anything.
+corner: right
+image: preworkout-tub-toss
+---
+[tiergroup]
+letter: C
+- Arginine: citrulline raises arginine better
+- BCAAs: pointless if you eat enough protein
+- Proprietary blend: hides every dose from you
+---
+[tiergroup]
+letter: B
+- Citrulline malate: small boost at 6-8 g
+- Beta-alanine: harmless tingles, helps longer efforts
+- L-theanine: takes the edge off caffeine
+---
+[tiergroup]
+letter: A
+- Creatine: works, but daily at 3-5 g
+---
+[tiergroup]
+letter: S
+- Caffeine: most proven performance boost there is
+---
+[reference]
+headline: How much **caffeine**?
+number: 3 mg/kg
+breakdown: About 225 mg for a 165 lb lifter
+labels: Max 400 mg a day (FDA, healthy adults) | Count coffee and energy drinks too | Stop 6+ hours before bed
+---
+[cta]
+headline: Simple wins.
+body: Caffeine for the workout, 3-5 g creatine every day. Everything else is a small extra.
+action: Save this before your next tub
+image: rep-thumbs-up
+
+=== FRI | bigger-arms-8-weeks ===
+[cover]
+title: Make your **arms** look bigger in 8 weeks
+accent: Arm day
+sub: (no 20 sets of curls)
+image: arms-cover
+---
+[explainer]
+label: Step 1
+headline: Train **triceps** like you mean it
+body: Triceps make up most of your upper arm. Curls alone won't fill out a sleeve.
+corner: left
+image: overhead-extension
+---
+[explainer]
+label: Step 2
+headline: 2 hard sets, **not 20**
+body: Preacher curl and overhead extension. 2 sets each, 6-10 reps, 0-1 left in the tank. Twice a week.
+corner: right
+image: preacher-curl
+---
+[explainer]
+label: Step 3
+headline: Get **stronger** every week
+body: Hit 10 reps on both sets, add weight. Write down every set so you know.
+corner: left
+image: rep-pointing
+---
+[explainer]
+label: Step 4
+headline: Don't touch it for **8 weeks**
+body: Same exercises, same order. Switch every week and you can't tell what's working.
+corner: right
+image: rep-pointing
+---
+[cta]
+headline: Real growth. **Simple wins.**
+body: It won't be a glow-up video. It'll be real, and your log will prove it.
+action: Save this and start Monday
+image: rep-thumbs-up
