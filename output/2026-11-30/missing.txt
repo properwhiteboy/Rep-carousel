@@ -1,0 +1,7 @@
+Posts skipped because these images are not in library/ (add them as kebab-case .png files and push again):
+
+MON | biceps-tier-list: library/biceps-cover.png, library/incline-db-curl.png, library/twenty-ones.png, library/rep-thumbs-up.png
+TUE | push-day: library/push-day-cover.png, library/push-day-clipboard.png, library/rep-pointing.png, library/rep-thumbs-up.png
+WED | triceps-quiz: library/triceps-quiz-cover.png, library/overhead-extension.png, library/rope-pushdown.png, library/rep-pointing.png, library/rep-thumbs-up.png
+THU | preworkout-ranked: library/preworkout-cover.png, library/preworkout-tub-toss.png, library/rep-thumbs-up.png
+FRI | bigger-arms-8-weeks: library/arms-cover.png, library/overhead-extension.png, library/rep-pointing.png, library/rep-thumbs-up.png
