@@ -1,0 +1,37 @@
+=== MON | biceps-tier-list ===
+[cover]
+title: Biceps exercises
+accent: **tier list**
+sub: ranked for growth, not ego
+image: barbell-curl
+---
+[tiergroup]
+letter: S
+items:
+- Barbell Curl: Easy to load heavy and progress every week
+- Preacher Curl: Big stretch, no cheating with your back
+image: barbell-curl, preacher-curl
+---
+[cta]
+headline: Want the full **arm plan**?
+body: Every exercise, sets and reps.
+action: Comment "ARMS" and I'll DM you the link
+
+=== WED | preacher-curl-tips ===
+[cover]
+title: 3 preacher curl
+accent: **mistakes**
+sub: fix these for bigger arms
+image: preacher-curl
+---
+[tip]
+number: 1
+headline: Go all the way down
+bullets:
+- The **bottom stretch** is where the growth is
+- Stop 1–2 cm before your elbows lock
+image: preacher-curl
+---
+[cta]
+headline: Save this for **arm day**
+action: Follow @repexplains for more

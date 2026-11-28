@@ -173,6 +173,25 @@ Use lighter weights and slow down the lowering phase.`;
       toast('Image library unavailable in this browser — uploads will last this session only.');
     }
   }
+  // Repo image library: library/<name>.png, used by "image: <name>" lines. name -> entry | null (missing)
+  const libImgs = new Map();
+  const libPending = new Map();
+  function loadLibNames(names) {
+    return Promise.all(names.map((name) => {
+      if (libImgs.has(name)) return null;
+      if (!libPending.has(name)) {
+        const url = `library/${name}.png`;
+        libPending.set(name, loadImg(url)
+          .then((img) => { libImgs.set(name, { rec: { name: url }, url, img }); })
+          .catch(() => { libImgs.set(name, null); })
+          .finally(() => libPending.delete(name)));
+      }
+      return libPending.get(name);
+    }));
+  }
+  const libEntry = (name) => (name && libImgs.get(name)) || null;
+  const libNamesOf = (list) => [...new Set(list.flatMap((s) => s.f.image || []))];
+
   async function addImageFile(file, category) {
     const rec = {
       id: 'img_' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7),
@@ -197,7 +216,11 @@ Use lighter weights and slow down the lowering phase.`;
     explainer: ['label', 'headline', 'body', 'corner'],
     tiergroup: ['letter', 'items'],
   };
-  const LIST_KEYS = new Set(['bullets', 'labels', 'items']);
+  const LIST_KEYS = new Set(['bullets', 'labels', 'items', 'image']);
+  // "image: <name>" works in every block: pulls library/<name>.png into the slide's image slots,
+  // in slot order (see SLOT_DEFS). Several names: comma-separated, repeated image: lines or "- " lines.
+  const COMMON_KEYS = ['image'];
+  const LIB_NAME = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
   const REQUIRED = {
     cover: [['title', 'accent']], tip: ['headline'], rank: ['name', 'rating'], tier: ['letter', 'verdict'],
@@ -232,14 +255,14 @@ Use lighter weights and slow down the lowering phase.`;
       for (const { text, n } of body.slice(1)) {
         const km = text.match(/^\s*([a-zA-Z]+)\s*:\s?(.*)$/);
         const key = km && km[1].toLowerCase();
-        if (km && KEYS[type].includes(key)) {
+        if (km && (KEYS[type].includes(key) || COMMON_KEYS.includes(key))) {
           cur = key;
           raw[cur] = raw[cur] || [];
           if (km[2].trim()) raw[cur].push(km[2].trim());
           continue;
         }
         if (km) {
-          const close = KEYS[type].find((k) => editDistance(k, key) <= 2);
+          const close = [...KEYS[type], ...COMMON_KEYS].find((k) => editDistance(k, key) <= 2);
           if (close || !cur) {
             errors.push(`${tag}, line ${n}: unknown field "${km[1]}"${close ? ` (did you mean "${close}"?)` : ''}. Fields for [${type}]: ${KEYS[type].join(', ')}.`);
             continue;
@@ -249,7 +272,7 @@ Use lighter weights and slow down the lowering phase.`;
         else errors.push(`${tag}, line ${n}: text outside any field was ignored. Start the line with a field name, like "${KEYS[type][0]}:".`);
       }
       const f = {};
-      for (const k of KEYS[type]) {
+      for (const k of [...KEYS[type], ...COMMON_KEYS]) {
         // " | " (spaces around a pipe) forces a line break in any text field
         const arr = (raw[k] || []).map((x) => x
           .replace(/\*\*([^*]+?)\*\*/g, (m, inner) => `**${inner.replace(/[ \t]+\|[ \t]+/g, '** | **')}**`) // keep **bold** on both lines
@@ -292,6 +315,19 @@ Use lighter weights and slow down the lowering phase.`;
         f.letter = L.charAt(0);
       }
       if (type === 'reference' && f.labels.length > 4) { errors.push(`${tag}: up to 4 labels are supported. Extra ones were ignored.`); f.labels = f.labels.slice(0, 4); }
+      {
+        // image: library names (kebab-case, no extension; "library/" and ".png" are tolerated)
+        const names = f.image.join(',').split(',').map((x) => x.trim().replace(/^\/?library\//i, '').replace(/\.png$/i, '').toLowerCase()).filter(Boolean);
+        const bad = names.filter((n) => !LIB_NAME.test(n));
+        if (bad.length) errors.push(`${tag}: image name${bad.length > 1 ? 's' : ''} ${bad.map((n) => `"${n}"`).join(', ')} should be kebab-case, like barbell-curl. Ignored.`);
+        let ok = names.filter((n) => LIB_NAME.test(n));
+        const n = SLOT_DEFS[type](f).length;
+        if (ok.length > n) {
+          errors.push(n ? `${tag}: ${ok.length} images given but this slide has ${n} image slot${n > 1 ? 's' : ''}. Extra ones were ignored.` : `${tag}: [${type}] slides have no image, so "image:" was ignored.`);
+          ok = ok.slice(0, n);
+        }
+        f.image = ok;
+      }
       slides.push({ type, f });
     }
     return { slides, errors };
@@ -1052,10 +1088,21 @@ Use lighter weights and slow down the lowering phase.`;
     const s = slides[i];
     return {
       index: i, total: slides.length, exporting, reel: !!reel,
-      slot: (key) => entryFor(slots[slotId(i, s.type, key)]),
+      slot: (key) => slotEntry(i, key),
       logo: () => entryFor(logoId),
     };
   }
+
+  // Library name from an "image:" line for this slot (i-th name -> i-th slot of SLOT_DEFS), or null.
+  function libNameFor(i, key) {
+    const s = slides[i];
+    const names = s.f.image || [];
+    if (!names.length) return null;
+    const k = SLOT_DEFS[s.type](s.f).findIndex((d) => d.key === key);
+    return k >= 0 ? names[k] || null : null;
+  }
+  // A slot shows the image picked in the editor; if there is none, the "image:" library image.
+  const slotEntry = (i, key) => entryFor(slots[slotId(i, slides[i].type, key)]) || libEntry(libNameFor(i, key));
 
   function renderAll() {
     slides.forEach((s, i) => {
@@ -1063,7 +1110,8 @@ Use lighter weights and slow down the lowering phase.`;
       const R = ctxFor(i, false);
       renderSlide(canvases[i], s, R);
       const box = canvases[i].closest('.slide-card').querySelector('.slide-warn');
-      if (box) box.innerHTML = R.warnings.map((w) => `<div>${esc(w)}</div>`).join('');
+      const lib = (s.f.image || []).filter((n) => libImgs.has(n) && !libImgs.get(n)).map((n) => `Library image "${n}" not found (library/${n}.png).`);
+      if (box) box.innerHTML = [...R.warnings, ...lib].map((w) => `<div>${esc(w)}</div>`).join('');
     });
   }
 
@@ -1102,7 +1150,7 @@ Use lighter weights and slow down the lowering phase.`;
       const slotBox = document.createElement('div');
       slotBox.className = 'slots';
       for (const def of SLOT_DEFS[s.type](s.f)) {
-        slotBox.appendChild(slotRow(def, slotId(i, s.type, def.key)));
+        slotBox.appendChild(slotRow(def, slotId(i, s.type, def.key), { lib: libNameFor(i, def.key) }));
       }
       const warnBox = document.createElement('div');
       warnBox.className = 'slide-warn';
@@ -1114,12 +1162,15 @@ Use lighter weights and slow down the lowering phase.`;
     renderAll();
     car.scrollLeft = keepScroll;
     updateDots();
+    // fetch library images named in "image:" lines, then redraw once they're in
+    const want = libNamesOf(slides).filter((n) => !libImgs.has(n));
+    if (want.length) loadLibNames(want).then(() => refreshAfterImageChange());
   }
 
   function slotRow(def, sid, opts = {}) {
     const row = document.createElement('div');
     const id = opts.get ? opts.get() : slots[sid];
-    const entry = entryFor(id);
+    const entry = entryFor(id) || libEntry(opts.lib);
     row.className = 'slot-row' + (entry ? ' filled' : '');
     const thumb = document.createElement('div');
     thumb.className = 'slot-thumb';
@@ -1150,7 +1201,7 @@ Use lighter weights and slow down the lowering phase.`;
     lib.className = 'btn ghost'; lib.type = 'button'; lib.textContent = 'Library';
     lib.onclick = () => openLibrary((pick) => { set(pick); after(); }, def);
     act.append(up, lib);
-    if (entry) {
+    if (entryFor(id)) {
       const clr = document.createElement('button');
       clr.className = 'btn ghost icon'; clr.type = 'button'; clr.textContent = '✕';
       clr.setAttribute('aria-label', 'Remove image');
@@ -1382,7 +1433,7 @@ Use lighter weights and slow down the lowering phase.`;
   }
   function missingCount() {
     let n = 0;
-    slides.forEach((s, i) => { for (const d of SLOT_DEFS[s.type](s.f)) if (!entryFor(slots[slotId(i, s.type, d.key)])) n++; });
+    slides.forEach((s, i) => { for (const d of SLOT_DEFS[s.type](s.f)) if (!slotEntry(i, d.key)) n++; });
     return n;
   }
   async function downloadOne(i) {
@@ -2197,6 +2248,36 @@ Use lighter weights and slow down the lowering phase.`;
   // Save straight away when the page is hidden or closed.
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && work) flushSave(); });
   window.addEventListener('pagehide', () => { if (work) flushSave(); });
+
+  // ---------- Automation (scripts/render-week.mjs) ----------
+  // Renders one post's text with the same code as the exports above, images only from library/.
+  // Returns PNG data URLs per slide (4:5 and 9:16); if a library image is missing, renders nothing.
+  async function buildPost(src) {
+    await fontsReady;
+    const { slides: parsed, errors } = parse(src);
+    const names = libNamesOf(parsed);
+    await loadLibNames(names);
+    const missing = names.filter((n) => !libEntry(n));
+    if (missing.length || !parsed.length) return { errors, missing, slides: [] };
+    // Draw with this post swapped in; the editor's own slides are put back right after (all synchronous).
+    const keep = { slides, slots, logoId };
+    slides = parsed; slots = {}; logoId = null;
+    try {
+      return {
+        errors, missing,
+        slides: parsed.map((s, i) => {
+          const cv = document.createElement('canvas');
+          const R = ctxFor(i, true);
+          renderSlide(cv, s, R);
+          const empty = SLOT_DEFS[s.type](s.f).filter((d) => !slotEntry(i, d.key)).map((d) => d.label);
+          return { type: s.type, warnings: R.warnings.slice(), empty, png: cv.toDataURL('image/png'), reel: reelCanvas(i).toDataURL('image/png') };
+        }),
+      };
+    } finally {
+      ({ slides, slots, logoId } = keep);
+    }
+  }
+  window.repAutomation = { buildPost };
 
   // ---------- Misc ----------
   function esc(s) { return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
