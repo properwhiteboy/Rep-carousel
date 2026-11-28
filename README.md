@@ -89,7 +89,7 @@ Write a week of posts as text, push, and GitHub renders everything; the editor a
    no audio). Then it waits until GitHub Pages serves the files.
 4. **Links**: `output/<week>/manifest.json` lists every post (day, date, slug) with the public URL of each
    PNG and the MP4, e.g.
-   `https://ashtontraudt.github.io/Rep-carousel/output/2026-11-30/manifest.json`.
+   `https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/manifest.json`.
 5. **Missing images**: a post whose `image:` name isn't in `library/` is skipped (the others still build),
    listed in `output/<week>/missing.txt` and shown as an error in the Actions run. Add the PNG and push again.
 

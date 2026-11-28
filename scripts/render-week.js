@@ -7,7 +7,7 @@
 // Per post: slide-01.png … (1080x1350), reel-01.png … (1080x1920) and video.mp4 (the 1080x1920 slides,
 // cover 2 s, CTA 2.5 s, other slides 3 s, no audio). Per week: manifest.json with public Pages URLs,
 // and missing.txt when a post was skipped because an "image:" name is not in library/.
-// Env: PAGES_BASE_URL (default https://ashtontraudt.github.io/Rep-carousel/).
+// Env: PAGES_BASE_URL (default https://properwhiteboy.github.io/Rep-carousel/).
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -18,7 +18,7 @@ const { chromium } = require('playwright');
 const ROOT = path.resolve(__dirname, '..');
 const WEEKS = path.join(ROOT, 'weeks');
 const OUT = path.join(ROOT, 'output');
-const BASE = (process.env.PAGES_BASE_URL || 'https://ashtontraudt.github.io/Rep-carousel/').replace(/\/?$/, '/');
+const BASE = (process.env.PAGES_BASE_URL || 'https://properwhiteboy.github.io/Rep-carousel/').replace(/\/?$/, '/');
 const DAYS = ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'];
 const DURATION = { cover: 2, cta: 2.5 };
 const DURATION_DEFAULT = 3;
