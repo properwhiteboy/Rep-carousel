@@ -55,12 +55,57 @@ python3 -m http.server 8000
 Settings → Pages → Build and deployment → Source: **Deploy from a branch** → pick the branch
 and `/ (root)` → Save. The site appears at `https://<user>.github.io/Rep-carousel/`.
 
+## Weekly pipeline (automatic rendering)
+
+Write a week of posts as text, push, and GitHub renders everything; the editor above keeps working as before.
+
+1. **Images**: put REP images in `library/` as kebab-case PNGs (`barbell-curl.png`, `preacher-curl.png`).
+2. **Week file**: `weeks/<monday>.txt`, e.g. `weeks/2026-11-30.txt`. Each post starts with a header line
+   `=== MON | biceps-tier-list ===` (day MON–SUN, kebab-case slug); everything under it is normal slide
+   syntax (see below). Add `image: <name>` (no extension) to a slide to use `library/<name>.png`; several
+   names are comma-separated and fill the slide's image slots in order (`[reference]`: target muscle first).
+   ```
+   === MON | biceps-tier-list ===
+   [cover]
+   title: Biceps exercises
+   accent: **tier list**
+   image: barbell-curl
+   ---
+   [tiergroup]
+   letter: S
+   items:
+   - Barbell Curl: Easy to load heavy
+   - Preacher Curl: Big stretch
+   image: barbell-curl, preacher-curl
+
+   === WED | preacher-curl-tips ===
+   [cover]
+   ...
+   ```
+3. **Push** to `main` (or run **Actions → Render weeks → Run workflow**, optionally for one week). The
+   workflow renders the changed weeks (all weeks if `library/` changed) with the real generator page in
+   headless Chromium and commits `output/<week>/<day>-<slug>/`: `slide-01.png` … (1080×1350),
+   `reel-01.png` … (1080×1920) and `video.mp4` (the 1080×1920 slides: cover 2 s, CTA 2.5 s, others 3 s,
+   no audio). Then it waits until GitHub Pages serves the files.
+4. **Links**: `output/<week>/manifest.json` lists every post (day, date, slug) with the public URL of each
+   PNG and the MP4, e.g.
+   `https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/manifest.json`.
+5. **Missing images**: a post whose `image:` name isn't in `library/` is skipped (the others still build),
+   listed in `output/<week>/missing.txt` and shown as an error in the Actions run. Add the PNG and push again.
+
+Run it locally (needs Node, Playwright and ffmpeg): `node scripts/render-week.js 2026-11-30`
+(no argument = every week). The editor also understands `image:` lines, so you can preview a post by
+pasting it in (without the `===` header).
+
 ## Slide syntax
 
 Separate slides with a line containing only `---`. First line of a block is the type in brackets;
 fields are `key: value` lines. `**double asterisks**` = bold orange text. ` | ` (a pipe with a space on
 each side) in any text field forces a line break there. A number always stays on the same line as the
 word after it ("21 sets", "6–10 reps", "5 more days").
+
+Any slide with an image slot can take `image: <name>` to use `library/<name>.png` from the repo (see
+Weekly pipeline). An image picked in the editor's slot wins over the `image:` line.
 
 `[cover]` takes an optional `fit`: `contain` (default) shows the whole image, scaled to fit between
 the subtitle and the 80px bottom margin, centered and sitting on that margin. `bleed` fills the bottom

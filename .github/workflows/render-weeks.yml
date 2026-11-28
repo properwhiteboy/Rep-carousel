@@ -1,0 +1,103 @@
+name: Render weeks
+
+# Renders weeks/<monday>.txt into output/<monday>/ (PNGs, MP4, manifest.json) and commits it to main,
+# which GitHub Pages serves at https://<owner>.github.io/<repo>/output/...
+on:
+  push:
+    branches: [main]
+    paths: ['weeks/**', 'library/**']
+  workflow_dispatch:
+    inputs:
+      week:
+        description: 'Week to render, e.g. 2026-11-30 (blank = every week)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write   # commit output/
+  pages: write      # request a Pages build after the commit
+
+concurrency:
+  group: render-weeks
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Playwright (Chromium) and ffmpeg
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg
+          npm install --no-save --no-package-lock playwright@1.49.1
+          npx playwright install --with-deps chromium
+
+      - name: Pick weeks to render
+        id: pick
+        env:
+          EVENT: ${{ github.event_name }}
+          INPUT_WEEK: ${{ github.event.inputs.week }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          weeks=""
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            weeks="$(printf '%s' "$INPUT_WEEK" | tr -cd '0-9A-Za-z._ -')"
+          elif [ -n "$BEFORE" ] && ! [[ "$BEFORE" =~ ^0+$ ]] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            changed="$(git diff --name-only "$BEFORE" "$GITHUB_SHA")"
+            # a library change can affect any week, so render them all; otherwise only the week files that changed
+            if ! grep -q '^library/' <<<"$changed"; then
+              weeks="$(grep -E '^weeks/[^/]+\.txt$' <<<"$changed" | sed -E 's#^weeks/##; s#\.txt$##' | tr '\n' ' ')"
+            fi
+          fi
+          echo "weeks=$weeks" >> "$GITHUB_OUTPUT"
+          echo "Rendering: ${weeks:-every week}"
+
+      - name: Render
+        env:
+          WEEKS: ${{ steps.pick.outputs.weeks }}
+          GH_TOKEN: ${{ github.token }}   # gh reads the Pages URL
+        run: |
+          base="$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .html_url 2>/dev/null || true)"
+          export PAGES_BASE_URL="${base:-https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/}"
+          echo "Pages URL: $PAGES_BASE_URL"
+          node scripts/render-week.js $WEEKS
+
+      - name: Commit output
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A output
+          if git diff --cached --quiet; then echo "No changes in output/"; echo "changed=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -q -m "Render weeks: $(git diff --cached --name-only | sed -nE 's#^output/([^/]+)/.*#\1#p' | sort -u | tr '\n' ' ')"
+          for i in 1 2 3 4; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && break
+            sleep $((i * 5))
+          done
+          echo "changed=1" >> "$GITHUB_OUTPUT"
+
+      - name: Publish to GitHub Pages
+        if: steps.commit.outputs.changed == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Pushes made with the workflow token may not start a Pages build on their own, so ask for one.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null || echo "::warning::Could not request a Pages build; it may still deploy from the push."
+          base="$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .html_url 2>/dev/null || true)"
+          base="${base:-https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/}"
+          for m in $(git diff --name-only HEAD~1 HEAD -- 'output/*/manifest.json'); do
+            for i in $(seq 1 40); do
+              if curl -fsS "${base%/}/$m?t=$(date +%s)" 2>/dev/null | cmp -s - "$m"; then echo "Live: ${base%/}/$m"; continue 2; fi
+              sleep 15
+            done
+            echo "::warning::$m is not live yet after 10 minutes: ${base%/}/$m"
+          done

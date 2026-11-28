@@ -107,6 +107,22 @@ Git Data API (one commit, token in localStorage `rep.ghToken`), which redeploys 
 owner content, so never delete or rewrite it in feature branches.
 Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxed hosts).
 
+## Weekly pipeline (repo-driven rendering)
+
+- `library/<kebab-name>.png`: REP images for `image: <name>` lines (any slide type with image slots; names fill
+  `SLOT_DEFS` order, comma-separated). Parsed in `parse` (`COMMON_KEYS`, `LIB_NAME`); the editor loads them via
+  `loadLibNames`, and a slot picked in the editor wins (`slotEntry`). The two placeholder PNGs there are test
+  images to be replaced by the owner.
+- `weeks/<monday>.txt`: posts under `=== MON | slug ===` headers.
+- `scripts/render-week.js`: serves the repo, opens `index.html` in Playwright and calls
+  `window.repAutomation.buildPost(src)` (section "Automation" in `app.js`: same `renderSlide` / `reelCanvas` as the
+  exports, no logo). Writes `output/<week>/<day>-<slug>/slide-NN.png`, `reel-NN.png`, `video.mp4` (ffmpeg, cover 2 s,
+  cta 2.5 s, others 3 s), `manifest.json`, and `missing.txt` for posts skipped over missing library images.
+  Output PNGs are pixel-identical to editor exports (not byte-identical: different PNG encoder call).
+- `.github/workflows/render-weeks.yml`: on push to `main` touching `weeks/` or `library/` (or manual), renders,
+  commits `output/`, requests a Pages build and waits for the manifests to be live. `output/` is generated; don't
+  hand-edit it.
+
 ## Conventions when changing things
 
 - Change only what was asked. Other slide types and exports must stay byte-identical: compare SHA-256 of
