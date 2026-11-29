@@ -109,10 +109,11 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
 
 ## Weekly pipeline (repo-driven rendering)
 
-- `library/<kebab-name>.png`: REP images for `image: <name>` lines (any slide type with image slots; names fill
+- `library/`: REP images for `image: <name>` lines. Names match files loosely (`libKey`: case, spaces and everything
+  after the first dot ignored; largest file wins on duplicates) via `output/library.json`, written by `render-week.js`;
+  a name missing from it falls back to `library/<name>.png`. Used (any slide type with image slots; names fill
   `SLOT_DEFS` order, comma-separated). Parsed in `parse` (`COMMON_KEYS`, `LIB_NAME`); the editor loads them via
-  `loadLibNames`, and a slot picked in the editor wins (`slotEntry`). The two placeholder PNGs there are test
-  images to be replaced by the owner.
+  `loadLibNames`, and a slot picked in the editor wins (`slotEntry`).
 - `weeks/<monday>.txt`: posts under `=== MON | slug ===` headers.
 - `scripts/render-week.js`: serves the repo, opens `index.html` in Playwright and calls
   `window.repAutomation.buildPost(src)` (section "Automation" in `app.js`: same `renderSlide` / `reelCanvas` as the

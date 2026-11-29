@@ -173,21 +173,44 @@ Use lighter weights and slow down the lowering phase.`;
       toast('Image library unavailable in this browser — uploads will last this session only.');
     }
   }
-  // Repo image library: library/<name>.png, used by "image: <name>" lines. name -> entry | null (missing)
+  // Repo image library: files in library/, used by "image: <name>" lines. name -> entry | null (missing)
+  // File names are matched loosely (libKey): case ignored, spaces trimmed, everything after the first dot
+  // ignored, so "Biceps-cover.png.PNG" is biceps-cover. Several files with one name: the largest wins.
+  // The list of files is output/library.json (written by scripts/render-week.js); a name it doesn't list
+  // falls back to library/<name>.png.
+  const libKey = (file) => String(file).trim().toLowerCase().split('.')[0].trim();
+  let libIndexP = null;
+  function libIndex() {
+    if (!libIndexP) {
+      libIndexP = fetch('output/library.json', { cache: 'no-cache' })
+        .then((r) => (r.ok ? r.json() : { files: [] }))
+        .catch(() => ({ files: [] }))
+        .then((j) => {
+          const best = new Map();
+          (j.files || []).forEach((f) => {
+            const k = libKey(f.file || '');
+            if (k && (!best.has(k) || (f.bytes || 0) > (best.get(k).bytes || 0))) best.set(k, f);
+          });
+          return best;
+        });
+    }
+    return libIndexP;
+  }
   const libImgs = new Map();
   const libPending = new Map();
   function loadLibNames(names) {
-    return Promise.all(names.map((name) => {
+    return libIndex().then((index) => Promise.all(names.map((name) => {
       if (libImgs.has(name)) return null;
       if (!libPending.has(name)) {
-        const url = `library/${name}.png`;
+        const hit = index.get(name);
+        const url = hit ? `library/${encodeURIComponent(hit.file)}` : `library/${name}.png`;
         libPending.set(name, loadImg(url)
           .then((img) => { libImgs.set(name, { rec: { name: url }, url, img }); })
           .catch(() => { libImgs.set(name, null); })
           .finally(() => libPending.delete(name)));
       }
       return libPending.get(name);
-    }));
+    })));
   }
   const libEntry = (name) => (name && libImgs.get(name)) || null;
   const libNamesOf = (list) => [...new Set(list.flatMap((s) => s.f.image || []))];
@@ -316,8 +339,8 @@ Use lighter weights and slow down the lowering phase.`;
       }
       if (type === 'reference' && f.labels.length > 4) { errors.push(`${tag}: up to 4 labels are supported. Extra ones were ignored.`); f.labels = f.labels.slice(0, 4); }
       {
-        // image: library names (kebab-case, no extension; "library/" and ".png" are tolerated)
-        const names = f.image.join(',').split(',').map((x) => x.trim().replace(/^\/?library\//i, '').replace(/\.png$/i, '').toLowerCase()).filter(Boolean);
+        // image: library names (kebab-case; "library/", case, spaces and anything after the first dot are ignored)
+        const names = f.image.join(',').split(',').map((x) => libKey(x.trim().replace(/^\/?library\//i, ''))).filter(Boolean);
         const bad = names.filter((n) => !LIB_NAME.test(n));
         if (bad.length) errors.push(`${tag}: image name${bad.length > 1 ? 's' : ''} ${bad.map((n) => `"${n}"`).join(', ')} should be kebab-case, like barbell-curl. Ignored.`);
         let ok = names.filter((n) => LIB_NAME.test(n));
@@ -1110,7 +1133,7 @@ Use lighter weights and slow down the lowering phase.`;
       const R = ctxFor(i, false);
       renderSlide(canvases[i], s, R);
       const box = canvases[i].closest('.slide-card').querySelector('.slide-warn');
-      const lib = (s.f.image || []).filter((n) => libImgs.has(n) && !libImgs.get(n)).map((n) => `Library image "${n}" not found (library/${n}.png).`);
+      const lib = (s.f.image || []).filter((n) => libImgs.has(n) && !libImgs.get(n)).map((n) => `Library image "${n}" not found in library/.`);
       if (box) box.innerHTML = [...R.warnings, ...lib].map((w) => `<div>${esc(w)}</div>`).join('');
     });
   }

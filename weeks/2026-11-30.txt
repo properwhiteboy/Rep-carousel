@@ -58,7 +58,7 @@ label: The problem
 headline: 7 exercises. **21 sets.** Same chest.
 body: Past a point, extra sets mostly add fatigue. If the weight isn't going up, more sets won't save you.
 corner: left
-image: push-day-clipboard
+image: rep-clipboard
 ---
 [reference]
 headline: REP's **Push Day**
@@ -78,7 +78,7 @@ label: How often
 headline: Run it **twice** a week
 body: Push, pull, legs, repeat. Every muscle gets hit 2x a week. Once a week chest day is outdated.
 corner: right
-image: rep-pointing
+image: rep-clipboard
 ---
 [cta]
 headline: Only have **4 days**?
@@ -112,7 +112,7 @@ label: Lock it in
 headline: **A** or **B**?
 body: Comment your answer before you swipe. No cheating.
 corner: center
-image: rep-pointing
+image: triceps-quiz-cover
 ---
 [explainer]
 label: The answer
@@ -206,14 +206,14 @@ label: Step 3
 headline: Get **stronger** every week
 body: Hit 10 reps on both sets, add weight. Write down every set so you know.
 corner: left
-image: rep-pointing
+image: barbell-curl
 ---
 [explainer]
 label: Step 4
 headline: Don't touch it for **8 weeks**
 body: Same exercises, same order. Switch every week and you can't tell what's working.
 corner: right
-image: rep-pointing
+image: rep-clipboard
 ---
 [cta]
 headline: Real growth. **Simple wins.**

@@ -58,15 +58,25 @@ function addDays(iso, n) {
 }
 
 function serve() {
-  const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.woff2': 'font/woff2', '.json': 'application/json' };
+  const types = { '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.woff2': 'font/woff2', '.json': 'application/json' };
   const server = http.createServer((req, res) => {
     const rel = decodeURIComponent(new URL(req.url, 'http://x').pathname).replace(/^\/+/, '') || 'index.html';
     const file = path.resolve(ROOT, rel);
     if (!file.startsWith(ROOT + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) { res.writeHead(404); res.end(); return; }
-    res.writeHead(200, { 'Content-Type': types[path.extname(file)] || 'application/octet-stream' });
+    res.writeHead(200, { 'Content-Type': types[path.extname(file).toLowerCase()] || 'application/octet-stream' });
     fs.createReadStream(file).pipe(res);
   });
   return new Promise((res) => server.listen(0, '127.0.0.1', () => res(server)));
+}
+
+// output/library.json lists the files in library/ with their sizes. The generator page reads it to match
+// "image:" names loosely (case, spaces and anything after the first dot ignored; largest file wins).
+function writeLibraryIndex() {
+  const dir = path.join(ROOT, 'library');
+  const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => /\.(png|jpe?g|webp)$/i.test(f) && fs.statSync(path.join(dir, f)).isFile()) : [];
+  fs.mkdirSync(OUT, { recursive: true });
+  const list = files.sort().map((f) => ({ file: f, bytes: fs.statSync(path.join(dir, f)).size }));
+  fs.writeFileSync(path.join(OUT, 'library.json'), JSON.stringify({ files: list }, null, 2) + '\n');
 }
 
 function makeVideo(dir, types) {
@@ -103,7 +113,7 @@ async function renderWeek(page, week) {
     errors.forEach((e) => note('warning', `${tag}: ${e}`));
     if (res.missing.length) {
       note('error', `${tag}: skipped, missing from library/: ${res.missing.join(', ')}`);
-      missingLines.push(`${p.day} | ${p.slug}: ${res.missing.map((n) => `library/${n}.png`).join(', ')}`);
+      missingLines.push(`${p.day} | ${p.slug}: ${res.missing.join(', ')}`);
       manifest.skipped.push({ day: p.day, slug: p.slug, reason: 'missing images', missing: res.missing });
       continue;
     }
@@ -132,7 +142,7 @@ async function renderWeek(page, week) {
   }
   if (missingLines.length) {
     fs.writeFileSync(path.join(outDir, 'missing.txt'),
-      `Posts skipped because these images are not in library/ (add them as kebab-case .png files and push again):\n\n${missingLines.join('\n')}\n`);
+      `Posts skipped because these images are not in library/ (add a PNG named like the image, e.g. barbell-curl.png, and push again):\n\n${missingLines.join('\n')}\n`);
   }
   fs.writeFileSync(path.join(outDir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
   return { week, rendered: manifest.posts.length, skipped: manifest.skipped.length };
@@ -145,6 +155,7 @@ async function renderWeek(page, week) {
     const stale = fs.existsSync(OUT) ? fs.readdirSync(OUT).filter((d) => !files.includes(d) && fs.statSync(path.join(OUT, d)).isDirectory()) : [];
     weeks = [...files, ...stale].sort();
   }
+  writeLibraryIndex();
   const server = await serve();
   const browser = await chromium.launch();
   const summary = [];
