@@ -59,7 +59,8 @@ and `/ (root)` → Save. The site appears at `https://<user>.github.io/Rep-carou
 
 Write a week of posts as text, push, and GitHub renders everything; the editor above keeps working as before.
 
-1. **Images**: put REP images in `library/` as kebab-case PNGs (`barbell-curl.png`, `preacher-curl.png`).
+1. **Images**: put REP images in `library/` as PNGs named after the image (`barbell-curl.png`). File names are matched loosely: case and surrounding spaces are ignored, and so is everything after the first dot, so `Biceps-cover.png.PNG` is `biceps-cover`. If two files match one name, the largest is used.
+   The list of library files the editor uses is `output/library.json`, rebuilt by the render workflow.
 2. **Week file**: `weeks/<monday>.txt`, e.g. `weeks/2026-11-30.txt`. Each post starts with a header line
    `=== MON | biceps-tier-list ===` (day MON–SUN, kebab-case slug); everything under it is normal slide
    syntax (see below). Add `image: <name>` (no extension) to a slide to use `library/<name>.png`; several
@@ -104,8 +105,8 @@ fields are `key: value` lines. `**double asterisks**` = bold orange text. ` | ` 
 each side) in any text field forces a line break there. A number always stays on the same line as the
 word after it ("21 sets", "6–10 reps", "5 more days").
 
-Any slide with an image slot can take `image: <name>` to use `library/<name>.png` from the repo (see
-Weekly pipeline). An image picked in the editor's slot wins over the `image:` line.
+Any slide with an image slot can take `image: <name>` to use the `library/` image with that name (see
+Weekly pipeline). File names are matched loosely: case and surrounding spaces are ignored, and so is everything after the first dot, so `Biceps-cover.png.PNG` is `biceps-cover`. If two files match one name, the largest is used. An image picked in the editor's slot wins over the `image:` line.
 
 `[cover]` takes an optional `fit`: `contain` (default) shows the whole image, scaled to fit between
 the subtitle and the 80px bottom margin, centered and sitting on that margin. `bleed` fills the bottom
