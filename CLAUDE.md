@@ -89,6 +89,9 @@ required fields (`REQUIRED`), bad ratings, tier letters, `fit` and `corner` valu
   left column shrinks together if needed; target at most 340×440 and never taller than the left column.
   Grid takes all remaining space; 1 = full width, 2 = side by side, 3 = 2 + 1 centered, 4 = 2×2.
   Breakdown text 41px (20% larger than the original 34px).
+  A breakdown with 4+ lines keeps each line whole at 34–24px (`bsz`) and the headline/number shrink instead.
+- `- ` lines in `[tip]` / `[tiergroup]` / `[reference]` always go to the list field (`DASH_LIST` in `parse`), so
+  `bullets:` / `items:` / `labels:` may be omitted.
 - `[tiergroup]` with 3 items: same fixed cells as `[reference]`, rows at least 300px tall including the label;
   item text may shrink to 28px to keep that. "300px" was interpreted as image + label (a 300px image alone
   leaves too little room for the item text); the owner was told and can ask to change it.

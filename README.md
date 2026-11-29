@@ -126,6 +126,13 @@ The exercise grid gets all remaining space down to the bottom margin: 1 image = 
 trimmed of transparent padding, scaled as large as fits their cell without cropping, and each label sits
 12px below its image.
 
+In `[tip]`, `[tiergroup]` and `[reference]`, lines starting with `- ` always go to the slide's list
+(bullets, items, labels), so the `bullets:` / `items:` / `labels:` line can be left out, e.g. `- Name: reason`
+lines right under `letter:`. Write one label per line: ` | ` inside a label is a line break in that one
+label, not a new label. A `[reference]` breakdown with 4 or more lines (e.g. one exercise per line) keeps
+each line whole at the largest size that fits (34px down to 24px) and the headline and number shrink
+instead; shorter breakdowns work as before.
+
 `[tiergroup]` slides with 3 items put the images 2 on top and 1 centered below, in 440px-wide cells at
 least 300px tall (image + label) that fill the space below the items; images are trimmed of transparent
 padding and each label sits 12px below its image. To keep that space, the item text can shrink to 28px.
