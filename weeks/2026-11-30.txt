@@ -64,7 +64,9 @@ image: rep-clipboard
 headline: REP's **Push Day**
 number: 10 sets
 breakdown: Pec deck 2 x 6-10 | Incline DB press 2 x 6-10 | Machine shoulder press 2 x 6-10 | Cable lateral raise 2 x 6-10 | Overhead cable triceps extension 2 x 6-10
-labels: Every set: 0-1 reps left | Rest 2-3 min
+labels:
+- Every set: 0-1 reps left
+- Rest 2-3 min
 ---
 [tip]
 headline: How to **progress**
@@ -172,7 +174,10 @@ letter: S
 headline: How much **caffeine**?
 number: 3 mg/kg
 breakdown: About 225 mg for a 165 lb lifter
-labels: Max 400 mg a day (FDA, healthy adults) | Count coffee and energy drinks too | Stop 6+ hours before bed
+labels:
+- Max 400 mg a day (FDA, healthy adults)
+- Count coffee and energy drinks too
+- Stop 6+ hours before bed
 ---
 [cta]
 headline: Simple wins.

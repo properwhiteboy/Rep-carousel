@@ -240,6 +240,9 @@ Use lighter weights and slow down the lowering phase.`;
     tiergroup: ['letter', 'items'],
   };
   const LIST_KEYS = new Set(['bullets', 'labels', 'items', 'image']);
+  // "- " lines always belong to the slide's list, so "bullets:" / "items:" / "labels:" can be left out
+  // (e.g. "- Name: reason" lines right under "letter:" in a [tiergroup]).
+  const DASH_LIST = { tip: 'bullets', tiergroup: 'items', reference: 'labels' };
   // "image: <name>" works in every block: pulls library/<name>.png into the slide's image slots,
   // in slot order (see SLOT_DEFS). Several names: comma-separated, repeated image: lines or "- " lines.
   const COMMON_KEYS = ['image'];
@@ -290,6 +293,12 @@ Use lighter weights and slow down the lowering phase.`;
             errors.push(`${tag}, line ${n}: unknown field "${km[1]}"${close ? ` (did you mean "${close}"?)` : ''}. Fields for [${type}]: ${KEYS[type].join(', ')}.`);
             continue;
           }
+        }
+        if (DASH_LIST[type] && /^\s*[-•]\s+\S/.test(text) && !(cur && LIST_KEYS.has(cur))) {
+          cur = DASH_LIST[type];
+          raw[cur] = raw[cur] || [];
+          raw[cur].push(text.trim());
+          continue;
         }
         if (cur) raw[cur].push(text.trim());
         else errors.push(`${tag}, line ${n}: text outside any field was ignored. Start the line with a field name, like "${KEYS[type][0]}:".`);
@@ -916,6 +925,11 @@ Use lighter weights and slow down the lowering phase.`;
       const top0 = TOP - 10, TOP_MAX = 480, leftW = 500;
       const T_W = 340, T_H = 440; // target-muscle image limits
       // Left column (headline, number, divider, breakdown) at scale k; returns its bottom y.
+      // A breakdown with 4+ lines (e.g. one exercise per line) keeps a readable size of its own (bsz, 34 down
+      // to 24px, each line on one line) and the headline and number shrink instead; otherwise all shrink with k.
+      const bLines = f.breakdown ? f.breakdown.split('\n').length : 0;
+      const many = bLines > 3;
+      let bsz = 34;
       const leftColumn = (k, draw) => {
         let y = top0;
         const ho = HEAD_O(Math.round(110 * k), Math.round(60 * k), { maxW: leftW, maxLines: 2, name: 'Headline' });
@@ -932,7 +946,9 @@ Use lighter weights and slow down the lowering phase.`;
         if (draw) divider(ctx, M, y + 6);
         y += 6 + 7 + Math.round(26 * k);
         if (f.breakdown) {
-          const bo = BODY_O(Math.round(41 * k), Math.round(31 * k), { lh: 1.3, maxW: leftW, maxLines: 3, name: 'Breakdown' });
+          const bo = many
+            ? BODY_O(bsz, bsz > 24 ? bsz : 20, { lh: 1.3, maxW: leftW, maxLines: bsz > 24 ? bLines : 2 * bLines, name: 'Breakdown' })
+            : BODY_O(Math.round(41 * k), Math.round(31 * k), { lh: 1.3, maxW: leftW, maxLines: 3, name: 'Breakdown' });
           const bf = fitRich(ctx, f.breakdown, bo);
           if (draw) drawLines(ctx, bf.lines, M, y, bf.size, bo);
           y += bf.lines.length * bf.size * bo.lh;
@@ -943,6 +959,9 @@ Use lighter weights and slow down the lowering phase.`;
       const keep = renderWarnings;
       renderWarnings = null; // measuring passes must not leave warnings behind
       let k = 1;
+      if (many) {
+        while (bsz > 24 && (wrapRich(ctx, f.breakdown, BODY, bsz, leftW).length > bLines || leftColumn(0.6, false) - top0 > TOP_MAX)) bsz -= 2;
+      }
       while (k > 0.6 && leftColumn(k, false) - top0 > TOP_MAX) k = Math.round((k - 0.05) * 100) / 100;
       renderWarnings = keep;
       const leftBottom = leftColumn(k, true);
