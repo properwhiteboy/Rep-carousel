@@ -100,10 +100,7 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/tue-push-day/video.mp4",
       "videoSeconds": 16.5,
-      "warnings": [
-        "Slide 3 [reference]: no image for Target muscle, Every set: 0-1 reps left, Rest 2-3 min (left blank).",
-        "Slide 4 [tip]: no image for Tip image (left blank)."
-      ]
+      "warnings": []
     },
     {
       "day": "WED",
@@ -215,13 +212,7 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/thu-preworkout-ranked/video.mp4",
       "videoSeconds": 22.5,
-      "warnings": [
-        "Slide 3 [tiergroup]: no image for Arginine, BCAAs, Proprietary blend (left blank).",
-        "Slide 4 [tiergroup]: no image for Citrulline malate, Beta-alanine, L-theanine (left blank).",
-        "Slide 5 [tiergroup]: no image for Creatine (left blank).",
-        "Slide 6 [tiergroup]: no image for Caffeine (left blank).",
-        "Slide 7 [reference]: no image for Target muscle, Max 400 mg a day (FDA, healthy adults), Count coffee and energy drinks too, Stop 6+ hours before bed (left blank)."
-      ]
+      "warnings": []
     },
     {
       "day": "FRI",
