@@ -1,11 +1,11 @@
 name: Render weeks
 
-# Renders weeks/<monday>.txt into output/<monday>/ (PNGs, MP4, manifest.json) and commits it to main,
+# Renders weeks/<monday>.txt into output/<monday>/ (PNGs, reel JPGs, MP4, manifest.json) and commits it to main,
 # which GitHub Pages serves at https://<owner>.github.io/<repo>/output/...
 on:
   push:
     branches: [main]
-    paths: ['weeks/**', 'library/**']
+    paths: ['weeks/**', 'library/**', 'scripts/render-week.js']
   workflow_dispatch:
     inputs:
       week:
@@ -53,8 +53,8 @@ jobs:
             weeks="$(printf '%s' "$INPUT_WEEK" | tr -cd '0-9A-Za-z._ -')"
           elif [ -n "$BEFORE" ] && ! [[ "$BEFORE" =~ ^0+$ ]] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
             changed="$(git diff --name-only "$BEFORE" "$GITHUB_SHA")"
-            # a library change can affect any week, so render them all; otherwise only the week files that changed
-            if ! grep -q '^library/' <<<"$changed"; then
+            # a library or render-script change can affect any week, so render them all; otherwise only the week files that changed
+            if ! grep -qE '^(library/|scripts/render-week\.js$)' <<<"$changed"; then
               weeks="$(grep -E '^weeks/[^/]+\.txt$' <<<"$changed" | sed -E 's#^weeks/##; s#\.txt$##' | tr '\n' ' ')"
             fi
           fi

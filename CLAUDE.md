@@ -120,10 +120,11 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
 - `weeks/<monday>.txt`: posts under `=== MON | slug ===` headers.
 - `scripts/render-week.js`: serves the repo, opens `index.html` in Playwright and calls
   `window.repAutomation.buildPost(src)` (section "Automation" in `app.js`: same `renderSlide` / `reelCanvas` as the
-  exports, no logo). Writes `output/<week>/<day>-<slug>/slide-NN.png`, `reel-NN.png`, `video.mp4` (ffmpeg, cover 2 s,
+  exports, no logo). Writes `output/<week>/<day>-<slug>/slide-NN.png`, `reel-NN.png`, `reel-NN.jpg` (same 9:16 slide as a
+  quality-1 4:4:4 JPG via ffmpeg, for TikTok photo posts; manifest field `reelJpg`), `video.mp4` (ffmpeg, cover 2 s,
   cta 2.5 s, others 3 s), `manifest.json`, and `missing.txt` for posts skipped over missing library images.
   Output PNGs are pixel-identical to editor exports (not byte-identical: different PNG encoder call).
-- `.github/workflows/render-weeks.yml`: on push to `main` touching `weeks/` or `library/` (or manual), renders,
+- `.github/workflows/render-weeks.yml`: on push to `main` touching `weeks/`, `library/` or `scripts/render-week.js` (or manual), renders,
   commits `output/`, requests a Pages build and waits for the manifests to be live. `output/` is generated; don't
   hand-edit it.
 

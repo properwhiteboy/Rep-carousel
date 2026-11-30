@@ -84,12 +84,13 @@ Write a week of posts as text, push, and GitHub renders everything; the editor a
    ...
    ```
 3. **Push** to `main` (or run **Actions → Render weeks → Run workflow**, optionally for one week). The
-   workflow renders the changed weeks (all weeks if `library/` changed) with the real generator page in
+   workflow renders the changed weeks (all weeks if `library/` or `scripts/render-week.js` changed) with the real generator page in
    headless Chromium and commits `output/<week>/<day>-<slug>/`: `slide-01.png` … (1080×1350),
-   `reel-01.png` … (1080×1920) and `video.mp4` (the 1080×1920 slides: cover 2 s, CTA 2.5 s, others 3 s,
+   `reel-01.png` … (1080×1920), `reel-01.jpg` … (the same 1080×1920 slides as high-quality JPGs, for
+   TikTok photo posts, which reject PNG) and `video.mp4` (the 1080×1920 slides: cover 2 s, CTA 2.5 s, others 3 s,
    no audio). Then it waits until GitHub Pages serves the files.
 4. **Links**: `output/<week>/manifest.json` lists every post (day, date, slug) with the public URL of each
-   PNG and the MP4, e.g.
+   PNG (`png`, `reel`), reel JPG (`reelJpg`) and the MP4, e.g.
    `https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/manifest.json`.
 5. **Missing images**: a post whose `image:` name isn't in `library/` is skipped (the others still build),
    listed in `output/<week>/missing.txt` and shown as an error in the Actions run. Add the PNG and push again.

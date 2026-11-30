@@ -4,7 +4,8 @@
 //   node scripts/render-week.js                 render every week in weeks/
 //   node scripts/render-week.js 2026-11-30 ...  render only these weeks (a deleted week file removes its output)
 //
-// Per post: slide-01.png … (1080x1350), reel-01.png … (1080x1920) and video.mp4 (the 1080x1920 slides,
+// Per post: slide-01.png … (1080x1350), reel-01.png … (1080x1920), reel-01.jpg … (the same 1080x1920 slides as
+// high-quality JPGs, for TikTok photo posts, which reject PNG) and video.mp4 (the 1080x1920 slides,
 // cover 2 s, CTA 2.5 s, other slides 3 s, no audio). Per week: manifest.json with public Pages URLs,
 // and missing.txt when a post was skipped because an "image:" name is not in library/.
 // Env: PAGES_BASE_URL (default https://properwhiteboy.github.io/Rep-carousel/).
@@ -79,6 +80,13 @@ function writeLibraryIndex() {
   fs.writeFileSync(path.join(OUT, 'library.json'), JSON.stringify({ files: list }, null, 2) + '\n');
 }
 
+// High-quality baseline JPG of a reel PNG: quality 1 (best) with full-resolution colour (4:4:4) so the orange
+// text and thin lines stay sharp. The slides are opaque, so nothing is lost by dropping alpha.
+function makeJpg(png, jpg) {
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', png, '-frames:v', '1', '-c:v', 'mjpeg', '-q:v', '1',
+    '-qmin', '1', '-pix_fmt', 'yuvj444p', jpg], { stdio: 'inherit' });
+}
+
 function makeVideo(dir, types) {
   const args = ['-y', '-loglevel', 'error'];
   types.forEach((t, i) => args.push('-loop', '1', '-framerate', '30', '-t', String(DURATION[t] || DURATION_DEFAULT), '-i', path.join(dir, `reel-${pad(i + 1)}.png`)));
@@ -130,9 +138,10 @@ async function renderWeek(page, week) {
       const n = pad(i + 1);
       fs.writeFileSync(path.join(dir, `slide-${n}.png`), Buffer.from(s.png.split(',')[1], 'base64'));
       fs.writeFileSync(path.join(dir, `reel-${n}.png`), Buffer.from(s.reel.split(',')[1], 'base64'));
+      makeJpg(path.join(dir, `reel-${n}.png`), path.join(dir, `reel-${n}.jpg`));
       s.warnings.forEach((w) => warnings.push(`Slide ${i + 1} [${s.type}]: ${w}`));
       if (s.empty.length) warnings.push(`Slide ${i + 1} [${s.type}]: no image for ${s.empty.join(', ')} (left blank).`);
-      return { n: i + 1, type: s.type, png: url(`slide-${n}.png`), reel: url(`reel-${n}.png`) };
+      return { n: i + 1, type: s.type, png: url(`slide-${n}.png`), reel: url(`reel-${n}.png`), reelJpg: url(`reel-${n}.jpg`) };
     });
     warnings.slice(errors.length).forEach((w) => note('warning', `${tag}: ${w}`));
     makeVideo(dir, res.slides.map((s) => s.type));
