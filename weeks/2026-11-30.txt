@@ -67,7 +67,7 @@ breakdown: Pec deck 2 x 6-10 | Incline DB press 2 x 6-10 | Machine shoulder pres
 labels:
 - Every set: 0-1 reps left
 - Rest 2-3 min
-image: incline-db-press
+image: incline-db-press, rep-hard-set, rep-rest-timer
 ---
 [tip]
 headline: How to **progress**
@@ -184,7 +184,7 @@ labels:
 - Max 400 mg a day (FDA, healthy adults)
 - Count coffee and energy drinks too
 - Stop 6+ hours before bed
-image: rep-caffeine
+image: rep-caffeine, rep-stop-hand, rep-coffee-and-can, rep-sleeping
 ---
 [cta]
 headline: Simple wins.

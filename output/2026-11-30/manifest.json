@@ -100,9 +100,7 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/tue-push-day/video.mp4",
       "videoSeconds": 16.5,
-      "warnings": [
-        "Slide 3 [reference]: no image for Every set: 0-1 reps left, Rest 2-3 min (left blank)."
-      ]
+      "warnings": []
     },
     {
       "day": "WED",
@@ -214,9 +212,7 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/thu-preworkout-ranked/video.mp4",
       "videoSeconds": 22.5,
-      "warnings": [
-        "Slide 7 [reference]: no image for Max 400 mg a day (FDA, healthy adults), Count coffee and energy drinks too, Stop 6+ hours before bed (left blank)."
-      ]
+      "warnings": []
     },
     {
       "day": "FRI",
