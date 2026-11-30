@@ -67,6 +67,7 @@ breakdown: Pec deck 2 x 6-10 | Incline DB press 2 x 6-10 | Machine shoulder pres
 labels:
 - Every set: 0-1 reps left
 - Rest 2-3 min
+image: incline-db-press
 ---
 [tip]
 headline: How to **progress**
@@ -74,6 +75,7 @@ headline: How to **progress**
 - Hit 10 reps on both sets? Add weight next time
 - Drop back to 6-8 reps and build up again
 - Same exercises for 8 weeks. Write every set down
+image: rep-add-plate
 ---
 [explainer]
 label: How often
@@ -155,20 +157,24 @@ letter: C
 - Arginine: citrulline raises arginine better
 - BCAAs: pointless if you eat enough protein
 - Proprietary blend: hides every dose from you
+image: rep-arginine, rep-bcaa, preworkout-cover
 ---
 [tiergroup]
 letter: B
 - Citrulline malate: small boost at 6-8 g
 - Beta-alanine: harmless tingles, helps longer efforts
 - L-theanine: takes the edge off caffeine
+image: rep-citrulline, rep-beta-alanine, rep-theanine
 ---
 [tiergroup]
 letter: A
 - Creatine: works, but daily at 3-5 g
+image: rep-creatine
 ---
 [tiergroup]
 letter: S
 - Caffeine: most proven performance boost there is
+image: rep-caffeine
 ---
 [reference]
 headline: How much **caffeine**?
@@ -178,6 +184,7 @@ labels:
 - Max 400 mg a day (FDA, healthy adults)
 - Count coffee and energy drinks too
 - Stop 6+ hours before bed
+image: rep-caffeine
 ---
 [cta]
 headline: Simple wins.
