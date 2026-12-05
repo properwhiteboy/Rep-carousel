@@ -4,7 +4,7 @@ Static single-page web app for the Instagram account **@repexplains**. It turns 
 uploaded images into branded carousel slides (1080×1350 PNGs), 9:16 Reel slides (1080×1920 PNGs) and an MP4
 Reel video. Everything runs in the browser; there is no backend and no build step.
 
-- Live site: https://ashtontraudt.github.io/Rep-carousel/ (GitHub Pages, deploys from `main`, root folder)
+- Live site: https://properwhiteboy.github.io/Rep-carousel/ (GitHub Pages, deploys from `main`, root folder)
 - User-facing docs and slide syntax: `README.md` and the in-app "Slide syntax" panel (`#help` in `index.html`).
   Keep both in sync with any syntax change.
 
@@ -12,7 +12,7 @@ Reel video. Everything runs in the browser; there is no backend and no build ste
 
 - Work on a feature branch, push, open a PR into `main`, merge. Merging to `main` is the deploy: the
   "pages build and deployment" workflow publishes it in about a minute.
-  Check the run with `https://api.github.com/repos/ashtontraudt/Rep-carousel/actions/runs?branch=main&per_page=1`.
+  Check the run with `https://api.github.com/repos/properwhiteboy/Rep-carousel/actions/runs?branch=main&per_page=1`.
 - "Redeploy" from the owner means: merge to `main` and confirm the live site serves the change.
 - After deploying, verify against the live URL (fetch `app.js` and grep for the new code, then run the
   relevant browser test against the live site). Browsers can cache the old page; a hard refresh fixes it.

@@ -1526,8 +1526,8 @@ Use lighter weights and slow down the lowering phase.`;
   // is the GitHub Pages deploy, so each slide then has a public URL under PUB.site. Uses the Git Data API
   // (blobs -> tree -> commit -> ref) with a fine-grained token kept in localStorage on this device only.
   const PUB = {
-    owner: 'ashtontraudt', repo: 'Rep-carousel', branch: 'main',
-    site: 'https://ashtontraudt.github.io/Rep-carousel/', api: 'https://api.github.com',
+    owner: 'properwhiteboy', repo: 'Rep-carousel', branch: 'main',
+    site: 'https://properwhiteboy.github.io/Rep-carousel/', api: 'https://api.github.com',
   };
   let pubBusy = false, pubUrls = [];
   const pubToken = () => LS.get('rep.ghToken', '') || '';
