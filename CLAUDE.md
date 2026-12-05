@@ -95,6 +95,8 @@ required fields (`REQUIRED`), bad ratings, tier letters, `fit` and `corner` valu
 - `[tiergroup]` with 3 items: same fixed cells as `[reference]`, rows at least 300px tall including the label;
   item text may shrink to 28px to keep that. "300px" was interpreted as image + label (a 300px image alone
   leaves too little room for the item text); the owner was told and can ask to change it.
+- `[tiergroup]` with no image in any slot: exports (and the weekly render) skip the grid and its labels (`textOnly`),
+  items start at 52px and use the space down to `BOTTOM`. The editor preview still shows the placeholder grid.
 - `[tier]` / `[tiergroup]` badge letters: S A B C D F only.
 
 ## App features to keep working

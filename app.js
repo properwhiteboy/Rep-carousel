@@ -1007,10 +1007,12 @@ Use lighter weights and slow down the lowering phase.`;
       });
       // 3 items: fixed cells (2 on top, 1 centered), each at least 300px tall incl. label -> 2 rows + 20px gap
       const three = items.length === 3;
-      const gridMin = three ? 2 * 300 + 20 : n <= 2 ? 440 : 600; // keep the images a useful size
-      const room = BOTTOM - gridMin - (three ? 24 : 44) - y;
+      // exports with no image in any slot: no empty grid or labels; the items get the space, larger
+      const textOnly = R.exporting && items.length > 0 && items.every((_, i) => !(R.slot('ex' + i) || {}).img);
+      const gridMin = textOnly ? 0 : three ? 2 * 300 + 20 : n <= 2 ? 440 : 600; // keep the images a useful size
+      const room = BOTTOM - gridMin - (textOnly ? 0 : three ? 24 : 44) - y;
       const heightAt = (sz) => texts.reduce((a, t) => a + wrapRich(ctx, t, BODY, sz, io.maxW).length * sz * io.lh + gap, -gap);
-      let size = 40;
+      let size = textOnly ? 52 : 40;
       while (size > (three ? 28 : 30) && heightAt(size) > room) size -= 2; // 3 items may go a bit smaller to keep 300px rows
       let left = room;
       for (let i = 0; i < texts.length; i++) {
@@ -1028,6 +1030,7 @@ Use lighter weights and slow down the lowering phase.`;
         ctx.fillText('Add items like "- Lat Pulldown: one-line reason"', M, y + 30);
         y += 60;
       }
+      if (textOnly) return;
       if (three) {
         // grid takes all the space below the text: 440px-wide cells, images trimmed of transparent
         // padding and as large as fits, labels 12px below (same cells as [reference])

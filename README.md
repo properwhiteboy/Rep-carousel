@@ -138,6 +138,8 @@ instead; shorter breakdowns work as before.
 `[tiergroup]` slides with 3 items put the images 2 on top and 1 centered below, in 440px-wide cells at
 least 300px tall (image + label) that fill the space below the items; images are trimmed of transparent
 padding and each label sits 12px below its image. To keep that space, the item text can shrink to 28px.
+A `[tiergroup]` with no image in any slot exports as text only: no empty grid or item labels, and the
+items start at 52px instead of 40px. If at least one image is set, the grid is drawn as usual.
 
 `[explainer]` takes an optional `corner`: `right` (default) or `left` puts a small REP image in that
 bottom corner; `center` scales it as large as fits between the body text and the 80px bottom margin,

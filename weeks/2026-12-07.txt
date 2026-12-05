@@ -1,0 +1,228 @@
+=== MON | triceps-tier-list ===
+[cover]
+title: Your triceps day has
+accent: 4 exercises too many
+sub: (regular dips didn't make it)
+image: overhead-extension
+---
+[explainer]
+label: why the rankings
+headline: Your triceps are most of your arm
+body: Bigger than your biceps. The long head only gets fully stretched with your arms **overhead**. That decided this list.
+corner: right
+image: rep-side-pose
+---
+[tiergroup]
+letter: C
+- Kickbacks: almost no tension at the stretch
+- Bench dips: rough on shoulders, hard to load
+- Diamond push-ups: hard to keep adding weight
+---
+[tiergroup]
+letter: B
+- Cable pushdown: easy to load, no overhead stretch
+- Skull crushers: solid, elbows don't love them heavy
+- Dips: hits every head, machine version's better
+---
+[tiergroup]
+letter: A
+- Machine dips: same press, stable, easy to load
+- Overhead DB extension: big stretch, awkward to load heavy
+---
+[tiergroup]
+letter: S
+- Overhead cable extension: ~40% more growth than pushdowns (2023)
+image: overhead-extension
+---
+[cta]
+headline: You don't need all **9**
+body: Overhead cable extension + machine dips. 2 hard sets each, 6-10 reps, 0-1 left. Simple wins.
+action: Follow for calves ranked Wednesday
+image: arms-cover
+
+=== TUE | gym-splits-ranked ===
+[cover]
+title: Hot take, but your
+accent: bro split is C tier
+sub: (every split, ranked)
+image: rep-tier-board
+---
+[explainer]
+label: the problem
+headline: Chest once a week = **6 days off**
+body: A bro split trains each muscle once, then makes it wait. Twice a week keeps every set hard instead of 20 junk sets in one day.
+corner: right
+image: rep-checking-watch
+---
+[tiergroup]
+letter: C
+- Bro split: chest once, then 6 days of nothing
+- Random daily workouts: no plan, nothing to beat
+---
+[tiergroup]
+letter: B
+- PPL once a week: good split, half the frequency
+- Full body 2x: twice a week, but sessions drag
+- Arnold split x2: 6 days for what upper/lower does in 4
+---
+[tiergroup]
+letter: A
+- Full body 3x: great frequency, long sessions add up
+---
+[tiergroup]
+letter: S
+- Upper/lower: twice a week in only 4 days
+- PPL x2: twice a week, if you show up 6
+---
+[explainer]
+label: the real test
+headline: The best split is the one you **don't skip**
+body: S tier on paper means nothing if you miss days. 4 days you actually hit beats 6 you skip.
+corner: left
+image: rep-thumbs-up
+---
+[cta]
+headline: Want the S tier split **done for you**?
+body: **REP's Simple Split**: upper/lower, 4 days, 2 hard sets per exercise. Free.
+action: Comment "SPLIT"
+image: rep-thumbs-up
+
+=== WED | calves-tier-list ===
+[cover]
+title: Your full calf raises
+accent: lost to half reps
+sub: (but only one half)
+image: seated-calf-raise
+---
+[explainer]
+label: why
+headline: Bent knees skip the calf you can see
+body: The diamond part of your calf crosses the knee. Bend it and it goes slack. In a 2023 study, **standing** raises grew it. Seated barely did.
+corner: right
+---
+[tiergroup]
+letter: C
+- Floor calf raises: no stretch, tiny range
+- Jump rope: can't keep adding weight
+---
+[tiergroup]
+letter: B
+- Seated calf raise: bent knee, mostly the lower calf
+image: seated-calf-raise
+---
+[tiergroup]
+letter: A
+- Smith calf raise: stable, add a step for stretch
+- Donkey calf raise: straight knees, big stretch
+- Single-leg DB raise: deep stretch, hard to load heavy
+---
+[tiergroup]
+letter: S
+- Standing calf machine: straight knees, deep stretch, easy load
+- Leg press calf raise: heavy, stable, safe deep stretch
+image: standing-calf-raise, leg-press-calf-raise
+---
+[explainer]
+label: the fix
+headline: Only do the **bottom half**
+body: Drop all the way into the stretch, come up halfway. In a 2023 study, that grew calves more than full reps.
+corner: left
+image: leg-press-calf-raise
+---
+[cta]
+headline: Pick one. 2 hard sets. **Twice a week.**
+body: One from S or A, 6-10 reps, bottom half only. Simple wins.
+action: Follow for glutes ranked next
+image: rep-thumbs-up
+
+=== THU | creatine-forms-ranked ===
+[cover]
+title: Your fancy creatine lost to the
+accent: $20 tub
+sub: (every form, ranked)
+image: rep-creatine
+---
+[explainer]
+label: the short version
+headline: It's all creatine. **One** has the proof.
+body: Monohydrate is the form used in nearly all the research. The fancy versions cost more and haven't beaten it.
+corner: right
+---
+[tiergroup]
+letter: C
+- Liquid creatine: breaks down sitting in liquid
+- Creatine gummies: some tested way under label
+- Creatine HCl: expensive, no proof it beats mono
+---
+[tiergroup]
+letter: B
+- Buffered creatine: tested vs mono, didn't beat it
+- Creatine nitrate: barely any research yet
+---
+[tiergroup]
+letter: S
+- Monohydrate: most studied, cheapest per serving
+- Micronized monohydrate: same thing, mixes easier
+---
+[explainer]
+label: how to take it
+headline: **3-5 g** every day
+body: Any time of day. Loading is optional. Rest days too.
+corner: center
+image: rep-creatine
+---
+[cta]
+headline: Simple wins. Even in the tub.
+body: Plain monohydrate, 3-5 g a day. Don't pay extra for a **fancy label**.
+action: Save this before your next order
+image: rep-shaker
+
+=== FRI | hardest-muscles-to-grow ===
+[cover]
+title: Your stubborn muscle made
+accent: S tier
+sub: (hardest muscles to grow, ranked)
+image: lateral-raise
+---
+[explainer]
+label: how to read this
+headline: C = easy. | **S = hardest.**
+body: Some muscles grow from almost anything. Others need direct work, twice a week, or they stay small.
+corner: right
+image: rep-thumbs-up
+---
+[tiergroup]
+letter: C
+- Traps: grow from almost every pull
+- Glutes: squats and hinges hit them hard
+- Quads: big muscle, responds fast to hard sets
+---
+[tiergroup]
+letter: B
+- Chest: grows once you train the stretch
+- Biceps: small, but everyone trains them
+- Back: easy once you feel your lats
+---
+[tiergroup]
+letter: A
+- Hamstrings: everyone skips the curl
+- Triceps: pushdowns miss the long head
+- Rear delts: almost nobody trains them
+---
+[tiergroup]
+letter: S
+- Calves: genetics matter more here than anywhere
+- Side delts: presses barely touch them
+---
+[explainer]
+label: the fix
+headline: Hard muscle? **Train it directly.**
+body: Calves and side delts won't grow from squats and presses. 2 hard sets of raises, twice a week.
+corner: left
+image: leg-press-calf-raise
+---
+[cta]
+headline: Which one won't grow for **you**?
+body: Drop it below. REP will tell you what to fix.
+action: Comment your muscle
+image: rep-thumbs-up
