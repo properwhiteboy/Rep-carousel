@@ -1,0 +1,351 @@
+{
+  "week": "2026-12-07",
+  "baseUrl": "https://properwhiteboy.github.io/Rep-carousel/",
+  "posts": [
+    {
+      "day": "MON",
+      "date": "2026-12-07",
+      "slug": "triceps-tier-list",
+      "folder": "output/2026-12-07/mon-triceps-tier-list/",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-06.jpg"
+        },
+        {
+          "n": 7,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/slide-07.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-07.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-07.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/video.mp4",
+      "videoSeconds": 19.5,
+      "warnings": [
+        "Slide 3 [tiergroup]: no image for Kickbacks, Bench dips, Diamond push-ups (left blank).",
+        "Slide 4 [tiergroup]: no image for Cable pushdown, Skull crushers, Dips (left blank).",
+        "Slide 5 [tiergroup]: no image for Machine dips, Overhead DB extension (left blank)."
+      ]
+    },
+    {
+      "day": "TUE",
+      "date": "2026-12-08",
+      "slug": "gym-splits-ranked",
+      "folder": "output/2026-12-07/tue-gym-splits-ranked/",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-06.jpg"
+        },
+        {
+          "n": 7,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/slide-07.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-07.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-07.jpg"
+        },
+        {
+          "n": 8,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/slide-08.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-08.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-08.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/video.mp4",
+      "videoSeconds": 22.5,
+      "warnings": [
+        "Slide 3 [tiergroup]: no image for Bro split, Random daily workouts (left blank).",
+        "Slide 4 [tiergroup]: no image for PPL once a week, Full body 2x, Arnold split x2 (left blank).",
+        "Slide 5 [tiergroup]: no image for Full body 3x (left blank).",
+        "Slide 6 [tiergroup]: no image for Upper/lower, PPL x2 (left blank)."
+      ]
+    },
+    {
+      "day": "WED",
+      "date": "2026-12-09",
+      "slug": "calves-tier-list",
+      "folder": "output/2026-12-07/wed-calves-tier-list/",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-06.jpg"
+        },
+        {
+          "n": 7,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/slide-07.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-07.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-07.jpg"
+        },
+        {
+          "n": 8,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/slide-08.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-08.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-08.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/video.mp4",
+      "videoSeconds": 22.5,
+      "warnings": [
+        "Slide 2 [explainer]: no image for REP expression (left blank).",
+        "Slide 3 [tiergroup]: no image for Floor calf raises, Jump rope (left blank).",
+        "Slide 5 [tiergroup]: no image for Smith calf raise, Donkey calf raise, Single-leg DB raise (left blank)."
+      ]
+    },
+    {
+      "day": "THU",
+      "date": "2026-12-10",
+      "slug": "creatine-forms-ranked",
+      "folder": "output/2026-12-07/thu-creatine-forms-ranked/",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-06.jpg"
+        },
+        {
+          "n": 7,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/slide-07.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-07.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-07.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/video.mp4",
+      "videoSeconds": 19.5,
+      "warnings": [
+        "Slide 2 [explainer]: no image for REP expression (left blank).",
+        "Slide 3 [tiergroup]: no image for Liquid creatine, Creatine gummies, Creatine HCl (left blank).",
+        "Slide 4 [tiergroup]: no image for Buffered creatine, Creatine nitrate (left blank).",
+        "Slide 5 [tiergroup]: no image for Monohydrate, Micronized monohydrate (left blank)."
+      ]
+    },
+    {
+      "day": "FRI",
+      "date": "2026-12-11",
+      "slug": "hardest-muscles-to-grow",
+      "folder": "output/2026-12-07/fri-hardest-muscles-to-grow/",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-06.jpg"
+        },
+        {
+          "n": 7,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/slide-07.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-07.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-07.jpg"
+        },
+        {
+          "n": 8,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/slide-08.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-08.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-08.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/video.mp4",
+      "videoSeconds": 22.5,
+      "warnings": [
+        "Slide 3 [tiergroup]: no image for Traps, Glutes, Quads (left blank).",
+        "Slide 4 [tiergroup]: no image for Chest, Biceps, Back (left blank).",
+        "Slide 5 [tiergroup]: no image for Hamstrings, Triceps, Rear delts (left blank).",
+        "Slide 6 [tiergroup]: no image for Calves, Side delts (left blank)."
+      ]
+    }
+  ],
+  "skipped": []
+}
