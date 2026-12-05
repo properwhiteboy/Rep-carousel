@@ -105,7 +105,8 @@ localStorage fallback), New / Saved (open, duplicate, delete); Export dialog wit
 Reel slides (9:16 ZIP) and Reel video; ZIPs and files named after the cover title in slide order.
 Download Reel MP4 (`makeSlidesVideo`) joins the 9:16 slides (`reelCanvas`) into one 1080×1920 MP4 with cuts:
 cover 1.5 s, every other slide 2.5 s (`SLIDES_VID_SEC`), named `<cover-title>-reel.mp4`.
-Export → Publish slides commits both PNG sets plus that MP4 to `posts/<cover-title>-<date>/` on `main` via the GitHub
+Export → Publish slides commits both PNG sets, the 9:16 slides as JPEG quality 90 (`<cover-title>-reel-NN.jpg`,
+same canvas as the reel PNG, for TikTok), plus that MP4 to `posts/<cover-title>-<date>/` on `main` via the GitHub
 Git Data API (one commit, token in localStorage `rep.ghToken`), which redeploys Pages; `posts/` is
 owner content, so never delete or rewrite it in feature branches.
 Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxed hosts).

@@ -1587,7 +1587,8 @@ Use lighter weights and slow down the lowering phase.`;
     const group = (title, list) => list.length ? `<div class="pub-group"><h4>${esc(title)}</h4>${
       list.map((f) => `<a href="${esc(PUB.site + f.path)}" target="_blank" rel="noopener">${esc(PUB.site + f.path)}</a>`).join('')}</div>` : '';
     $('pubList').innerHTML = group('Carousel 4:5 (1080×1350)', files.filter((f) => !f.reel && !f.video)) +
-      group('Reel 9:16 (1080×1920)', files.filter((f) => f.reel)) + group('Reel video MP4 (1080×1920)', files.filter((f) => f.video));
+      group('Reel 9:16 (1080×1920)', files.filter((f) => f.reel)) +
+      group('Reel 9:16 JPG for TikTok (1080×1920)', files.filter((f) => f.jpg)) + group('Reel video MP4 (1080×1920)', files.filter((f) => f.video));
     const nv = files.filter((f) => f.video).length;
     $('pubCount').textContent = `${files.length - nv} slide links${nv ? ' + video' : ''}${live ? '' : ' (going live shortly)'}`;
     $('pubResult').hidden = false;
@@ -1632,17 +1633,24 @@ Use lighter weights and slow down the lowering phase.`;
         return;
       }
       const files = [];
-      const total = slides.length * 2;
+      const total = slides.length * 3;
+      const upload = async (blob, file, extra) => {
+        btn.textContent = `Uploading ${files.length + 1}/${total}`;
+        const b = await gh('/git/blobs', { token, method: 'POST', body: { content: await blobB64(blob), encoding: 'base64' } });
+        files.push({ path: `${folder}/${file}`, sha: b.sha, ...extra });
+      };
       for (const reel of [false, true]) {
         for (let i = 0; i < slides.length; i++) {
           const n = files.length + 1;
           btn.textContent = `Rendering ${n}/${total}`;
           pubMsg(`Rendering and uploading slide ${n} of ${total}…`);
-          const file = `${name}${reel ? '-reel' : ''}-${String(i + 1).padStart(2, '0')}.png`;
-          const blob = await (reel ? reelBlob(i) : exportBlob(i));
-          btn.textContent = `Uploading ${n}/${total}`;
-          const b = await gh('/git/blobs', { token, method: 'POST', body: { content: await blobB64(blob), encoding: 'base64' } });
-          files.push({ path: `${folder}/${file}`, sha: b.sha, reel });
+          const base = `${name}${reel ? '-reel' : ''}-${String(i + 1).padStart(2, '0')}`;
+          if (!reel) { await upload(await exportBlob(i), base + '.png', { reel }); continue; }
+          // 9:16: the PNG plus the same canvas as a JPEG (quality 90) for TikTok photo posts, which reject PNG
+          const cv = reelCanvas(i);
+          await upload(await new Promise((res) => cv.toBlob(res, 'image/png')), base + '.png', { reel });
+          pubMsg(`Uploading ${base}.jpg…`);
+          await upload(await new Promise((res) => cv.toBlob(res, 'image/jpeg', 0.9)), base + '.jpg', { jpg: true });
         }
       }
       let vidNote = '';
@@ -1674,7 +1682,7 @@ Use lighter weights and slow down the lowering phase.`;
         const t = await gh('/git/trees', { token, method: 'POST', body: { base_tree: base.tree.sha, tree } });
         const c = await gh('/git/commits', {
           token, method: 'POST',
-          body: { message: `Publish ${folder} (${slides.length} slides, 4:5 and 9:16${files.some((f) => f.video) ? ', reel MP4' : ''})`, tree: t.sha, parents: [head] },
+          body: { message: `Publish ${folder} (${slides.length} slides, 4:5 and 9:16 PNG, 9:16 JPG${files.some((f) => f.video) ? ', reel MP4' : ''})`, tree: t.sha, parents: [head] },
         });
         try {
           await gh(`/git/refs/heads/${PUB.branch}`, { token, method: 'PATCH', body: { sha: c.sha, force: false } });

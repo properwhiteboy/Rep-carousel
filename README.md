@@ -21,7 +21,8 @@ Single-page web app that turns structured text plus your uploaded images into br
   (CTA included) 2.5 s, straight cuts.
 - Publish slides (Export → Publish slides): renders every slide in both sizes and commits them in one
   commit to `posts/<cover-title>-<YYYY-MM-DD>/` on `main` (`<cover-title>-01.png` … for 4:5,
-  `<cover-title>-reel-01.png` … for 9:16) plus the Reel MP4 as `<cover-title>-reel.mp4`. That push redeploys GitHub Pages, so each slide gets a public
+  `<cover-title>-reel-01.png` … for 9:16, and the same 9:16 slides as JPEGs at quality 90,
+  `<cover-title>-reel-01.jpg` …, for TikTok photo posts, which reject PNG) plus the Reel MP4 as `<cover-title>-reel.mp4`. That push redeploys GitHub Pages, so each slide gets a public
   URL like `https://ashtontraudt.github.io/Rep-carousel/posts/<folder>/<file>.png`; the dialog lists
   them (with Copy all links) and waits until they are live. Publishing the same cover title again on
   the same day replaces that folder. Needs a fine-grained GitHub token limited to the Rep-carousel
