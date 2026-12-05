@@ -49,6 +49,14 @@
       "bytes": 1654903
     },
     {
+      "file": "lateral-raise.png",
+      "bytes": 965443
+    },
+    {
+      "file": "leg-press-calf-raise.png",
+      "bytes": 2011840
+    },
+    {
       "file": "preacher-curl.png.PNG",
       "bytes": 1692268
     },
@@ -81,6 +89,10 @@
       "bytes": 1530569
     },
     {
+      "file": "rep-checking-watch.png",
+      "bytes": 1452238
+    },
+    {
       "file": "rep-citrulline.PNG",
       "bytes": 1493786
     },
@@ -101,6 +113,14 @@
       "bytes": 1735545
     },
     {
+      "file": "rep-shaker.png",
+      "bytes": 1197239
+    },
+    {
+      "file": "rep-side-pose.png",
+      "bytes": 1357052
+    },
+    {
       "file": "rep-sleeping.PNG",
       "bytes": 1469704
     },
@@ -117,6 +137,10 @@
       "bytes": 1218736
     },
     {
+      "file": "rep-tier-board.png",
+      "bytes": 1414122
+    },
+    {
       "file": "reverse-curl.png.PNG",
       "bytes": 1362846
     },
@@ -125,8 +149,16 @@
       "bytes": 1632677
     },
     {
+      "file": "seated-calf-raise.png",
+      "bytes": 2053729
+    },
+    {
       "file": "spider-curl.png.PNG",
       "bytes": 1211081
+    },
+    {
+      "file": "standing-calf-raise.png",
+      "bytes": 1783184
     },
     {
       "file": "standing-db-curl.png.PNG",
