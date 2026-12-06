@@ -110,6 +110,7 @@ corner: right
 letter: C
 - Floor calf raises: no stretch, tiny range
 - Jump rope: can't keep adding weight
+image: floor-calf-raise, jump-rope
 ---
 [tiergroup]
 letter: B
@@ -121,6 +122,7 @@ letter: A
 - Smith calf raise: stable, add a step for stretch
 - Donkey calf raise: straight knees, big stretch
 - Single-leg DB raise: deep stretch, hard to load heavy
+image: smith-calf-raise, donkey-calf-raise, single-leg-db-calf-raise
 ---
 [tiergroup]
 letter: S
