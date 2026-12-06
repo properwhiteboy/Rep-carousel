@@ -105,6 +105,7 @@ label: why
 headline: Bent knees skip the calf you can see
 body: The diamond part of your calf crosses the knee. Bend it and it goes slack. In a 2023 study, **standing** raises grew it. Seated barely did.
 corner: right
+image: rep-calf-point
 ---
 [tiergroup]
 letter: C
@@ -155,6 +156,7 @@ label: the short version
 headline: It's all creatine. **One** has the proof.
 body: Monohydrate is the form used in nearly all the research. The fancy versions cost more and haven't beaten it.
 corner: right
+image: rep-one-finger
 ---
 [tiergroup]
 letter: C
