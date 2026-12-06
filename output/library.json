@@ -57,8 +57,16 @@
       "bytes": 1132952
     },
     {
+      "file": "donkey-calf-raise.png",
+      "bytes": 1740813
+    },
+    {
       "file": "drag-curl.png.PNG",
       "bytes": 1164017
+    },
+    {
+      "file": "floor-calf-raise.png",
+      "bytes": 1054672
     },
     {
       "file": "hammer-curl.png.PNG",
@@ -67,6 +75,10 @@
     {
       "file": "incline-db-press.PNG",
       "bytes": 1654903
+    },
+    {
+      "file": "jump-rope.png",
+      "bytes": 1636488
     },
     {
       "file": "lateral-raise.png",
@@ -197,8 +209,16 @@
       "bytes": 1883328
     },
     {
+      "file": "single-leg-db-calf-raise.png",
+      "bytes": 1420504
+    },
+    {
       "file": "skull-crusher.png",
       "bytes": 1272507
+    },
+    {
+      "file": "smith-calf-raise.png",
+      "bytes": 2154208
     },
     {
       "file": "spider-curl.png.PNG",
