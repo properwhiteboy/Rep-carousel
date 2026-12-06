@@ -161,16 +161,19 @@ letter: C
 - Liquid creatine: breaks down sitting in liquid
 - Creatine gummies: some tested way under label
 - Creatine HCl: expensive, no proof it beats mono
+image: liquid-creatine, creatine-gummies, creatine-capsules
 ---
 [tiergroup]
 letter: B
 - Buffered creatine: tested vs mono, didn't beat it
 - Creatine nitrate: barely any research yet
+image: rep-pill-bottle-shrug, rep-confused-tub
 ---
 [tiergroup]
 letter: S
 - Monohydrate: most studied, cheapest per serving
 - Micronized monohydrate: same thing, mixes easier
+image: rep-creatine, rep-scooping-creatine
 ---
 [explainer]
 label: how to take it
