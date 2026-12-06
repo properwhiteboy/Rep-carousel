@@ -60,21 +60,25 @@ image: rep-checking-watch
 letter: C
 - Bro split: chest once, then 6 days of nothing
 - Random daily workouts: no plan, nothing to beat
+image: db-bench-press, rep-holding-paper
 ---
 [tiergroup]
 letter: B
 - PPL once a week: good split, half the frequency
 - Full body 2x: twice a week, but sessions drag
 - Arnold split x2: 6 days for what upper/lower does in 4
+image: pull-up, back-squat, arms-cover
 ---
 [tiergroup]
 letter: A
 - Full body 3x: great frequency, long sessions add up
+image: rep-clipboard
 ---
 [tiergroup]
 letter: S
 - Upper/lower: twice a week in only 4 days
 - PPL x2: twice a week, if you show up 6
+image: rep-one-finger-barbell, rep-two-fingers-box
 ---
 [explainer]
 label: the real test
