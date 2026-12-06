@@ -325,12 +325,7 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/video.mp4",
       "videoSeconds": 22.5,
-      "warnings": [
-        "Slide 3 [tiergroup]: no image for Traps, Glutes, Quads (left blank).",
-        "Slide 4 [tiergroup]: no image for Chest, Biceps, Back (left blank).",
-        "Slide 5 [tiergroup]: no image for Hamstrings, Triceps, Rear delts (left blank).",
-        "Slide 6 [tiergroup]: no image for Calves, Side delts (left blank)."
-      ]
+      "warnings": []
     }
   ],
   "skipped": []

@@ -57,6 +57,10 @@
       "bytes": 1229516
     },
     {
+      "file": "db-shrug.png",
+      "bytes": 1541088
+    },
+    {
       "file": "diamond-push-up.png",
       "bytes": 1323697
     },
@@ -79,6 +83,14 @@
     {
       "file": "hammer-curl.png.PNG",
       "bytes": 1196626
+    },
+    {
+      "file": "hip-abduction.png",
+      "bytes": 2024772
+    },
+    {
+      "file": "hip-thrust.png",
+      "bytes": 1822472
     },
     {
       "file": "incline-db-press.PNG",
@@ -217,8 +229,16 @@
       "bytes": 1362846
     },
     {
+      "file": "reverse-pec-deck.png",
+      "bytes": 1484868
+    },
+    {
       "file": "rope-pushdown.png.PNG",
       "bytes": 1632677
+    },
+    {
+      "file": "seated-cable-row.png",
+      "bytes": 1633828
     },
     {
       "file": "seated-calf-raise.png",
@@ -231,6 +251,10 @@
     {
       "file": "seated-dip-machine.png",
       "bytes": 1883328
+    },
+    {
+      "file": "seated-leg-curl.png",
+      "bytes": 1619160
     },
     {
       "file": "single-leg-db-calf-raise.png",
