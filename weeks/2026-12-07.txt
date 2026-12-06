@@ -207,23 +207,27 @@ letter: C
 - Traps: grow from almost every pull
 - Glutes: squats and hinges hit them hard
 - Quads: big muscle, responds fast to hard sets
+image: db-shrug, hip-thrust, back-squat
 ---
 [tiergroup]
 letter: B
 - Chest: grows once you train the stretch
 - Biceps: small, but everyone trains them
 - Back: easy once you feel your lats
+image: db-bench-press, Biceps-cover, seated-cable-row
 ---
 [tiergroup]
 letter: A
 - Hamstrings: everyone skips the curl
 - Triceps: pushdowns miss the long head
 - Rear delts: almost nobody trains them
+image: seated-leg-curl, rope-pushdown, reverse-pec-deck
 ---
 [tiergroup]
 letter: S
 - Calves: genetics matter more here than anywhere
 - Side delts: presses barely touch them
+image: standing-calf-raise, lateral-raise
 ---
 [explainer]
 label: the fix
