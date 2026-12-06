@@ -15,19 +15,22 @@ image: rep-side-pose
 [tiergroup]
 letter: C
 - Kickbacks: almost no tension at the stretch
-- Bench dips: rough on shoulders, hard to load
 - Diamond push-ups: hard to keep adding weight
+- Bench dips: rough on shoulders, hard to load
+image: db-kickback, diamond-push-up
 ---
 [tiergroup]
 letter: B
 - Cable pushdown: easy to load, no overhead stretch
 - Skull crushers: solid, elbows don't love them heavy
 - Dips: hits every head, machine version's better
+image: rope-pushdown, skull-crusher, dips
 ---
 [tiergroup]
 letter: A
 - Machine dips: same press, stable, easy to load
 - Overhead DB extension: big stretch, awkward to load heavy
+image: seated-dip-machine, seated-db-overhead-extension
 ---
 [tiergroup]
 letter: S
