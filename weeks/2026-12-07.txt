@@ -16,7 +16,6 @@ image: rep-side-pose
 letter: C
 - Kickbacks: almost no tension at the stretch
 - Diamond push-ups: hard to keep adding weight
-- Bench dips: rough on shoulders, hard to load
 image: db-kickback, diamond-push-up
 ---
 [tiergroup]
@@ -38,7 +37,7 @@ letter: S
 image: overhead-extension
 ---
 [cta]
-headline: You don't need all **9**
+headline: You don't need all **8**
 body: Overhead cable extension + machine dips. 2 hard sets each, 6-10 reps, 0-1 left. Simple wins.
 action: Follow for calves ranked Wednesday
 image: arms-cover
