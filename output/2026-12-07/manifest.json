@@ -127,12 +127,7 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/video.mp4",
       "videoSeconds": 22.5,
-      "warnings": [
-        "Slide 3 [tiergroup]: no image for Bro split, Random daily workouts (left blank).",
-        "Slide 4 [tiergroup]: no image for PPL once a week, Full body 2x, Arnold split x2 (left blank).",
-        "Slide 5 [tiergroup]: no image for Full body 3x (left blank).",
-        "Slide 6 [tiergroup]: no image for Upper/lower, PPL x2 (left blank)."
-      ]
+      "warnings": []
     },
     {
       "day": "WED",

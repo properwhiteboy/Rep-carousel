@@ -25,6 +25,10 @@
       "bytes": 1366019
     },
     {
+      "file": "back-squat.png",
+      "bytes": 1394873
+    },
+    {
       "file": "barbell-curl.png.PNG",
       "bytes": 1486626
     },
@@ -35,6 +39,10 @@
     {
       "file": "cable-curl.png.PNG",
       "bytes": 1231700
+    },
+    {
+      "file": "db-bench-press.png",
+      "bytes": 1399761
     },
     {
       "file": "db-kickback.png",
@@ -81,6 +89,10 @@
       "bytes": 1356750
     },
     {
+      "file": "pull-up.png",
+      "bytes": 1170716
+    },
+    {
       "file": "rep-add-plate .PNG",
       "bytes": 1859690
     },
@@ -121,6 +133,14 @@
       "bytes": 2277003
     },
     {
+      "file": "rep-holding-paper.png",
+      "bytes": 1001007
+    },
+    {
+      "file": "rep-one-finger-barbell.png",
+      "bytes": 1317267
+    },
+    {
       "file": "rep-rest-timer.PNG",
       "bytes": 1735545
     },
@@ -151,6 +171,10 @@
     {
       "file": "rep-tier-board.png",
       "bytes": 1414122
+    },
+    {
+      "file": "rep-two-fingers-box.png",
+      "bytes": 1819534
     },
     {
       "file": "reverse-curl.png.PNG",
