@@ -134,6 +134,12 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   reveal when the top tier has one item -> full tier board + CTA pill ("Comment SPLIT..." when the post mentions SPLIT,
   else the `[cta]` action). Text is centred on its ink box; everything inside the Reel safe zone (x 80-960, y 220-1520).
   Instagram Reels use this file; TikTok photo posts keep using `reel-NN.jpg`.
+  Hero images on the hook and S-tier scenes zoom slowly (up to 5%) so held frames keep moving.
+- Voiceover: `weeks/<monday>.voice.md` (same `=== DAY | slug ===` headers; lines `hook:`, one per tier letter, `end:`)
+  makes the same script also write `reel-voiced.mp4` (manifest `voicedVideo` / `voicedSeconds`): Kokoro TTS, owner's
+  voice pick "Deep 3" = 70% am_puck + 30% am_fenrir, speed 1.15, pitch x0.93. Each line starts 0.1 s into its scene and a
+  scene stretches only when its line needs it (line + 0.45 s). `REP_FAKE_TTS=1` swaps in timed beeps for local tests.
+  The workflow installs Python 3.12, espeak-ng and Kokoro (CPU torch) for this.
 - `.github/workflows/render-weeks.yml`: on push to `main` touching `weeks/`, `library/` or `scripts/render-week.js` (or manual), renders,
   commits `output/`, requests a Pages build and waits for the manifests to be live. `output/` is generated; don't
   hand-edit it.

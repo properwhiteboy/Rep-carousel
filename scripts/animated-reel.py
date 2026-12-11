@@ -188,7 +188,7 @@ class Reel:
         if img is not None and bottom - top > 200:
             r = fit(img, 700, bottom - top); cy = top + (bottom - top) / 2
             glow(c, 520, int(cy), int(r.width * 0.62) + 40, int(r.height * 0.55) + 40, pr)
-            put(c, r, 520, cy + 260 * (1 - pr), 1.0, pr)
+            put(c, r, 520, cy + 260 * (1 - pr), 1.0 + 0.05 * clamp((t - 0.75) / 5), pr)
         if sub:
             pp = eo(prog(t, 1.0, 0.35)); put(c, pill(sub, fit_font(sub, INTERB, 42, 760), CHAR), 520, 1470 + 40 * (1 - pp), 1.0, pp)
         return c
@@ -248,7 +248,7 @@ class Reel:
         pb = back(prog(t, 0.25, 0.45), 2.2); put(c, b, 520, 600, pb if pb > 0 else 0)
         pr = eo(prog(t, 0.7, 0.6)); im = IMG(img)
         if im is not None:
-            r = fit(im, 620, 540); glow(c, 520, 1040, 400, 330, pr); put(c, r, 520, 1030, 0.75 + 0.25 * pr, pr)
+            r = fit(im, 620, 540); glow(c, 520, 1040, 400, 330, pr); put(c, r, 520, 1030, (0.75 + 0.25 * pr) * (1 + 0.05 * clamp((t - 1.3) / 5)), pr)
         pn = eo(prog(t, 1.1, 0.4))
         if pn > 0:
             nl = tlayer(name.upper(), fit_font(name.upper(), ANTON, 80, 860), CHAR); put(c, nl, 520, 1370 + 30 * (1 - pn), 1.0, pn)
@@ -279,12 +279,15 @@ class Reel:
             pc = eo(prog(t, 1.4, 0.4)); put(c, pill(self.cta, fit_font(self.cta, INTERB, 36, 780), OR), 520, 1478, 1.0, pc)
         return c
 
-    def scenes(self):
-        sc = [(2.2, self.hook)]
+    def scenes(self, need=None):
+        """[(key, seconds, frame_fn)]. need: {key: seconds of voice} stretches a scene to fit its line (+0.45 s)."""
+        sc = [('hook', 2.2, self.hook)]
         for i, (L, items) in enumerate(self.tiers):
-            if i == len(self.tiers) - 1 and len(items) == 1: sc.append((3.0, lambda t, L=L, it=items[0]: self.only(t, L, it)))
-            else: sc.append((round(1.6 + 0.4 * len(items), 1), lambda t, L=L, it=items: self.tier(t, L, it)))
-        sc.append((3.3, self.board)); return sc
+            if i == len(self.tiers) - 1 and len(items) == 1: sc.append((L, 3.0, lambda t, L=L, it=items[0]: self.only(t, L, it)))
+            else: sc.append((L, round(1.6 + 0.4 * len(items), 1), lambda t, L=L, it=items: self.tier(t, L, it)))
+        sc.append(('end', 3.3, self.board))
+        need = need or {}
+        return [(k, round(max(d, need[k] + 0.45) if k in need else d, 2), fn) for k, d, fn in sc]
 
 
 def build(post):
@@ -306,10 +309,12 @@ def build(post):
     return Reel(cover, tiers, cta_text)
 
 
-def render(reel, out):
+def render(reel, out, need=None, voice=None):
+    """Write the Reel to out; with voice ({key: float32 24 kHz}) each line starts 0.1 s into its scene."""
+    scenes = reel.scenes(need)
     parts, tmpd = [], out + '.parts'
     os.makedirs(tmpd, exist_ok=True)
-    for i, (dur, fn) in enumerate(reel.scenes()):
+    for i, (_, dur, fn) in enumerate(scenes):
         part = os.path.join(tmpd, f'{i:02d}.mp4'); tmp = part + '.tmp.mp4'
         p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                               '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
@@ -319,12 +324,71 @@ def render(reel, out):
         os.replace(tmp, part); parts.append(part)
     lst = os.path.join(tmpd, 'list.txt')
     with open(lst, 'w') as f: f.writelines(f"file '{x}'\n" for x in parts)
+    total = sum(int(round(d * FPS)) for _, d, _ in scenes) / FPS
     tmp = out + '.tmp.mp4'
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', '-movflags', '+faststart', tmp], check=True)
+    cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst]
+    wav = None
+    if voice:
+        import numpy as np, wave
+        track = np.zeros(int(total * SR) + SR, dtype=np.float32); at = 0.0
+        for k, dur, _ in scenes:
+            a = voice.get(k)
+            if a is not None:
+                i0 = int((at + 0.1) * SR); track[i0:i0 + len(a)] += a[:max(0, len(track) - i0)]
+            at += int(round(dur * FPS)) / FPS
+        pk = float(np.abs(track).max() or 1); track = (track / pk * 0.89 * 32767).astype('<i2')
+        wav = os.path.join(tmpd, 'voice.wav')
+        with wave.open(wav, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(track.tobytes())
+        cmd += ['-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-t', f'{total:.3f}']
+    else:
+        cmd += ['-c', 'copy']
+    subprocess.run(cmd + ['-movflags', '+faststart', tmp], check=True)
     os.replace(tmp, out)
-    for x in parts + [lst]: os.remove(x)
+    for x in parts + [lst] + ([wav] if wav else []): os.remove(x)
     os.rmdir(tmpd)
-    return sum(d for d, _ in reel.scenes())
+    return total
+
+
+# ---------- voiceover (weeks/<monday>.voice.md, Kokoro TTS) ----------
+# File format: the same "=== FRI | slug ===" headers as the week file, then one line per scene:
+#   hook: ...   C: ...   B: ...   A: ...   S: ...   end: ...   (any tier letter; skip a key for no line there)
+# Voice "Deep 3" (owner's pick, Dec 2026): 70% am_puck + 30% am_fenrir, speed 1.15, pitch x0.93.
+SR = 24000
+VOICE_MIX, VOICE_SPEED, VOICE_PITCH = (('am_puck', 0.7), ('am_fenrir', 0.3)), 1.15, 0.93
+
+def voice_scripts(week):
+    f = os.path.join(ROOT, 'weeks', week + '.voice.md')
+    if not os.path.exists(f): return {}
+    out, cur = {}, None
+    for line in open(f).read().split('\n'):
+        h = re.match(r'^\s*={3,}\s*([A-Za-z]{3})[A-Za-z]*\s*\|\s*([a-z0-9-]+)\s*={3,}\s*$', line)
+        if h: cur = out.setdefault((h.group(1).upper(), h.group(2)), {}); continue
+        kv = re.match(r'^\s*(hook|end|[SABCDFsabcdf])\s*:\s*(.+)$', line)
+        if kv and cur is not None:
+            k = kv.group(1); cur[k if k in ('hook', 'end') else k.upper()] = kv.group(2).strip()
+    return out
+
+_tts = None
+def speak(lines):
+    """{key: text} -> {key: float32 mono 24 kHz}. REP_FAKE_TTS=1 makes timed beeps (for testing without Kokoro)."""
+    global _tts
+    import numpy as np
+    if os.environ.get('REP_FAKE_TTS'):
+        return {k: (0.2 * np.sin(np.arange(int(SR * len(v.split()) / 3.2)) * 2 * np.pi * 220 / SR)).astype(np.float32) for k, v in lines.items()}
+    from kokoro import KPipeline
+    if _tts is None:
+        p = KPipeline(lang_code='a'); _tts = (p, sum(w * p.load_voice(n) for n, w in VOICE_MIX))
+    p, voice = _tts; out = {}
+    for k, text in lines.items():
+        a = np.concatenate([np.asarray(x, dtype=np.float32) for _, _, x in p(text, voice=voice, speed=VOICE_SPEED)])
+        # pitch down without changing length: resample to a longer clip, then time-compress back (ffmpeg, file to file)
+        src, dst = f'/tmp/rep-tts-{k}.f32', f'/tmp/rep-tts-{k}-out.f32'
+        a.tofile(src)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', src,
+                        '-af', f'asetrate={SR * VOICE_PITCH:.0f},aresample={SR},atempo={1 / VOICE_PITCH:.5f}',
+                        '-f', 'f32le', '-ar', str(SR), '-ac', '1', dst], check=True)
+        out[k] = np.fromfile(dst, dtype=np.float32); os.remove(src); os.remove(dst)
+    return out
 
 
 def main(weeks):
@@ -334,7 +398,7 @@ def main(weeks):
         wf, od = os.path.join(wdir, week + '.txt'), os.path.join(OUT, week)
         mf = os.path.join(od, 'manifest.json')
         if not os.path.exists(wf) or not os.path.exists(mf): continue
-        manifest = json.load(open(mf)); base = manifest.get('baseUrl', '')
+        manifest = json.load(open(mf)); base = manifest.get('baseUrl', ''); scripts = voice_scripts(week)
         for post in split_week(open(wf).read()):
             entry = next((p for p in manifest['posts'] if p['day'] == post['day'] and p['slug'] == post['slug']), None)
             if entry is None: continue   # render-week skipped it (missing images etc.)
@@ -344,6 +408,12 @@ def main(weeks):
             secs = render(reel, os.path.join(od, folder, 'reel-animated.mp4'))
             entry['animatedVideo'] = f"{base}output/{week}/{folder}/reel-animated.mp4"; entry['animatedSeconds'] = round(secs, 1)
             print(f"{week} {post['day']} {post['slug']}: animated reel {secs:.1f}s")
+            lines = scripts.get((post['day'], post['slug']))
+            if lines:
+                audio = speak(lines); need = {k: len(a) / SR for k, a in audio.items()}
+                vs = render(reel, os.path.join(od, folder, 'reel-voiced.mp4'), need, audio)
+                entry['voicedVideo'] = f"{base}output/{week}/{folder}/reel-voiced.mp4"; entry['voicedSeconds'] = round(vs, 1)
+                print(f"{week} {post['day']} {post['slug']}: voiced reel {vs:.1f}s")
         with open(mf, 'w') as f: f.write(json.dumps(manifest, indent=2) + '\n')
 
 

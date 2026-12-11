@@ -34,13 +34,19 @@ jobs:
         with:
           node-version: 22
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'   # Kokoro TTS needs < 3.13
+
       - name: Install Playwright (Chromium) and ffmpeg
         run: |
           sudo apt-get update -q
-          sudo apt-get install -y -q ffmpeg
+          sudo apt-get install -y -q ffmpeg espeak-ng
           npm install --no-save --no-package-lock playwright@1.49.1
           npx playwright install --with-deps chromium
-          python3 -m pip install -q --user pillow fonttools brotli
+          python -m pip install -q pillow fonttools brotli numpy
+          # Kokoro voice for Reel voiceovers (weeks/<monday>.voice.md); CPU-only torch
+          python -m pip install -q "kokoro>=0.9.4" soundfile torch --extra-index-url https://download.pytorch.org/whl/cpu
 
       - name: Pick weeks to render
         id: pick
@@ -56,7 +62,7 @@ jobs:
             changed="$(git diff --name-only "$BEFORE" "$GITHUB_SHA")"
             # a library or render-script change can affect any week, so render them all; otherwise only the week files that changed
             if ! grep -qE '^(library/|scripts/render-week\.js$|scripts/animated-reel\.py$)' <<<"$changed"; then
-              weeks="$(grep -E '^weeks/[^/]+\.txt$' <<<"$changed" | sed -E 's#^weeks/##; s#\.txt$##' | tr '\n' ' ')"
+              weeks="$(grep -E '^weeks/[^/]+\.(txt|voice\.md)$' <<<"$changed" | sed -E 's#^weeks/##; s#\.(txt|voice\.md)$##' | sort -u | tr '\n' ' ')"
             fi
           fi
           echo "weeks=$weeks" >> "$GITHUB_OUTPUT"
@@ -72,7 +78,7 @@ jobs:
           echo "Pages URL: $PAGES_BASE_URL"
           node scripts/render-week.js $WEEKS
           # animated 9:16 Reel (reel-animated.mp4) for every tier-list post; adds animatedVideo to the manifest
-          python3 scripts/animated-reel.py $WEEKS
+          python scripts/animated-reel.py $WEEKS
 
       - name: Commit output
         id: commit
