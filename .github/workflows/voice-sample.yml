@@ -10,11 +10,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Make Kokoro voiced samples
         run: |
           set -e
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg espeak-ng
-          python3 -m pip install -q "kokoro>=0.9.4" soundfile torch --extra-index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q "kokoro>=0.9.4" soundfile torch --extra-index-url https://download.pytorch.org/whl/cpu
           cat > /tmp/tts.py <<'PY'
           import sys, soundfile as sf, numpy as np
           from kokoro import KPipeline
@@ -30,7 +33,7 @@ jobs:
           mkdir -p samples
           starts=(0.15 2.3 5.1 7.9 10.7 13.1)
           for voice in am_michael am_fenrir; do
-            python3 /tmp/tts.py $voice /tmp/$voice
+            python /tmp/tts.py $voice /tmp/$voice
             inputs=(); filt=""; mix=""
             for k in 0 1 2 3 4 5; do
               ms=$(python3 -c "print(int(${starts[$k]}*1000))")
