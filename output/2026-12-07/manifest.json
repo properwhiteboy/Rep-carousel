@@ -60,7 +60,9 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/video.mp4",
       "videoSeconds": 19.5,
-      "warnings": []
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-animated.mp4",
+      "animatedSeconds": 16.1
     },
     {
       "day": "TUE",
@@ -127,7 +129,9 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/video.mp4",
       "videoSeconds": 22.5,
-      "warnings": []
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-animated.mp4",
+      "animatedSeconds": 15.1
     },
     {
       "day": "WED",
@@ -194,7 +198,9 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/video.mp4",
       "videoSeconds": 22.5,
-      "warnings": []
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-animated.mp4",
+      "animatedSeconds": 15.1
     },
     {
       "day": "THU",
@@ -254,7 +260,9 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/video.mp4",
       "videoSeconds": 19.5,
-      "warnings": []
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-animated.mp4",
+      "animatedSeconds": 13.1
     },
     {
       "day": "FRI",
@@ -321,7 +329,9 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/video.mp4",
       "videoSeconds": 22.5,
-      "warnings": []
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-animated.mp4",
+      "animatedSeconds": 16.3
     }
   ],
   "skipped": []

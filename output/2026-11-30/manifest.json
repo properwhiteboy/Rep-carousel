@@ -60,7 +60,9 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/mon-biceps-tier-list/video.mp4",
       "videoSeconds": 19.5,
-      "warnings": []
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/mon-biceps-tier-list/reel-animated.mp4",
+      "animatedSeconds": 16.3
     },
     {
       "day": "TUE",
@@ -240,7 +242,9 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/thu-preworkout-ranked/video.mp4",
       "videoSeconds": 22.5,
-      "warnings": []
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/thu-preworkout-ranked/reel-animated.mp4",
+      "animatedSeconds": 16.1
     },
     {
       "day": "FRI",
