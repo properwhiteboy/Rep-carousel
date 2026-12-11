@@ -34,16 +34,16 @@ jobs:
           VID=output/2026-12-07/fri-hardest-muscles-to-grow/reel-animated.mp4
           mkdir -p samples
           starts=(0.15 2.3 5.1 7.9 10.7 13.1)
-          for job in "puck-fast|am_puck:1|1.18" "puck-fenrir-70-30|am_puck:0.7+am_fenrir:0.3|1.15" "puck-fenrir-50-50|am_puck:0.5+am_fenrir:0.5|1.15"; do
-            IFS='|' read -r voice spec speed <<< "$job"
+          for job in "deep-1|am_fenrir:0.6+am_puck:0.4|1.15|1" "deep-2|am_fenrir:0.4+am_onyx:0.3+am_puck:0.3|1.15|1" "deep-3|am_puck:0.7+am_fenrir:0.3|1.15|0.93" "deep-4|am_fenrir:0.6+am_puck:0.4|1.15|0.95"; do
+            IFS='|' read -r voice spec speed pitch <<< "$job"
             python /tmp/tts.py "$spec" /tmp/$voice $speed
             inputs=(); filt=""; mix=""
             for k in 0 1 2 3 4 5; do
               ms=$(python3 -c "print(int(${starts[$k]}*1000))")
-              inputs+=(-i /tmp/$voice-$k.wav); filt="$filt[$((k+1)):a]adelay=${ms}|${ms}[a$k];"; mix="$mix[a$k]"
+              inputs+=(-i /tmp/$voice-$k.wav); filt="$filt[$((k+1)):a]asetrate=24000*${pitch},aresample=24000,atempo=1/${pitch},adelay=${ms}|${ms}[a$k];"; mix="$mix[a$k]"
             done
             ffmpeg -y -loglevel error -i "$VID" "${inputs[@]}" -filter_complex "${filt}${mix}amix=inputs=6:normalize=0,volume=1.6[a]" \
               -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 160k -shortest samples/fri-voice-kokoro-$voice.mp4
           done
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add samples && git commit -q -m "Kokoro voice samples 3 for the Friday reel" && git push -q origin HEAD:voice-sample
+          git add samples && git commit -q -m "Kokoro voice samples 4 for the Friday reel" && git push -q origin HEAD:voice-sample
