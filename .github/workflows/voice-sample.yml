@@ -1,0 +1,42 @@
+name: Voice sample
+on:
+  push:
+    branches: [voice-sample]
+    paths: ['.github/workflows/voice-sample.yml']
+permissions:
+  contents: write
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make voiced samples
+        run: |
+          set -e
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          python3 -m pip install -q piper-tts
+          V=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US
+          mkdir -p /tmp/v && cd /tmp/v
+          for m in ryan/high/en_US-ryan-high joe/medium/en_US-joe-medium; do
+            curl -sSL -o $(basename $m).onnx "$V/$m.onnx"; curl -sSL -o $(basename $m).onnx.json "$V/$m.onnx.json"
+          done
+          cd "$GITHUB_WORKSPACE"
+          VID=output/2026-12-07/fri-hardest-muscles-to-grow/reel-animated.mp4
+          mkdir -p samples
+          # scene start times (s) and lines
+          starts=(0.15 2.3 5.1 7.9 10.7 13.1)
+          lines=("Your stubborn muscle made S tier." "These grow from almost anything." "These take some actual effort." "Most people skip these." "These only grow if you train them directly." "Comment split for the free program.")
+          for voice in en_US-ryan-high en_US-joe-medium; do
+            inputs=(); filt=""; i=0
+            for k in "${!lines[@]}"; do
+              echo "${lines[$k]}" | python3 -m piper --model /tmp/v/$voice.onnx --length_scale 0.88 --output_file /tmp/v/$voice-$k.wav
+              ms=$(python3 -c "print(int(${starts[$k]}*1000))")
+              inputs+=(-i /tmp/v/$voice-$k.wav); i=$((i+1))
+              filt="$filt[$i:a]adelay=${ms}|${ms}[a$k];"
+            done
+            mix=$(for k in "${!lines[@]}"; do printf "[a$k]"; done)
+            ffmpeg -y -loglevel error -i "$VID" "${inputs[@]}" -filter_complex "${filt}${mix}amix=inputs=${#lines[@]}:normalize=0,volume=1.6[a]" \
+              -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 160k -shortest samples/fri-voice-$voice.mp4
+          done
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add samples && git commit -q -m "Voice samples for the Friday reel" && git push -q origin HEAD:voice-sample
