@@ -331,7 +331,9 @@
       "videoSeconds": 22.5,
       "warnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-animated.mp4",
-      "animatedSeconds": 16.3
+      "animatedSeconds": 16.3,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-voiced.mp4",
+      "voicedSeconds": 20.4
     }
   ],
   "skipped": []
