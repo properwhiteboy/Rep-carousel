@@ -32,7 +32,7 @@ jobs:
           VID=output/2026-12-07/fri-hardest-muscles-to-grow/reel-animated.mp4
           mkdir -p samples
           starts=(0.15 2.3 5.1 7.9 10.7 13.1)
-          for voice in am_michael am_fenrir; do
+          for voice in am_puck am_onyx am_liam am_echo; do
             python /tmp/tts.py $voice /tmp/$voice
             inputs=(); filt=""; mix=""
             for k in 0 1 2 3 4 5; do
@@ -43,4 +43,4 @@ jobs:
               -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 160k -shortest samples/fri-voice-kokoro-$voice.mp4
           done
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add samples && git commit -q -m "Kokoro voice samples for the Friday reel" && git push -q origin HEAD:voice-sample
+          git add samples && git commit -q -m "Kokoro voice samples 2 for the Friday reel" && git push -q origin HEAD:voice-sample
