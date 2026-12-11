@@ -5,7 +5,7 @@ name: Render weeks
 on:
   push:
     branches: [main]
-    paths: ['weeks/**', 'library/**', 'scripts/render-week.js']
+    paths: ['weeks/**', 'library/**', 'scripts/render-week.js', 'scripts/animated-reel.py']
   workflow_dispatch:
     inputs:
       week:
@@ -40,6 +40,7 @@ jobs:
           sudo apt-get install -y -q ffmpeg
           npm install --no-save --no-package-lock playwright@1.49.1
           npx playwright install --with-deps chromium
+          python3 -m pip install -q --user pillow fonttools brotli
 
       - name: Pick weeks to render
         id: pick
@@ -54,7 +55,7 @@ jobs:
           elif [ -n "$BEFORE" ] && ! [[ "$BEFORE" =~ ^0+$ ]] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
             changed="$(git diff --name-only "$BEFORE" "$GITHUB_SHA")"
             # a library or render-script change can affect any week, so render them all; otherwise only the week files that changed
-            if ! grep -qE '^(library/|scripts/render-week\.js$)' <<<"$changed"; then
+            if ! grep -qE '^(library/|scripts/render-week\.js$|scripts/animated-reel\.py$)' <<<"$changed"; then
               weeks="$(grep -E '^weeks/[^/]+\.txt$' <<<"$changed" | sed -E 's#^weeks/##; s#\.txt$##' | tr '\n' ' ')"
             fi
           fi
@@ -70,6 +71,8 @@ jobs:
           export PAGES_BASE_URL="${base:-https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/}"
           echo "Pages URL: $PAGES_BASE_URL"
           node scripts/render-week.js $WEEKS
+          # animated 9:16 Reel (reel-animated.mp4) for every tier-list post; adds animatedVideo to the manifest
+          python3 scripts/animated-reel.py $WEEKS
 
       - name: Commit output
         id: commit

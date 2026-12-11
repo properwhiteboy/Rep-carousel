@@ -127,6 +127,13 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   quality-1 4:4:4 JPG via ffmpeg, for TikTok photo posts; manifest field `reelJpg`), `video.mp4` (ffmpeg, cover 2 s,
   cta 2.5 s, others 3 s), `manifest.json`, and `missing.txt` for posts skipped over missing library images.
   Output PNGs are pixel-identical to editor exports (not byte-identical: different PNG encoder call).
+- `scripts/animated-reel.py` (Pillow + ffmpeg, runs after `render-week.js` in the workflow): for every post with 2+
+  `[tiergroup]` slides writes `output/<week>/<day>-<slug>/reel-animated.mp4` (1080x1920, 30 fps, no audio, about 13-17 s)
+  and adds `animatedVideo` / `animatedSeconds` to that post in `manifest.json`. Scenes: hook from `[cover]` (title,
+  accent, sub as a pill, first image) -> one scene per tier worst to best with a tier progress tracker -> "THE ONLY S TIER"
+  reveal when the top tier has one item -> full tier board + CTA pill ("Comment SPLIT..." when the post mentions SPLIT,
+  else the `[cta]` action). Text is centred on its ink box; everything inside the Reel safe zone (x 80-960, y 220-1520).
+  Instagram Reels use this file; TikTok photo posts keep using `reel-NN.jpg`.
 - `.github/workflows/render-weeks.yml`: on push to `main` touching `weeks/`, `library/` or `scripts/render-week.js` (or manual), renders,
   commits `output/`, requests a Pages build and waits for the manifests to be live. `output/` is generated; don't
   hand-edit it.
