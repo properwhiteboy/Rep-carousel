@@ -139,7 +139,7 @@ image: rep-thumbs-up
 [cover]
 title: You're eating more protein
 accent: than you need
-sub: (5 targets ranked, 1 g per lb didn't win)
+sub: (0.8 g per lb is enough)
 image: rep-sad-chicken-plate
 ---
 [explainer]
@@ -149,39 +149,11 @@ body: A meta-analysis of 49 studies found extra protein stopped adding muscle ar
 corner: right
 image: rep-holding-paper
 ---
-[rank]
-number: 5
-name: 1.5 g per lb
-rating: 1
-reason: Costs more and builds nothing extra.
-image: rep-meal-prep-stack
----
-[rank]
-number: 4
-name: Eating every 3 hours
-rating: 1.5
-reason: Your daily total matters way more than timing.
-image: rep-checking-watch
----
-[rank]
-number: 3
-name: 1 g per lb
-rating: 3
-reason: Works, but it's more than you need.
-image: rep-sad-chicken-plate
----
-[rank]
-number: 2
-name: 0.7 g per lb
-rating: 4
-reason: Where muscle gains level off in the research.
-image: rep-thumbs-up
----
-[rank]
-number: 1
-name: 0.8 g per lb + carbs
-rating: 5
-reason: Covers you, and the carbs fuel your sets.
+[explainer]
+label: The target
+headline: **0.8 g per lb.** | That's it.
+body: It puts you just past where gains level off. 1 g per lb works, it's just more than you need.
+corner: center
 image: rep-chicken-and-rice
 ---
 [explainer]
@@ -199,8 +171,8 @@ image: rep-thumbs-up
 
 === FRI | must-do-exercises ===
 [cover]
-title: You're skipping at least
-accent: 2 of these
+title: You're skipping at least 2
+accent: of these 5 exercises
 sub: (the gaps your big lifts leave)
 image: rep-two-fingers-box
 ---
