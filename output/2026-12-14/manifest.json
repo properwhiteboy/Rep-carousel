@@ -1,0 +1,312 @@
+{
+  "week": "2026-12-14",
+  "baseUrl": "https://properwhiteboy.github.io/Rep-carousel/",
+  "posts": [
+    {
+      "day": "MON",
+      "date": "2026-12-14",
+      "slug": "rest-too-short",
+      "folder": "output/2026-12-14/mon-rest-too-short/",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "tip",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "tip",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-06.jpg"
+        },
+        {
+          "n": 7,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/slide-07.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-07.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-07.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/video.mp4",
+      "videoSeconds": 19.5,
+      "warnings": []
+    },
+    {
+      "day": "TUE",
+      "date": "2026-12-15",
+      "slug": "pull-day",
+      "folder": "output/2026-12-14/tue-pull-day/",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "tip",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "tip",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-06.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/video.mp4",
+      "videoSeconds": 16.5,
+      "warnings": []
+    },
+    {
+      "day": "WED",
+      "date": "2026-12-16",
+      "slug": "abs-ranked",
+      "folder": "output/2026-12-14/wed-abs-ranked/",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-06.jpg"
+        },
+        {
+          "n": 7,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/slide-07.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-07.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-07.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/video.mp4",
+      "videoSeconds": 19.5,
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-animated.mp4",
+      "animatedSeconds": 15.1,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-voiced.mp4",
+      "voicedSeconds": 21.9
+    },
+    {
+      "day": "THU",
+      "date": "2026-12-17",
+      "slug": "protein-target",
+      "folder": "output/2026-12-14/thu-protein-target/",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-06.jpg"
+        },
+        {
+          "n": 7,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-07.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-07.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-07.jpg"
+        },
+        {
+          "n": 8,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-08.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-08.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-08.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/video.mp4",
+      "videoSeconds": 22.5,
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-animated.mp4",
+      "animatedSeconds": 14.9,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-voiced.mp4",
+      "voicedSeconds": 21.0
+    },
+    {
+      "day": "FRI",
+      "date": "2026-12-18",
+      "slug": "must-do-exercises",
+      "folder": "output/2026-12-14/fri-must-do-exercises/",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "tiergroup",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "tip",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-06.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/video.mp4",
+      "videoSeconds": 16.5,
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-animated.mp4",
+      "animatedSeconds": 10.7,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-voiced.mp4",
+      "voicedSeconds": 15.1
+    }
+  ],
+  "skipped": []
+}
