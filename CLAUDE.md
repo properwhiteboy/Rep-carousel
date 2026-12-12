@@ -47,7 +47,7 @@ Reel video. Everything runs in the browser; there is no backend and no build ste
 ## Slide types and syntax
 
 Blocks separated by a `---` line; first line is the type in brackets; fields are `key: value`; list fields use
-`- ` lines. Types: `[cover]` (title, accent, sub, fit), `[tip]` (number, headline, bullets), `[rank]` (number,
+`- ` lines. Types: `[cover]` (title, accent, sub, fit), `[tip]` (number optional, no badge without it; headline, bullets), `[rank]` (number,
 name, rating 0–5 halves ok, reason), `[tier]` (letter, verdict), `[tiergroup]` (letter, items as
 `- Name: reason`, 1–4), `[reference]` (headline, number, breakdown, labels 1–4), `[cta]` (headline, body,
 action), `[explainer]` (label, headline, body, corner).

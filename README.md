@@ -128,6 +128,9 @@ The exercise grid gets all remaining space down to the bottom margin: 1 image = 
 trimmed of transparent padding, scaled as large as fits their cell without cropping, and each label sits
 12px below its image.
 
+`[tip]` `number:` is optional: leave it out and the slide has no number badge (the headline starts at the
+margin).
+
 In `[tip]`, `[tiergroup]` and `[reference]`, lines starting with `- ` always go to the slide's list
 (bullets, items, labels), so the `bullets:` / `items:` / `labels:` line can be left out, e.g. `- Name: reason`
 lines right under `letter:`. Write one label per line: ` | ` inside a label is a line break in that one

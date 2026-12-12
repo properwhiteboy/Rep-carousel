@@ -818,28 +818,32 @@ Use lighter weights and slow down the lowering phase.`;
     },
 
     tip(ctx, f, R) {
-      const num = `#${(f.number || '1').replace(/^#/, '')}`;
-      const bh = 104;
+      // No number given: no badge, the headline starts at the margin.
+      const hasNum = !!(f.number && String(f.number).trim());
+      const num = hasNum ? `#${String(f.number).trim().replace(/^#/, '')}` : '';
+      const bh = hasNum ? 104 : 0;
       ctx.font = HEAD(68);
-      const bw = Math.max(bh, ctx.measureText(num).width + 56);
+      const bw = hasNum ? Math.max(bh, ctx.measureText(num).width + 56) : 0;
       const by = TOP;
-      ctx.save();
-      badgeShadow(ctx);
-      ctx.fillStyle = C.orange;
-      rr(ctx, M, by, bw, bh, bh / 2);
-      ctx.fill();
-      ctx.restore();
-      ctx.fillStyle = C.cream;
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillText(num, M + bw / 2, by + bh / 2 + 3);
-      ctx.textAlign = 'left';
-      ctx.textBaseline = 'alphabetic';
-      // headline beside the badge: up to 2 lines, first line centered on the badge
-      const hx = M + bw + 32;
+      if (hasNum) {
+        ctx.save();
+        badgeShadow(ctx);
+        ctx.fillStyle = C.orange;
+        rr(ctx, M, by, bw, bh, bh / 2);
+        ctx.fill();
+        ctx.restore();
+        ctx.fillStyle = C.cream;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(num, M + bw / 2, by + bh / 2 + 3);
+        ctx.textAlign = 'left';
+        ctx.textBaseline = 'alphabetic';
+      }
+      // headline beside the badge (up to 2 lines, first line centered on the badge), or at the margin
+      const hx = hasNum ? M + bw + 32 : M;
       const ho = HEAD_O(130, 64, { maxW: W - M - hx, maxLines: 2, name: 'Headline' });
       const fit = fitRich(ctx, hint(R, f.headline, 'Headline'), ho);
-      const hy = by + bh / 2 - (fit.size * ho.lh) / 2;
+      const hy = hasNum ? by + bh / 2 - (fit.size * ho.lh) / 2 : by;
       const hBottom = drawLines(ctx, fit.lines, hx, hy, fit.size, ho);
       let y = Math.max(by + bh, hBottom) + 52;
       // bullets: shrink to leave the image at least IMG_MIN
