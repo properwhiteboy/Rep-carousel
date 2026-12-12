@@ -414,54 +414,47 @@
         },
         {
           "n": 2,
-          "type": "explainer",
+          "type": "tip",
           "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/slide-02.png",
           "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-02.png",
           "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-02.jpg"
         },
         {
           "n": 3,
-          "type": "tiergroup",
+          "type": "tip",
           "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/slide-03.png",
           "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-03.png",
           "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-03.jpg"
         },
         {
           "n": 4,
-          "type": "tiergroup",
+          "type": "tip",
           "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/slide-04.png",
           "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-04.png",
           "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-04.jpg"
         },
         {
           "n": 5,
-          "type": "tiergroup",
+          "type": "explainer",
           "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/slide-05.png",
           "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-05.png",
           "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-05.jpg"
         },
         {
           "n": 6,
-          "type": "explainer",
+          "type": "cta",
           "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/slide-06.png",
           "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-06.png",
           "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-06.jpg"
-        },
-        {
-          "n": 7,
-          "type": "cta",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/slide-07.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-07.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-07.jpg"
         }
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/video.mp4",
-      "videoSeconds": 19.5,
+      "videoSeconds": 16.5,
       "warnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-animated.mp4",
       "animatedSeconds": 12.5,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-voiced.mp4",
-      "voicedSeconds": 19.8
+      "voicedSeconds": 21.6
     }
   ],
   "skipped": []
