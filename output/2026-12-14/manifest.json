@@ -201,56 +201,28 @@
         },
         {
           "n": 3,
-          "type": "rank",
+          "type": "explainer",
           "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-03.png",
           "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-03.png",
           "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-03.jpg"
         },
         {
           "n": 4,
-          "type": "rank",
+          "type": "explainer",
           "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-04.png",
           "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-04.png",
           "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-04.jpg"
         },
         {
           "n": 5,
-          "type": "rank",
+          "type": "cta",
           "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-05.png",
           "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-05.png",
           "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-05.jpg"
-        },
-        {
-          "n": 6,
-          "type": "rank",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-06.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-06.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-06.jpg"
-        },
-        {
-          "n": 7,
-          "type": "rank",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-07.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-07.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-07.jpg"
-        },
-        {
-          "n": 8,
-          "type": "explainer",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-08.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-08.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-08.jpg"
-        },
-        {
-          "n": 9,
-          "type": "cta",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-09.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-09.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-09.jpg"
         }
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/video.mp4",
-      "videoSeconds": 25.5,
+      "videoSeconds": 13.5,
       "warnings": []
     },
     {
