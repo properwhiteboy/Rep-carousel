@@ -288,3 +288,45 @@ headline: Want the back day **done for you**?
 body: **REP's Simple Split**: upper/lower, 4 days, 2 hard sets per exercise. Free.
 action: Comment "SPLIT"
 image: Rep-clipboard
+
+=== SUN | stop-blaming-genetics ===
+[cover]
+title: 18 days left in 2026.
+accent: Stop blaming genetics.
+sub: (why you're not growing, ranked)
+image: rep-stop-hand
+---
+[explainer]
+label: how to read this
+headline: F = not your problem. | **S = your real problem.**
+body: Ranked by how much each one is holding back your gains.
+corner: right
+image: rep-one-finger
+---
+[tiergroup]
+letter: F
+- Genetics: real, but you're nowhere near your limit
+image: rep-side-pose
+---
+[tiergroup]
+letter: A
+- Missing workouts: 3 days you show up beats 5 you skip
+image: rep-checking-watch
+---
+[tiergroup]
+letter: S
+- Same weights for months: no new strength, no new muscle
+image: rep-add-plate
+---
+[explainer]
+label: the fix
+headline: Write it down. **Beat it next week.**
+body: Log every set. Hit 10 reps, then add weight. 18 days is enough to start.
+corner: left
+image: rep-holding-paper
+---
+[cta]
+headline: Start 2027 **already stronger**.
+body: **REP's Simple Split**: upper/lower, 4 days, 2 hard sets per exercise. Free.
+action: Comment "SPLIT"
+image: Rep-clipboard
