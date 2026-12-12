@@ -1,7 +1,7 @@
 === MON | rest-too-short ===
 [cover]
-title: Your **90-second** rest is too short
-accent: Rest between sets
+title: Your 90-second rest is
+accent: too short
 sub: (set two is the proof)
 image: leg-press
 ---
@@ -49,8 +49,8 @@ image: rep-thumbs-up
 
 === TUE | pull-day ===
 [cover]
-title: Stopped growing? Here's your new **pull day**
-accent: Pull day
+title: Stopped growing? Here's your new
+accent: pull day
 sub: (5 exercises, 10 sets, done)
 image: rep-back-double-biceps
 ---
@@ -93,8 +93,8 @@ image: rep-clipboard
 
 === WED | abs-ranked ===
 [cover]
-title: You're training your **abs** with the wrong exercises
-accent: Ab exercises ranked
+title: You're training your abs
+accent: with the wrong exercises
 sub: (planks aren't even close)
 image: rep-side-pose
 ---
@@ -137,8 +137,8 @@ image: rep-thumbs-up
 
 === THU | protein-target ===
 [cover]
-title: Your protein target is **B tier**
-accent: Protein targets ranked
+title: Your protein target is
+accent: B tier
 sub: (1 g per lb didn't win)
 image: rep-sad-chicken-plate
 ---
@@ -185,8 +185,8 @@ image: rep-thumbs-up
 
 === FRI | must-do-exercises ===
 [cover]
-title: You're skipping at least **2** of these
-accent: 5 must-do exercises
+title: You're skipping at least
+accent: 2 of these
 sub: (the gaps your big lifts leave)
 image: rep-two-fingers-box
 ---
