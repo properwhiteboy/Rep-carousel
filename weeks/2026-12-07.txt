@@ -296,26 +296,22 @@ accent: Stop blaming genetics.
 sub: (why you're not growing, ranked)
 image: rep-stop-hand
 ---
-[explainer]
-label: how to read this
-headline: F = not your problem. | **S = your real problem.**
-body: Ranked by how much each one is holding back your gains.
-corner: right
-image: rep-one-finger
----
-[tiergroup]
-letter: F
-- Genetics: real, but you're nowhere near your limit
+[tip]
+number: 3
+headline: Genetics
+- Real, but you're nowhere near your limit
 image: rep-side-pose
 ---
-[tiergroup]
-letter: A
-- Missing workouts: 3 days you show up beats 5 you skip
+[tip]
+number: 2
+headline: Missing workouts
+- 3 days you show up beats 5 you skip
 image: rep-checking-watch
 ---
-[tiergroup]
-letter: S
-- Same weights for months: no new strength, no new muscle
+[tip]
+number: 1
+headline: Same weights for months
+- No new strength, no new muscle
 image: rep-add-plate
 ---
 [explainer]

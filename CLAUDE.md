@@ -135,6 +135,10 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   else the `[cta]` action). Text is centred on its ink box; everything inside the Reel safe zone (x 80-960, y 220-1520).
   Instagram Reels use this file; TikTok photo posts keep using `reel-NN.jpg`.
   Hero images on the hook and S-tier scenes zoom slowly (up to 5%) so held frames keep moving.
+- Countdown Reels (owner, Dec 2026: no tiers when a list doesn't need them): a post with fewer than 2 `[tiergroup]` but 2+
+  numbered `[tip]` slides (headline = name, first bullet = reason, first image) gets the same Reel as a countdown, highest
+  number first: "NUMBER THREE" / "NUMBER TWO" scenes with a 3-2-1 tracker -> "AND NUMBER ONE" reveal -> numbered board.
+  Colours: 1 orange, 2 light orange, others charcoal. Voiceover keys are the numbers (`3:`, `2:`, `1:`).
 - Voiceover: `weeks/<monday>.voice.md` (same `=== DAY | slug ===` headers; lines `hook:`, one per tier letter, `end:`)
   makes the same script also write `reel-voiced.mp4` (manifest `voicedVideo` / `voicedSeconds`): Kokoro TTS, owner's
   voice pick "Deep 3" = 70% am_puck + 30% am_fenrir, speed 1.15, pitch x0.93. Each line starts 0.1 s into its scene and a
