@@ -1,0 +1,224 @@
+=== MON | rest-too-short ===
+[cover]
+title: Your **90-second** rest is too short
+accent: Rest between sets
+sub: (set two is the proof)
+image: leg-press
+---
+[explainer]
+label: The setup
+headline: Same weight. **10 reps**, then 7.
+body: Leg press, same weight. Set one: 10 reps. You rest 90 seconds like the internet said. Set two: 7.
+corner: center
+image: leg-press
+---
+[tip]
+headline: What do you change **first**?
+- A: Drop the weight
+- B: Swap the exercise
+- C: Rest longer
+image: rep-one-finger
+---
+[explainer]
+label: The answer
+headline: **C.** Your legs weren't back yet.
+body: The weight didn't get heavier in 90 seconds. You just started set two half recovered.
+corner: right
+image: rep-checking-watch
+---
+[explainer]
+label: The study
+headline: 3 minutes **beat** 1 minute
+body: Trained lifters resting 3 minutes gained more strength and more quad size than lifters resting 1. (Schoenfeld et al., 2016)
+corner: center
+image: rep-rest-timer
+---
+[tip]
+headline: REP's rest rule
+- 2-3 minutes between hard sets
+- Start a timer, don't guess
+- 10 then 8-9 is normal
+- Still crashing? Then drop the weight
+image: rep-hard-set
+---
+[cta]
+headline: 2 hard sets. **Rest like you mean it.**
+body: More reps on set two means more progress. Simple wins.
+action: **Save** this for leg day
+image: rep-thumbs-up
+
+=== TUE | pull-day ===
+[cover]
+title: Stopped growing? Here's your new **pull day**
+accent: Pull day
+sub: (5 exercises, 10 sets, done)
+image: rep-back-double-biceps
+---
+[explainer]
+label: The problem
+headline: Your pull day is **junk volume**
+body: 6 rows, 4 curls, 25 sets. You're cooked by exercise 4 and none of it was actually hard.
+corner: right
+image: rep-stop-hand
+---
+[tip]
+headline: The whole **pull day**
+- Lat pulldown: 2 x 6-10
+- Chest-supported T-bar row: 2 x 6-10
+- Reverse pec deck: 2 x 6-10
+- Preacher curl: 2 x 6-10
+- Hammer curl: 2 x 6-10
+image: rep-holding-paper
+---
+[explainer]
+label: Every set
+headline: **0-1 reps** left in the tank
+body: If you could do 3 more, it wasn't a hard set. Two sets this hard is all you need.
+corner: left
+image: rep-hard-set
+---
+[tip]
+headline: How to **progress**
+- Hit 10 reps on both sets
+- Add the smallest weight jump
+- Start back at 6 reps
+- Same 5 exercises for 8 weeks
+image: rep-add-plate
+---
+[cta]
+headline: Want the full **4-day plan**?
+body: Upper A, Lower A, rest, Upper B, Lower B. Free.
+action: Comment **SPLIT**
+image: rep-clipboard
+
+=== WED | abs-ranked ===
+[cover]
+title: You're training your **abs** with the wrong exercises
+accent: Ab exercises ranked
+sub: (planks aren't even close)
+image: rep-side-pose
+---
+[explainer]
+label: How I ranked them
+headline: Train abs like **biceps**
+body: Load them, stretch them, 6-10 reps, add weight over time. Holding still for 2 minutes builds endurance, not abs.
+corner: right
+image: rep-checking-watch
+---
+[tiergroup]
+letter: C
+- Plank: Holding still doesn't grow abs
+- Russian twist: Mostly momentum, barely any load
+image: plank, russian-twist
+---
+[tiergroup]
+letter: B
+- Crunch: Works, runs out of resistance fast
+- Dead bug: Great warm-up, weak builder
+image: crunch, dead-bug
+---
+[tiergroup]
+letter: A
+- Ab wheel rollout: Brutal stretch, hard to add weight
+- Weighted decline sit-up: Hold a plate, done
+image: ab-wheel-rollout, decline-weighted-crunch
+---
+[tiergroup]
+letter: S
+- Cable crunch: Easy to load, full stretch
+- Hanging leg raise: Curl your hips, not just legs
+image: cable-crunch, hanging-leg-raise
+---
+[cta]
+headline: Abs are a **muscle**
+body: One S, one A, 2 hard sets each. You still need low body fat to see them.
+action: **Follow** for the next ranking
+image: rep-thumbs-up
+
+=== THU | protein-target ===
+[cover]
+title: Your protein target is **B tier**
+accent: Protein targets ranked
+sub: (1 g per lb didn't win)
+image: rep-sad-chicken-plate
+---
+[explainer]
+label: The research
+headline: Gains level off at **0.7 g per lb**
+body: A meta-analysis of 49 studies found extra protein stopped adding muscle around 0.7 g per lb a day.
+corner: right
+image: rep-holding-paper
+---
+[tiergroup]
+letter: C
+- 1.5 g per lb: Costs more, builds nothing extra
+- Eating every 3 hours: Your daily total matters more
+image: rep-meal-prep-stack, rep-checking-watch
+---
+[tiergroup]
+letter: B
+- 1 g per lb: Works, but it's overkill
+image: rep-sad-chicken-plate
+---
+[tiergroup]
+letter: A
+- 0.7 g per lb: Where gains level off
+image: rep-thumbs-up
+---
+[tiergroup]
+letter: S
+- 0.8 g per lb + carbs: Covers you, carbs fuel your sets
+image: rep-chicken-and-rice
+---
+[explainer]
+label: 170 lb lifter
+headline: **136 g**, not 170
+body: 1 g per lb = 170 g. 0.8 g per lb = 136 g. That frees up ~140 calories for carbs.
+corner: center
+image: rep-holding-paper
+---
+[cta]
+headline: Hit **0.8**. Then eat your carbs.
+body: Protein builds the muscle. Carbs fuel the sets that make it grow. Simple wins.
+action: **Save** this before your next meal prep
+image: rep-thumbs-up
+
+=== FRI | must-do-exercises ===
+[cover]
+title: You're skipping at least **2** of these
+accent: 5 must-do exercises
+sub: (the gaps your big lifts leave)
+image: rep-two-fingers-box
+---
+[explainer]
+label: Why these 5
+headline: Your big lifts **miss these**
+body: Each one hits a muscle your compounds barely train, or trains it in the stretch. Skip them and that muscle lags.
+corner: right
+image: rep-one-finger-barbell
+---
+[tiergroup]
+letter: A
+- Standing calf raise: Pause at the bottom
+- Incline DB curl: Stretched biceps, more growth
+image: standing-calf-raise, incline-db-curl
+---
+[tiergroup]
+letter: S
+- Seated leg curl: Beat lying curls in a study
+- Overhead extension: Beat pushdowns for triceps growth
+- Lateral raise: Presses barely hit side delts
+image: seated-leg-curl, overhead-extension, lateral-raise
+---
+[tip]
+headline: How to **run them**
+- 2 sets each, 6-10 reps
+- 0-1 reps left in the tank
+- Add them to days you already train
+image: rep-hard-set
+---
+[cta]
+headline: Want them in a **plan**?
+body: My free 4-day split. Upper A, Lower A, rest, Upper B, Lower B.
+action: Comment **SPLIT**
+image: rep-clipboard
