@@ -10,6 +10,8 @@ slides it writes output/<week>/<day>-<slug>/reel-animated.mp4 (1080x1920, 30 fps
 
 Scenes: hook (from [cover]) -> one scene per tier, worst to best, with a C/B/A/S progress tracker ->
 "the only S tier" reveal when the top tier has one item -> full tier board with the CTA.
+Countdown posts (no tiers, 2+ numbered [tip] slides) get the same Reel with numbers: #3 -> #2 ->
+"and number one" reveal -> numbered board.
 Everything stays inside Instagram's Reel safe zone (x 80-960, y 220-1520). Needs Pillow and ffmpeg.
 """
 import json, math, os, re, subprocess, sys, urllib.parse
@@ -25,6 +27,7 @@ CHAR = (58, 56, 54); GRAY = (107, 105, 102); OR = (232, 120, 30); LINE = (205, 1
 TIER = {'F': (107, 105, 102), 'D': (138, 133, 126), 'C': (181, 175, 166), 'B': (58, 56, 54), 'A': (242, 166, 90), 'S': (232, 120, 30)}
 ORDER = 'FDCBAS'
 WORD = {'F': 'SKIP IT', 'D': 'WEAK', 'C': 'MEH', 'B': 'SOLID', 'A': 'GREAT', 'S': 'THE BEST'}
+NUM_WORD = dict(zip('123456789', 'ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE'.split()))
 DAYS = ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN']
 
 
@@ -152,9 +155,16 @@ def canvas():
 
 # ---------- scenes ----------
 class Reel:
-    def __init__(self, cover, tiers, cta_text):
-        self.cover, self.tiers, self.cta = cover, tiers, cta_text   # tiers: worst -> best [(letter, [(name, reason, img)])]
+    def __init__(self, cover, tiers, cta_text, numbered=False):
+        # tiers: worst -> best [(letter, [(name, reason, img)])]; numbered: countdown keys '3', '2', '1' instead of tier letters
+        self.cover, self.tiers, self.cta, self.numbered = cover, tiers, cta_text, numbered
         self.letters = [L for L, _ in tiers]
+
+    def col(self, L):
+        if not self.numbered: return TIER[L]
+        return {'1': TIER['S'], '2': TIER['A']}.get(L, TIER['B'])
+
+    def top(self, L): return L == ('1' if self.numbered else 'S')
 
     def ladder(self, c, cur, t):
         d = ImageDraw.Draw(c); s, gap = 74, 12; n = len(self.letters)
@@ -163,7 +173,7 @@ class Reel:
             x = x0 + i * (s + gap)
             if i <= idx:
                 g = int(8 * back(prog(t, 0, 0.35))) if i == idx else 0
-                d.rounded_rectangle((x - g // 2, y - g // 2, x + s + g // 2, y + s + g // 2), 16, fill=TIER[L])
+                d.rounded_rectangle((x - g // 2, y - g // 2, x + s + g // 2, y + s + g // 2), 16, fill=self.col(L))
                 cbox(d, (x, y, x + s, y + s), L, F(ANTON, 46), (255, 255, 255))
             else:
                 d.rounded_rectangle((x, y, x + s, y + s), 16, outline=LINE, width=4)
@@ -198,13 +208,17 @@ class Reel:
         p = back(prog(t, 0, 0.4))
         if p > 0:
             b = Image.new('RGBA', (bs, bs), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)
-            bd.rounded_rectangle((0, 0, bs - 1, bs - 1), 34, fill=TIER[L] + (255,)); cbox(bd, (0, 0, bs, bs), L, F(ANTON, 130), (255, 255, 255))
+            bd.rounded_rectangle((0, 0, bs - 1, bs - 1), 34, fill=self.col(L) + (255,)); cbox(bd, (0, 0, bs, bs), L, F(ANTON, 130), (255, 255, 255))
             put(c, b, bx + bs / 2, by + bs / 2, p)
         pt = eo(prog(t, 0.12, 0.4))
         if pt > 0:
-            tl = tlayer(L + ' TIER', F(ANTON, 120), CHAR); sw = tlayer(WORD[L], F(INTERB, 36), OR if L in 'AS' else GRAY)
-            ty = by + (bs - (tl.height + 10 + sw.height)) / 2; xx = bx + bs + 36 - 40 * (1 - pt)
-            put(c, tl, xx + tl.width / 2, ty + tl.height / 2, 1.0, pt); put(c, sw, xx + sw.width / 2, ty + tl.height + 10 + sw.height / 2, 1.0, pt)
+            xx = bx + bs + 36 - 40 * (1 - pt)
+            if self.numbered:
+                tl = tlayer('NUMBER ' + NUM_WORD.get(L, L), fit_font('NUMBER ' + NUM_WORD.get(L, L), ANTON, 120, 960 - xx), CHAR); put(c, tl, xx + tl.width / 2, by + bs / 2, 1.0, pt)
+            else:
+                tl = tlayer(L + ' TIER', F(ANTON, 120), CHAR); sw = tlayer(WORD[L], F(INTERB, 36), OR if L in 'AS' else GRAY)
+                ty = by + (bs - (tl.height + 10 + sw.height)) / 2
+                put(c, tl, xx + tl.width / 2, ty + tl.height / 2, 1.0, pt); put(c, sw, xx + sw.width / 2, ty + tl.height + 10 + sw.height / 2, 1.0, pt)
         n = len(items); top, bottom, gap = 620, 1500, 28; ch = int((bottom - top - gap * (n - 1)) / n)
         for i, (name, reason, img) in enumerate(items):
             pc = eo(prog(t, 0.45 + i * 0.32, 0.45))
@@ -219,8 +233,8 @@ class Reel:
         k = (L, name, reason, ch)
         if k in self._cards: return self._cards[k]
         cw = 880; card = Image.new('RGBA', (cw, ch), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
-        cd.rounded_rectangle((0, 0, cw - 1, ch - 1), 36, fill=(HL if L == 'S' else CARD) + (255,))
-        cd.rounded_rectangle((20, 28, 30, ch - 28), 5, fill=TIER[L] + (255,))
+        cd.rounded_rectangle((0, 0, cw - 1, ch - 1), 36, fill=(HL if self.top(L) else CARD) + (255,))
+        cd.rounded_rectangle((20, 28, 30, ch - 28), 5, fill=self.col(L) + (255,))
         im = IMG(img); ih = ch - 40; iw = min(ih, 380) if n > 1 else 430
         if im is not None:
             r = fit(im, iw, ih); card.alpha_composite(r, (40 + (iw - r.width) // 2, (ch - r.height) // 2)); tx = 40 + iw + 36
@@ -242,9 +256,10 @@ class Reel:
 
     def only(self, t, L, item):
         c = canvas(); self.ladder(c, L, t); name, reason, img = item
-        put(c, tlayer('THE ONLY', F(ANTON, 110), CHAR), 520, 420, 1.0, eo(prog(t, 0, 0.35)))
+        head, badge = ('AND NUMBER', 'ONE') if self.numbered and L == '1' else ('NUMBER', L) if self.numbered else ('THE ONLY', L + ' TIER')
+        put(c, tlayer(head, F(ANTON, 110), CHAR), 520, 420, 1.0, eo(prog(t, 0, 0.35)))
         b = Image.new('RGBA', (420, 200), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)
-        bd.rounded_rectangle((0, 0, 419, 199), 40, fill=TIER[L] + (255,)); cbox(bd, (0, 0, 420, 200), L + ' TIER', F(ANTON, 120), (255, 255, 255))
+        bd.rounded_rectangle((0, 0, 419, 199), 40, fill=self.col(L) + (255,)); cbox(bd, (0, 0, 420, 200), badge, F(ANTON, 120), (255, 255, 255))
         pb = back(prog(t, 0.25, 0.45), 2.2); put(c, b, 520, 600, pb if pb > 0 else 0)
         pr = eo(prog(t, 0.7, 0.6)); im = IMG(img)
         if im is not None:
@@ -264,8 +279,8 @@ class Reel:
             pr = back(prog(t, 0.15 + i * 0.12, 0.4))
             if pr <= 0: continue
             row = Image.new('RGBA', (880, rh), (0, 0, 0, 0)); rd = ImageDraw.Draw(row)
-            rd.rounded_rectangle((0, 0, 879, rh - 1), 30, fill=(HL if L == 'S' else CARD) + (255,))
-            rd.rounded_rectangle((0, 0, 120, rh - 1), 30, fill=TIER[L] + (255,)); rd.rectangle((90, 0, 120, rh - 1), fill=TIER[L] + (255,))
+            rd.rounded_rectangle((0, 0, 879, rh - 1), 30, fill=(HL if self.top(L) else CARD) + (255,))
+            rd.rounded_rectangle((0, 0, 120, rh - 1), 30, fill=self.col(L) + (255,)); rd.rectangle((90, 0, 120, rh - 1), fill=self.col(L) + (255,))
             cbox(rd, (0, 0, 120, rh), L, F(ANTON, int(rh * 0.47)), (255, 255, 255))
             its = its[:4]; cw = (880 - 140) / len(its)
             for k, (nm, _, im) in enumerate(its):
@@ -294,7 +309,14 @@ def build(post):
     slides = parse_post(post['src'])
     cover = next((s for s in slides if s['type'] == 'cover'), None)
     groups = [s for s in slides if s['type'] == 'tiergroup' and s.get('letter', '').strip().upper()[:1] in ORDER and s['items']]
-    if cover is None or len(groups) < 2: return None
+    if cover is None: return None
+    if len(groups) < 2:
+        # countdown: 2+ [tip] slides with a number (3, 2, 1), one scene each, highest number first
+        tips = [s for s in slides if s['type'] == 'tip' and s.get('number', '').strip().isdigit() and s.get('headline')]
+        if len(tips) < 2: return None
+        tiers = [(str(int(s['number'])), [(clean(s['headline']), clean(s['items'][0]) if s['items'] else '', s['images'][0] if s['images'] else None)])
+                 for s in sorted(tips, key=lambda s: -int(s['number']))]
+        return Reel(cover, tiers, cta_text_for(slides, post), numbered=True)
     tiers = []
     for g in groups:
         L = g['letter'].strip().upper()[:1]; items = []
@@ -303,10 +325,13 @@ def build(post):
             items.append((clean(name), clean(reason), g['images'][k] if k < len(g['images']) else None))
         tiers.append((L, items))
     tiers.sort(key=lambda x: ORDER.index(x[0]))
+    return Reel(cover, tiers, cta_text_for(slides, post))
+
+
+def cta_text_for(slides, post):
     cta = next((s for s in slides if s['type'] == 'cta'), {})
     blob = ' '.join(clean(v) for v in cta.values() if isinstance(v, str))
-    cta_text = 'Comment SPLIT for the free 4-day program' if 'SPLIT' in blob or 'SPLIT' in post['src'] else clean(cta.get('action', ''))
-    return Reel(cover, tiers, cta_text)
+    return 'Comment SPLIT for the free 4-day program' if 'SPLIT' in blob or 'SPLIT' in post['src'] else clean(cta.get('action', ''))
 
 
 def render(reel, out, need=None, voice=None):
@@ -352,6 +377,7 @@ def render(reel, out, need=None, voice=None):
 # ---------- voiceover (weeks/<monday>.voice.md, Kokoro TTS) ----------
 # File format: the same "=== FRI | slug ===" headers as the week file, then one line per scene:
 #   hook: ...   C: ...   B: ...   A: ...   S: ...   end: ...   (any tier letter; skip a key for no line there)
+#   countdown posts use the numbers instead:   hook: ...   3: ...   2: ...   1: ...   end: ...
 # Voice "Deep 3" (owner's pick, Dec 2026): 70% am_puck + 30% am_fenrir, speed 1.15, pitch x0.93.
 SR = 24000
 VOICE_MIX, VOICE_SPEED, VOICE_PITCH = (('am_puck', 0.7), ('am_fenrir', 0.3)), 1.15, 0.93
@@ -363,7 +389,7 @@ def voice_scripts(week):
     for line in open(f).read().split('\n'):
         h = re.match(r'^\s*={3,}\s*([A-Za-z]{3})[A-Za-z]*\s*\|\s*([a-z0-9-]+)\s*={3,}\s*$', line)
         if h: cur = out.setdefault((h.group(1).upper(), h.group(2)), {}); continue
-        kv = re.match(r'^\s*(hook|end|[SABCDFsabcdf])\s*:\s*(.+)$', line)
+        kv = re.match(r'^\s*(hook|end|[SABCDFsabcdf]|[1-9])\s*:\s*(.+)$', line)
         if kv and cur is not None:
             k = kv.group(1); cur[k if k in ('hook', 'end') else k.upper()] = kv.group(2).strip()
     return out
