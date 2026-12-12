@@ -21,6 +21,10 @@
       "bytes": 1754838
     },
     {
+      "file": "ab-wheel-rollout.png",
+      "bytes": 1449798
+    },
+    {
       "file": "arms-cover.png.PNG",
       "bytes": 1366019
     },
@@ -39,6 +43,10 @@
     {
       "file": "bayesian-curl.png.PNG",
       "bytes": 1184306
+    },
+    {
+      "file": "cable-crunch.png",
+      "bytes": 1015931
     },
     {
       "file": "cable-curl.png.PNG",
@@ -65,6 +73,10 @@
       "bytes": 1462573
     },
     {
+      "file": "crunch.png",
+      "bytes": 1679433
+    },
+    {
       "file": "db-bench-press.png",
       "bytes": 1399761
     },
@@ -75,6 +87,14 @@
     {
       "file": "db-shrug.png",
       "bytes": 1541088
+    },
+    {
+      "file": "dead-bug.png",
+      "bytes": 1088507
+    },
+    {
+      "file": "decline-weighted-crunch.png",
+      "bytes": 974895
     },
     {
       "file": "diamond-push-up.png",
@@ -99,6 +119,10 @@
     {
       "file": "hammer-curl.png.PNG",
       "bytes": 1196626
+    },
+    {
+      "file": "hanging-leg-raise.png",
+      "bytes": 1044750
     },
     {
       "file": "hip-abduction.png",
@@ -133,8 +157,16 @@
       "bytes": 2011840
     },
     {
+      "file": "leg-press.png",
+      "bytes": 2133154
+    },
+    {
       "file": "liquid-creatine.png",
       "bytes": 1353767
+    },
+    {
+      "file": "plank.png",
+      "bytes": 1040395
     },
     {
       "file": "preacher-curl.png.PNG",
@@ -185,6 +217,10 @@
       "bytes": 1452238
     },
     {
+      "file": "rep-chicken-and-rice.png",
+      "bytes": 1153285
+    },
+    {
       "file": "rep-citrulline.PNG",
       "bytes": 1493786
     },
@@ -209,6 +245,10 @@
       "bytes": 1001007
     },
     {
+      "file": "rep-meal-prep-stack.png",
+      "bytes": 1341089
+    },
+    {
       "file": "rep-one-finger-barbell.png",
       "bytes": 1317267
     },
@@ -223,6 +263,10 @@
     {
       "file": "rep-rest-timer.PNG",
       "bytes": 1735545
+    },
+    {
+      "file": "rep-sad-chicken-plate.png",
+      "bytes": 1074032
     },
     {
       "file": "rep-scooping-creatine.png",
@@ -271,6 +315,10 @@
     {
       "file": "rope-pushdown.png.PNG",
       "bytes": 1632677
+    },
+    {
+      "file": "russian-twist.png",
+      "bytes": 1372035
     },
     {
       "file": "seated-cable-row.png",
