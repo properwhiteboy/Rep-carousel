@@ -243,3 +243,48 @@ headline: Which one won't grow for **you**?
 body: Drop it below. REP will tell you what to fix.
 action: Comment your muscle
 image: rep-thumbs-up
+
+=== SAT | back-exercises-ranked ===
+[cover]
+title: Deadlifts are a
+accent: C tier back exercise
+sub: (here's what beat them)
+image: conventional-deadlift
+---
+[tiergroup]
+letter: C
+- Deadlift: grip and lower back quit before lats
+- Inverted row: hard to load once you're strong
+image: conventional-deadlift, inverted-row
+---
+[tiergroup]
+letter: B
+- Barbell row: lower back tires out first
+- Pull-ups: great for width, then you hit a rep wall
+image: barbell-bent-over-row, pull-up
+---
+[tiergroup]
+letter: A
+- Single-arm DB row: huge stretch, each side works alone
+- Straight-arm pulldown: lats with almost no biceps
+image: single-arm-db-row, straight-arm-pulldown
+---
+[tiergroup]
+letter: S
+- Chest-supported T-bar row: pad takes your lower back out
+- Lat pulldown: easy to load, full stretch
+- Chest-supported machine row: every set to failure
+image: chest-supported-t-bar-row, lat-pulldown, chest-supported-machine-row
+---
+[explainer]
+label: build back day
+headline: One row. One pulldown. **Done.**
+body: Pick one row and one pulldown from A or S tier. That covers your whole back.
+corner: right
+image: rep-back-double-biceps
+---
+[cta]
+headline: Want the back day **done for you**?
+body: **REP's Simple Split**: upper/lower, 4 days, 2 hard sets per exercise. Free.
+action: Comment "SPLIT"
+image: Rep-clipboard
