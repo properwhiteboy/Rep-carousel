@@ -29,6 +29,10 @@
       "bytes": 1394873
     },
     {
+      "file": "barbell-bent-over-row.png",
+      "bytes": 190305
+    },
+    {
       "file": "barbell-curl.png.PNG",
       "bytes": 1486626
     },
@@ -39,6 +43,18 @@
     {
       "file": "cable-curl.png.PNG",
       "bytes": 1231700
+    },
+    {
+      "file": "chest-supported-machine-row.png",
+      "bytes": 217358
+    },
+    {
+      "file": "chest-supported-t-bar-row.png",
+      "bytes": 214601
+    },
+    {
+      "file": "conventional-deadlift.png",
+      "bytes": 190427
     },
     {
       "file": "creatine-capsules.png",
@@ -97,8 +113,16 @@
       "bytes": 1654903
     },
     {
+      "file": "inverted-row.png",
+      "bytes": 255251
+    },
+    {
       "file": "jump-rope.png",
       "bytes": 1636488
+    },
+    {
+      "file": "lat-pulldown.png",
+      "bytes": 208854
     },
     {
       "file": "lateral-raise.png",
@@ -135,6 +159,10 @@
     {
       "file": "rep-arginine.PNG",
       "bytes": 1276614
+    },
+    {
+      "file": "rep-back-double-biceps.png",
+      "bytes": 149795
     },
     {
       "file": "rep-bcaa.PNG",
@@ -265,6 +293,10 @@
       "bytes": 1619160
     },
     {
+      "file": "single-arm-db-row.png",
+      "bytes": 215795
+    },
+    {
       "file": "single-leg-db-calf-raise.png",
       "bytes": 1420504
     },
@@ -287,6 +319,10 @@
     {
       "file": "standing-db-curl.png.PNG",
       "bytes": 1307959
+    },
+    {
+      "file": "straight-arm-pulldown.png",
+      "bytes": 183705
     },
     {
       "file": "triceps-quiz-cover.png.PNG",
