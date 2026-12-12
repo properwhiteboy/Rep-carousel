@@ -137,9 +137,9 @@ image: rep-thumbs-up
 
 === THU | protein-target ===
 [cover]
-title: Your protein target is
-accent: B tier
-sub: (1 g per lb didn't win)
+title: You're eating more protein
+accent: than you need
+sub: (5 targets ranked, 1 g per lb didn't win)
 image: rep-sad-chicken-plate
 ---
 [explainer]
@@ -149,25 +149,39 @@ body: A meta-analysis of 49 studies found extra protein stopped adding muscle ar
 corner: right
 image: rep-holding-paper
 ---
-[tiergroup]
-letter: C
-- 1.5 g per lb: Costs more, builds nothing extra
-- Eating every 3 hours: Your daily total matters more
-image: rep-meal-prep-stack, rep-checking-watch
+[rank]
+number: 5
+name: 1.5 g per lb
+rating: 1
+reason: Costs more and builds nothing extra.
+image: rep-meal-prep-stack
 ---
-[tiergroup]
-letter: B
-- 1 g per lb: Works, but it's overkill
+[rank]
+number: 4
+name: Eating every 3 hours
+rating: 1.5
+reason: Your daily total matters way more than timing.
+image: rep-checking-watch
+---
+[rank]
+number: 3
+name: 1 g per lb
+rating: 3
+reason: Works, but it's more than you need.
 image: rep-sad-chicken-plate
 ---
-[tiergroup]
-letter: A
-- 0.7 g per lb: Where gains level off
+[rank]
+number: 2
+name: 0.7 g per lb
+rating: 4
+reason: Where muscle gains level off in the research.
 image: rep-thumbs-up
 ---
-[tiergroup]
-letter: S
-- 0.8 g per lb + carbs: Covers you, carbs fuel your sets
+[rank]
+number: 1
+name: 0.8 g per lb + carbs
+rating: 5
+reason: Covers you, and the carbs fuel your sets.
 image: rep-chicken-and-rice
 ---
 [explainer]
@@ -197,18 +211,40 @@ body: Each one hits a muscle your compounds barely train, or trains it in the st
 corner: right
 image: rep-one-finger-barbell
 ---
-[tiergroup]
-letter: A
-- Standing calf raise: Pause at the bottom
-- Incline DB curl: Stretched biceps, more growth
-image: standing-calf-raise, incline-db-curl
+[explainer]
+label: Must-do 1 of 5
+headline: **Standing calf raise**
+body: Pause at the bottom. Squats barely touch your calves.
+corner: center
+image: standing-calf-raise
 ---
-[tiergroup]
-letter: S
-- Seated leg curl: Beat lying curls in a study
-- Overhead extension: Beat pushdowns for triceps growth
-- Lateral raise: Presses barely hit side delts
-image: seated-leg-curl, overhead-extension, lateral-raise
+[explainer]
+label: Must-do 2 of 5
+headline: **Incline DB curl**
+body: Your arms start behind you, so your biceps work in the stretch.
+corner: center
+image: incline-db-curl
+---
+[explainer]
+label: Must-do 3 of 5
+headline: **Seated leg curl**
+body: Beat lying curls for hamstring growth in a study.
+corner: center
+image: seated-leg-curl
+---
+[explainer]
+label: Must-do 4 of 5
+headline: **Overhead extension**
+body: Beat pushdowns for triceps growth.
+corner: center
+image: overhead-extension
+---
+[explainer]
+label: Must-do 5 of 5
+headline: **Lateral raise**
+body: Presses barely hit your side delts.
+corner: center
+image: lateral-raise
 ---
 [tip]
 headline: How to **run them**
