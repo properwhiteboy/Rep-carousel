@@ -7,6 +7,7 @@
       "date": "2026-12-07",
       "slug": "triceps-tier-list",
       "folder": "output/2026-12-07/mon-triceps-tier-list/",
+      "hash": "a5681e5a3257fc12ea314b2280d800ab8adf7d1d8d1749175478195bfdc8ef72",
       "slides": [
         {
           "n": 1,
@@ -61,14 +62,24 @@
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/video.mp4",
       "videoSeconds": 19.5,
       "warnings": [],
+      "reelWarnings": [
+        "No voiceover: add a \"=== MON | triceps-tier-list ===\" entry to weeks/2026-12-07.voice.md (every Reel should be voiced).",
+        "No caption: add a \"=== MON | triceps-tier-list ===\" entry to weeks/2026-12-07.captions.md."
+      ],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-animated.mp4",
-      "animatedSeconds": 16.1
+      "animatedSeconds": 16.1,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/reel-final.mp4",
+      "finalSeconds": 14.4,
+      "finalVoiced": false,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/cover.jpg",
+      "reelHash": "a5681e5a3257fc12ea314b2280d800ab8adf7d1d8d1749175478195bfdc8ef72"
     },
     {
       "day": "TUE",
       "date": "2026-12-08",
       "slug": "gym-splits-ranked",
       "folder": "output/2026-12-07/tue-gym-splits-ranked/",
+      "hash": "ff3611cbd4ffdc609f87f4cb059f7b41548f25437ac21867219e4c8b5c5dba21",
       "slides": [
         {
           "n": 1,
@@ -130,14 +141,24 @@
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/video.mp4",
       "videoSeconds": 22.5,
       "warnings": [],
+      "reelWarnings": [
+        "No voiceover: add a \"=== TUE | gym-splits-ranked ===\" entry to weeks/2026-12-07.voice.md (every Reel should be voiced).",
+        "No caption: add a \"=== TUE | gym-splits-ranked ===\" entry to weeks/2026-12-07.captions.md."
+      ],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-animated.mp4",
-      "animatedSeconds": 15.1
+      "animatedSeconds": 15.1,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/reel-final.mp4",
+      "finalSeconds": 13.5,
+      "finalVoiced": false,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/cover.jpg",
+      "reelHash": "ff3611cbd4ffdc609f87f4cb059f7b41548f25437ac21867219e4c8b5c5dba21"
     },
     {
       "day": "WED",
       "date": "2026-12-09",
       "slug": "calves-tier-list",
       "folder": "output/2026-12-07/wed-calves-tier-list/",
+      "hash": "af0c51622c572ffe08f79c97d9d23fa0d89f6742ee20756077bbcec2bd00160d",
       "slides": [
         {
           "n": 1,
@@ -199,14 +220,24 @@
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/video.mp4",
       "videoSeconds": 22.5,
       "warnings": [],
+      "reelWarnings": [
+        "No voiceover: add a \"=== WED | calves-tier-list ===\" entry to weeks/2026-12-07.voice.md (every Reel should be voiced).",
+        "No caption: add a \"=== WED | calves-tier-list ===\" entry to weeks/2026-12-07.captions.md."
+      ],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-animated.mp4",
-      "animatedSeconds": 15.1
+      "animatedSeconds": 15.1,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/reel-final.mp4",
+      "finalSeconds": 13.5,
+      "finalVoiced": false,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/cover.jpg",
+      "reelHash": "af0c51622c572ffe08f79c97d9d23fa0d89f6742ee20756077bbcec2bd00160d"
     },
     {
       "day": "THU",
       "date": "2026-12-10",
       "slug": "creatine-forms-ranked",
       "folder": "output/2026-12-07/thu-creatine-forms-ranked/",
+      "hash": "75a252eead061fcd451d90c97ac64b6eebec740ce1cc2eaed095d329f00112f1",
       "slides": [
         {
           "n": 1,
@@ -261,14 +292,24 @@
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/video.mp4",
       "videoSeconds": 19.5,
       "warnings": [],
+      "reelWarnings": [
+        "No voiceover: add a \"=== THU | creatine-forms-ranked ===\" entry to weeks/2026-12-07.voice.md (every Reel should be voiced).",
+        "No caption: add a \"=== THU | creatine-forms-ranked ===\" entry to weeks/2026-12-07.captions.md."
+      ],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-animated.mp4",
-      "animatedSeconds": 13.1
+      "animatedSeconds": 13.1,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/reel-final.mp4",
+      "finalSeconds": 11.8,
+      "finalVoiced": false,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/cover.jpg",
+      "reelHash": "75a252eead061fcd451d90c97ac64b6eebec740ce1cc2eaed095d329f00112f1"
     },
     {
       "day": "FRI",
       "date": "2026-12-11",
       "slug": "hardest-muscles-to-grow",
       "folder": "output/2026-12-07/fri-hardest-muscles-to-grow/",
+      "hash": "7ffa60e9c17224f353542cbf73a730c6e91f55f82214b37b0f08f92037e77e48",
       "slides": [
         {
           "n": 1,
@@ -330,16 +371,26 @@
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/video.mp4",
       "videoSeconds": 22.5,
       "warnings": [],
+      "reelWarnings": [
+        "library/seated-leg-curl.png is actually a leg extension: replace the image before posting.",
+        "No caption: add a \"=== FRI | hardest-muscles-to-grow ===\" entry to weeks/2026-12-07.captions.md."
+      ],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-animated.mp4",
       "animatedSeconds": 16.3,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-voiced.mp4",
-      "voicedSeconds": 20.4
+      "voicedSeconds": 20.4,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-final.mp4",
+      "finalSeconds": 18.2,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/cover.jpg",
+      "reelHash": "7ffa60e9c17224f353542cbf73a730c6e91f55f82214b37b0f08f92037e77e48"
     },
     {
       "day": "SAT",
       "date": "2026-12-12",
       "slug": "back-exercises-ranked",
       "folder": "output/2026-12-07/sat-back-exercises-ranked/",
+      "hash": "e233bd6da3603433d6323546dd32ed226240bfe13fd025e7fdd89752556082d6",
       "slides": [
         {
           "n": 1,
@@ -394,16 +445,25 @@
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sat-back-exercises-ranked/video.mp4",
       "videoSeconds": 19.5,
       "warnings": [],
+      "reelWarnings": [
+        "No caption: add a \"=== SAT | back-exercises-ranked ===\" entry to weeks/2026-12-07.captions.md."
+      ],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sat-back-exercises-ranked/reel-animated.mp4",
       "animatedSeconds": 15.5,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sat-back-exercises-ranked/reel-voiced.mp4",
-      "voicedSeconds": 29.4
+      "voicedSeconds": 29.4,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sat-back-exercises-ranked/reel-final.mp4",
+      "finalSeconds": 26.3,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sat-back-exercises-ranked/cover.jpg",
+      "reelHash": "e233bd6da3603433d6323546dd32ed226240bfe13fd025e7fdd89752556082d6"
     },
     {
       "day": "SUN",
       "date": "2026-12-13",
       "slug": "stop-blaming-genetics",
       "folder": "output/2026-12-07/sun-stop-blaming-genetics/",
+      "hash": "388c132fed6a55338818f2a17a3f5eb96dee44df1b5a772169e03b7002ec46dc",
       "slides": [
         {
           "n": 1,
@@ -451,10 +511,18 @@
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/video.mp4",
       "videoSeconds": 16.5,
       "warnings": [],
+      "reelWarnings": [
+        "No caption: add a \"=== SUN | stop-blaming-genetics ===\" entry to weeks/2026-12-07.captions.md."
+      ],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-animated.mp4",
       "animatedSeconds": 12.5,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-voiced.mp4",
-      "voicedSeconds": 22.9
+      "voicedSeconds": 22.9,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/reel-final.mp4",
+      "finalSeconds": 20.5,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/cover.jpg",
+      "reelHash": "388c132fed6a55338818f2a17a3f5eb96dee44df1b5a772169e03b7002ec46dc"
     }
   ],
   "skipped": []
