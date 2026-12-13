@@ -293,25 +293,31 @@ image: Rep-clipboard
 [cover]
 title: 18 days left in 2026.
 accent: Stop blaming genetics.
-sub: (why you're not growing, ranked)
+sub: (why you're not growing)
 image: rep-stop-hand
 ---
 [tip]
 number: 3
 headline: Genetics
 - Real, but you're nowhere near your limit
+- Bad genetics slows you down. It doesn't stop you.
+- Train hard for 2 straight years before you blame them
 image: rep-side-pose
 ---
 [tip]
 number: 2
 headline: Missing workouts
 - 3 days you show up beats 5 you skip
+- Miss 1 day and a muscle only gets hit once that week
+- Your program isn't the problem. Your attendance is.
 image: rep-checking-watch
 ---
 [tip]
 number: 1
 headline: Same weights for months
 - No new strength, no new muscle
+- A pump isn't progress. More reps or more weight is.
+- Not writing it down? You're guessing, not training.
 image: rep-add-plate
 ---
 [explainer]
