@@ -52,6 +52,8 @@ Reel video. Everything runs in the browser; there is no backend and no build ste
 - `vendor/`: `jszip.min.js` (ZIP export) and `mp4-muxer.js` (MP4 writing), vendored with licenses.
   No CDN dependencies; keep it that way.
 - `.nojekyll`: required for GitHub Pages.
+- `master/`: REP Master, the owner's phone app (PWA): `index.html`, `app.js`, `style.css`, `sw.js`, `manifest.webmanifest`,
+  icons (wordmark letters only). See "REP Master" below.
 
 ## Brand rules (apply to every slide)
 
@@ -195,6 +197,29 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
 - `.github/workflows/render-weeks.yml`: on push to `main` touching `weeks/`, `library/` or the render scripts (or manual), renders changed posts,
   commits `output/`, requests a Pages build and waits for the manifests to be live. `output/` is generated; don't
   hand-edit it.
+
+## REP Master (`/master/`, phone first)
+
+- Live at https://properwhiteboy.github.io/Rep-carousel/master/ (installable: Safari → Share → Add to Home Screen).
+  Plain HTML/JS, no build step, no CDNs; reuses `../fonts/`. Bottom tabs: Week, Post, Schedule, Stats, Library.
+  Hash routes: `#/week/<monday>`, `#/post/<monday>/<DAY>`, `#/edit/<monday>/<DAY>`, `#/schedule/<monday>`, `#/stats`, `#/library`.
+- Public data from Pages (`output/<week>/manifest.json`, `weeks/*.txt|.voice.md|.captions.md`, `output/library.json`,
+  `library/`); file URLs are built from the manifest `folder` so local testing works. Private data (schedule, posted
+  marks, analytics) only from the PRIVATE repo `rep-data` via the GitHub API with `rep.ghToken`; never cached in
+  localStorage (only the token and pending edits are).
+- Status per day: draft (in the week file, not rendered) → rendering (an edit's PR merged, CI running; tracked in
+  localStorage `rep.master.pending` and polled: Actions run for the merge sha, then the live manifest's `hash`) →
+  rendered → scheduled (a time in `rep-data/schedule/<monday>.json`) → posted (every scheduled platform marked posted).
+- Edits: per-line fields of the post block (other lines untouched; an emptied field or bullet is removed), or the whole
+  block as text; voice block; caption sections. Saved as one commit on a `master-edit/*` branch, PR, squash merge, branch
+  deleted. Merging is the owner's tap ("Save & render").
+- Save all: `navigator.share({ files })` with reel-final.mp4, cover.jpg and the reel JPGs, prefetched when the post
+  opens (iOS needs the share call right after the tap). Fallback: downloads.
+- Posting is by hand (owner's choice). Reminders: an .ics download with one event per post and platform, an alert at
+  the time and a link to the post. Suggested times: `rep-data/analytics/best-times.json` when it exists, else IG 18:00,
+  TikTok 19:00.
+- Test with Playwright on `devices['iPhone 13']`, and mock `https://api.github.com/**` with `page.route` for edit and
+  schedule flows (never write to the real repos from a test).
 
 ## Conventions when changing things
 

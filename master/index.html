@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>REP Master</title>
+<meta name="theme-color" content="#F7EFE3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="REP Master">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="icon-btn" id="back" aria-label="Back" hidden>‹</button>
+  <h1 id="title">REP Master</h1>
+  <button class="icon-btn" id="settings-btn" aria-label="Settings">⚙︎</button>
+</header>
+
+<main id="view" aria-live="polite"></main>
+
+<nav class="tabs" aria-label="Sections">
+  <a href="#/week" data-tab="week"><span class="ti">▦</span>Week</a>
+  <a href="#/post" data-tab="post"><span class="ti">▶</span>Post</a>
+  <a href="#/schedule" data-tab="schedule"><span class="ti">◷</span>Schedule</a>
+  <a href="#/stats" data-tab="stats"><span class="ti">▮▮</span>Stats</a>
+  <a href="#/library" data-tab="library"><span class="ti">◫</span>Library</a>
+</nav>
+
+<div class="sheet-bg" id="sheet-bg" hidden></div>
+<section class="sheet" id="sheet" hidden role="dialog" aria-modal="true"></section>
+<div class="toast" id="toast" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>

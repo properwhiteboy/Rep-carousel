@@ -26,6 +26,6 @@ The owner typing /ship is the approval to open the PR and merge it into `main` (
    `https://properwhiteboy.github.io/Rep-carousel/output/<monday>/manifest.json`.
 6. Report one line per post: day, slug, ready files (reel-final.mp4, cover.jpg, N TikTok JPGs, caption)
    and every warning from the manifest (no voiceover, shortened text, seated-leg-curl, skipped posts and why).
-   Link the REP Master page for the week once it exists (`/master/`).
+   Link REP Master for the week: `https://properwhiteboy.github.io/Rep-carousel/master/#/week/<monday>`.
 7. If the branch's PR is merged, the next work restarts the branch from the latest `main` (see the session's
    git rules).

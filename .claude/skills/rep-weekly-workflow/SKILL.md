@@ -26,7 +26,8 @@ if none exists, the coming Monday. Say which week you picked.
    write the week, voice and captions files, render locally, fix every warning, show the covers.
 2. `/fix <day> <what>` for any change; `/caption <day>` to redo a caption.
 3. `/ship <monday>`: PR, merge, CI renders everything in one run, list what's ready.
-4. Day 2 (or any day): the owner opens REP Master on their phone, taps a day, saves the files, and posts by
+4. Day 2 (or any day): the owner opens REP Master (`/master/`) on their phone, sets the times in Schedule (calendar
+   reminders), taps a day, saves the files, and posts by
    hand at the scheduled time (adding trending audio and Instagram's AI label for voiced Reels).
 
 ## Mix for a week
