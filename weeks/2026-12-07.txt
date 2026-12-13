@@ -298,11 +298,11 @@ image: rep-stop-hand
 ---
 [tip]
 number: 3
-headline: Genetics
-- Real, but you're nowhere near your limit
-- Bad genetics slows you down. It doesn't stop you.
-- Train hard for 2 straight years before you blame them
-image: rep-side-pose
+headline: Bad recovery
+- Sleep is the real supplement. Get 7-9 hours, every night.
+- "No days off" = no progress. Muscle grows on rest days.
+- Soreness isn't proof it worked. It just means it was new.
+image: rep-sleeping
 ---
 [tip]
 number: 2
