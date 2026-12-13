@@ -218,6 +218,17 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
 - Posting is by hand (owner's choice). Reminders: an .ics download with one event per post and platform, an alert at
   the time and a link to the post. Suggested times: `rep-data/analytics/best-times.json` when it exists, else IG 18:00,
   TikTok 19:00.
+- Stats tab (`master/stats.js`, loaded on demand): reads `rep-data/analytics/summary.json` and draws plain SVG:
+  follower growth by week/month (line per platform, end labels), views per post (bars coloured by platform, dashed
+  median), follow conversion (follows per 1,000 views per post and median by format; Instagram only, TikTok has no
+  per-video follows), top 5 / bottom 5, Instagram vs TikTok medians, "what works" (format, voiced vs not, Reel vs
+  carousel), filters (this week, 4 weeks, month, all; platform; format/voiced), CSV export of the filtered posts,
+  tap tooltips. Colours validated with the dataviz palette checker on #FFFAF3: Instagram #D9660F, TikTok #257de0.
+- Analytics pipeline lives in `rep-data` (private): `scripts/pull.py` + `.github/workflows/analytics.yml` (daily). Instagram
+  Graph API (Instagram Login by default) and TikTok Display API from Actions secrets, TikTok Studio CSVs in
+  `imports/tiktok/` as the fallback. Metrics the API refuses are dropped and listed in `analytics/status.json`.
+  Platform posts are linked to REP posts by local date (±1 day) and word overlap with the slug, cover and caption,
+  which gives type (tier/countdown/story), voiced and format for the breakdowns.
 - Test with Playwright on `devices['iPhone 13']`, and mock `https://api.github.com/**` with `page.route` for edit and
   schedule flows (never write to the real repos from a test).
 

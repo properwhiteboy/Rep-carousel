@@ -1,7 +1,7 @@
 // REP Master service worker: makes the page installable and opens the app shell offline.
 // Shell files: cache first (bump VERSION when they change). Everything else (manifests, renders, GitHub API): network only.
-const VERSION = 'rep-master-v1';
-const SHELL = ['./', './index.html', './app.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png',
+const VERSION = 'rep-master-v2';
+const SHELL = ['./', './index.html', './app.js', './stats.js', './style.css', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png',
   '../fonts/anton-400.woff2', '../fonts/inter-400.woff2', '../fonts/inter-600.woff2', '../fonts/inter-700.woff2'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => {
