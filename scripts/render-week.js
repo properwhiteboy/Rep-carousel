@@ -80,11 +80,13 @@ function writeLibraryIndex() {
   fs.writeFileSync(path.join(OUT, 'library.json'), JSON.stringify({ files: list }, null, 2) + '\n');
 }
 
-// High-quality baseline JPG of a reel PNG: quality 1 (best) with full-resolution colour (4:4:4) so the orange
-// text and thin lines stay sharp. The slides are opaque, so nothing is lost by dropping alpha.
+// High-quality baseline JPG of a reel PNG: quality 95 with full-resolution colour (4:4:4) so the orange
+// text and thin lines stay sharp. Written by Pillow so the file has a standard JFIF header: ffmpeg's mjpeg
+// output has none, and phone camera rolls showed those slides distorted (owner, Dec 12 2026).
 function makeJpg(png, jpg) {
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', png, '-frames:v', '1', '-c:v', 'mjpeg', '-q:v', '1',
-    '-qmin', '1', '-pix_fmt', 'yuvj444p', jpg], { stdio: 'inherit' });
+  execFileSync(process.env.PYTHON || 'python3', ['-c',
+    'import sys; from PIL import Image; Image.open(sys.argv[1]).convert("RGB").save(sys.argv[2], quality=95, subsampling=0, dpi=(72, 72))',
+    png, jpg], { stdio: 'inherit' });
 }
 
 function makeVideo(dir, types) {

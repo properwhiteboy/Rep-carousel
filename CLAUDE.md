@@ -124,7 +124,7 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
 - `scripts/render-week.js`: serves the repo, opens `index.html` in Playwright and calls
   `window.repAutomation.buildPost(src)` (section "Automation" in `app.js`: same `renderSlide` / `reelCanvas` as the
   exports, no logo). Writes `output/<week>/<day>-<slug>/slide-NN.png`, `reel-NN.png`, `reel-NN.jpg` (same 9:16 slide as a
-  quality-1 4:4:4 JPG via ffmpeg, for TikTok photo posts; manifest field `reelJpg`), `video.mp4` (ffmpeg, cover 2 s,
+  quality-95 4:4:4 JPG via Pillow with a standard JFIF header (ffmpeg's showed distorted in camera rolls), for TikTok photo posts; manifest field `reelJpg`), `video.mp4` (ffmpeg, cover 2 s,
   cta 2.5 s, others 3 s), `manifest.json`, and `missing.txt` for posts skipped over missing library images.
   Output PNGs are pixel-identical to editor exports (not byte-identical: different PNG encoder call).
 - `scripts/animated-reel.py` (Pillow + ffmpeg, runs after `render-week.js` in the workflow): for every post with 2+
