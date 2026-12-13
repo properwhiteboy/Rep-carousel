@@ -60,7 +60,11 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/video.mp4",
       "videoSeconds": 19.5,
-      "warnings": []
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-animated.mp4",
+      "animatedSeconds": 30.0,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-voiced.mp4",
+      "voicedSeconds": 34.7
     },
     {
       "day": "TUE",
@@ -113,7 +117,9 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/video.mp4",
       "videoSeconds": 16.5,
-      "warnings": []
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-animated.mp4",
+      "animatedSeconds": 25.2
     },
     {
       "day": "WED",
@@ -177,7 +183,7 @@
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-animated.mp4",
       "animatedSeconds": 15.1,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-voiced.mp4",
-      "voicedSeconds": 21.9
+      "voicedSeconds": 21.8
     },
     {
       "day": "THU",
@@ -223,7 +229,9 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/video.mp4",
       "videoSeconds": 13.5,
-      "warnings": []
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-animated.mp4",
+      "animatedSeconds": 20.2
     },
     {
       "day": "FRI",
@@ -297,7 +305,9 @@
       ],
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/video.mp4",
       "videoSeconds": 25.5,
-      "warnings": []
+      "warnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-animated.mp4",
+      "animatedSeconds": 34.0
     }
   ],
   "skipped": []
