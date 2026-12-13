@@ -1,0 +1,31 @@
+---
+name: ship
+description: Ship a week of @repexplains posts - PR, merge to main, wait for the render CI, then list everything that's ready to post.
+argument-hint: <monday>
+disable-model-invocation: true
+---
+
+# /ship $ARGUMENTS
+
+The owner typing /ship is the approval to open the PR and merge it into `main` (which deploys Pages).
+
+1. Resolve the week (rep-weekly-workflow). Check `weeks/<monday>.txt` exists. Run the local render once and
+   stop on any error or missing image; show warnings and ask one tappable question (ship anyway / fix first)
+   if there are any. Discard the local renders. Make sure no `output/` file and nothing private is staged
+   (rep-voice privacy rules): `git status --short` must only show `weeks/` (plus any repo change the owner asked for).
+2. Commit and push the working branch (`git push -u origin <branch>`, retry network errors up to 4 times).
+3. Open a PR into `main` with `gh api repos/properwhiteboy/Rep-carousel/pulls -f title=... -f head=<branch> -f base=main -f body=...`
+   (body: the 7 posts with day, format and cover sentence, and how it was checked; end with the PR footer
+   from the session's attribution instructions). Then merge it:
+   `gh api -X PUT repos/properwhiteboy/Rep-carousel/pulls/<n>/merge -f merge_method=squash`.
+4. Wait for the "Render weeks" run on `main` for the merge commit: run a background Bash loop that polls
+   `gh api "repos/properwhiteboy/Rep-carousel/actions/runs?branch=main&event=push&per_page=5"` every 30 s until the
+   run for that head_sha is `completed` (timeout 45 min). Don't sleep in the foreground. If it fails, read
+   the failed job's log (`gh api repos/.../actions/jobs/<id>/logs`), fix, and ship again.
+5. Then wait for the Pages deploy and fetch
+   `https://properwhiteboy.github.io/Rep-carousel/output/<monday>/manifest.json`.
+6. Report one line per post: day, slug, ready files (reel-final.mp4, cover.jpg, N TikTok JPGs, caption)
+   and every warning from the manifest (no voiceover, shortened text, seated-leg-curl, skipped posts and why).
+   Link the REP Master page for the week once it exists (`/master/`).
+7. If the branch's PR is merged, the next work restarts the branch from the latest `main` (see the session's
+   git rules).
