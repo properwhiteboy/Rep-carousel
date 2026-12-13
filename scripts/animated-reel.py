@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Animated 9:16 Reel for tier-list posts.
+"""Animated 9:16 Reel for every post: tier lists, countdowns and everything else (story Reels).
 
     python3 scripts/animated-reel.py                 every week in weeks/
     python3 scripts/animated-reel.py 2026-12-07 ...  only these weeks
@@ -12,6 +12,9 @@ Scenes: hook (from [cover]) -> one scene per tier, worst to best, with a C/B/A/S
 "the only S tier" reveal when the top tier has one item -> full tier board with the CTA.
 Countdown posts (no tiers, 2+ numbered [tip] slides) get the same Reel with numbers: #3 -> #2 ->
 "and number one" reveal -> numbered board.
+Every other post gets a story Reel: hook -> one scene per content slide ([explainer], [tip], [reference], [rank],
+[tier]: label, headline with orange accent, body or bullets one by one, REP with glow, progress bar) -> CTA scene.
+Voiceover keys for story Reels: hook, s2, s3 ... (the slide's number in the post), end.
 Everything stays inside Instagram's Reel safe zone (x 80-960, y 220-1520). Needs Pillow and ffmpeg.
 """
 import json, math, os, re, subprocess, sys, urllib.parse
@@ -305,6 +308,146 @@ class Reel:
         return [(k, round(max(d, need[k] + 0.45) if k in need else d, 2), fn) for k, d, fn in sc]
 
 
+# ---------- story Reels: every other post (no tiers, no countdown) ----------
+STORY_TYPES = ('explainer', 'tip', 'reference', 'rank', 'tier')
+
+def rich_tokens(text):
+    """'Same **10 reps**, then 7' -> words as [(text, is_orange)] runs; punctuation after a bold run stays on its word."""
+    out, glue = [], False
+    for k, part in enumerate(re.split(r'\*\*(.+?)\*\*', (text or '').replace(' | ', ' ').replace(' ', ' '))):
+        o = k % 2 == 1
+        for j, w in enumerate(part.split()):
+            if j == 0 and glue and out and not part[:1].isspace(): out[-1] = out[-1] + [(w, o)]
+            else: out.append([(w, o)])
+        glue = bool(part) and not part[-1:].isspace()
+    merged = []   # a number keeps the next word on its line, like the slides (NUMBER_TOKEN)
+    for w in out:
+        if merged and re.match(r'^[\d][\d\-.,%:+x]*$', word_text(merged[-1])): merged[-1] = merged[-1] + [(' ', False)] + w
+        else: merged.append(w)
+    return merged
+
+def rich_upper(toks): return [[(t.upper(), o) for t, o in w] for w in toks]
+
+def word_text(w): return ''.join(x for x, _ in w)
+
+def rich_wrap(toks, font, maxw):
+    d = ImageDraw.Draw(Image.new('RGBA', (8, 8))); lines, cur = [], []
+    for tk in toks:
+        t = ' '.join(word_text(w) for w in cur + [tk])
+        if cur and d.textlength(t, font=font) > maxw: lines.append(cur); cur = [tk]
+        else: cur.append(tk)
+    if cur: lines.append(cur)
+    return lines
+
+def rich_layer(line, font, base=CHAR, accent=OR):
+    d = ImageDraw.Draw(Image.new('RGBA', (8, 8))); full = ' '.join(word_text(w) for w in line)
+    bb = d.textbbox((0, 0), full, font=font); im = Image.new('RGBA', (bb[2] - bb[0] + 8, bb[3] - bb[1] + 8), (0, 0, 0, 0))
+    di = ImageDraw.Draw(im); x = 4 - bb[0]; runs = []
+    for i, w in enumerate(line): runs += w + ([(' ', False)] if i < len(line) - 1 else [])
+    for t, o in runs:
+        di.text((x, 4 - bb[1]), t, font=font, fill=accent if o else base); x += d.textlength(t, font=font)
+    return im
+
+
+class StoryReel(Reel):
+    """Hook -> one animated scene per content slide (label, headline, body or bullets, REP with glow) -> CTA.
+    Scene keys for the voiceover: 'hook', 's2', 's3', ... (the slide's number in the post), 'end'."""
+    def __init__(self, cover, points, cta):
+        Reel.__init__(self, cover, [], cta.get('text', ''))
+        self.points, self.cta_slide = points, cta   # points: [(key, slide)]
+
+    def dots(self, c, idx):
+        d = ImageDraw.Draw(c); n = len(self.points); w, gap = 46, 10; x0 = 960 - n * w - (n - 1) * gap
+        for i in range(n):
+            x = x0 + i * (w + gap)
+            d.rounded_rectangle((x, 246, x + w, 258), 6, fill=OR if i <= idx else LINE)
+
+    def text_block(self, c, t, y, s, maxy):
+        """label + headline (+ number) at y; returns the y below them."""
+        label = clean(s.get('label', '')).upper()
+        if label:
+            pl = eo(prog(t, 0, 0.3)); put(c, tlayer(label, F(INTERB, 34), OR), 520, y + 20, 1.0, pl); y += 62
+        head = s.get('headline') or s.get('name') or s.get('verdict') or ''
+        if s['type'] == 'tip' and s.get('number', '').strip(): head = '#' + s['number'].strip() + ' ' + head
+        if s['type'] == 'rank' and s.get('number', '').strip(): head = '#' + s['number'].strip() + ' ' + head
+        if s['type'] == 'tier' and s.get('letter'): head = s['letter'].strip().upper()[:1] + ' TIER: ' + head
+        toks = rich_tokens(head)
+        if not any(o for w in toks for _, o in w) and len(toks) > 2: toks = toks[:-1] + [[(x, True) for x, _ in toks[-1]]]   # last word orange when none is marked
+        size = 120
+        while size > 64:
+            lines = rich_wrap(rich_upper(toks), F(ANTON, size), 880)
+            if len(lines) <= 3: break
+            size -= 8
+        for k, ln in enumerate(lines):
+            l = rich_layer(ln, F(ANTON, size)); p = back(prog(t, 0.08 + k * 0.12, 0.35))
+            put(c, l, 520, y + l.height / 2, (0.7 + 0.3 * p) if p > 0 else 0, clamp(p * 1.6)); y += l.height + 10
+        return y + 26
+
+    def point(self, t, idx, s, dur):
+        base = canvas(); self.dots(base, idx); c = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
+        y = self.text_block(c, t, 310, s, 1500)
+        body = clean(s.get('body') or s.get('reason') or s.get('breakdown') or '')
+        items = [clean(x) for x in s['items']][:5] if s['type'] in ('tip', 'reference') else []
+        start = 0.45
+        if items:
+            bf = F(INTER, 44) if len(items) <= 4 else F(INTER, 40)
+            for k, it in enumerate(items):
+                ls = wrap(d, it, bf, 780)[:2]; pi = eo(prog(t, start + k * min(0.55, (dur - 1.4) / max(1, len(items))), 0.35))
+                if pi > 0:
+                    lay = Image.new('RGBA', (880, len(ls) * 56 + 8), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+                    ld.ellipse((6, 20, 26, 40), fill=OR + (255,))
+                    for j, l in enumerate(ls): ld.text((52, 4 + j * 56), l, font=bf, fill=CHAR)
+                    put(c, lay, 520 - 60 * (1 - pi), y + lay.height / 2, 1.0, pi)
+                y += len(ls) * 56 + 22
+        elif body:
+            bf = F(INTER, 42); ls = wrap(d, body, bf, 860)[:6]; pb = eo(prog(t, start, 0.4))
+            for l in ls:
+                put(c, tlayer(l, bf, GRAY), 520, y + 28 + 30 * (1 - pb), 1.0, pb); y += 56
+            y += 10
+        img = IMG(s['images'][0]) if s['images'] else None
+        top, bottom = y + 30, 1500
+        if img is not None and bottom - top >= 220:
+            pr = eo(prog(t, 0.3, 0.55)); r = fit(img, 760, bottom - top); cy = top + (bottom - top) / 2
+            glow(base, 520, int(cy), int(r.width * 0.6) + 40, int(r.height * 0.55) + 40, pr)
+            put(base, r, 520, cy + 120 * (1 - pr), (0.85 + 0.15 * pr) * (1 + 0.05 * clamp((t - 0.85) / 5)), pr)
+        base.alpha_composite(c); return base
+
+    def end(self, t):
+        base = canvas(); c = Image.new('RGBA', (W, H), (0, 0, 0, 0)); s = self.cta_slide
+        y = 360; toks = rich_tokens(s.get('headline', ''))
+        lines = rich_wrap(rich_upper(toks), F(ANTON, 116), 880)
+        for k, ln in enumerate(lines[:3]):
+            l = rich_layer(ln, F(ANTON, 116)); p = back(prog(t, k * 0.12, 0.35)); put(c, l, 520, y + l.height / 2, (0.7 + 0.3 * p) if p > 0 else 0, clamp(p * 1.6)); y += l.height + 10
+        body = clean(s.get('body', ''))
+        if body:
+            d = ImageDraw.Draw(c); pb = eo(prog(t, 0.45, 0.4)); y += 20
+            for l in wrap(d, body, F(INTER, 40), 860)[:4]: put(c, tlayer(l, F(INTER, 40), GRAY), 520, y + 26, 1.0, pb); y += 54
+        img = IMG(s['images'][0]) if s.get('images') else None
+        top, bottom = y + 40, 1380
+        if img is not None and bottom - top >= 200:
+            pr = eo(prog(t, 0.3, 0.55)); r = fit(img, 620, bottom - top); cy = top + (bottom - top) / 2
+            glow(base, 520, int(cy), int(r.width * 0.6) + 40, int(r.height * 0.55) + 40, pr); put(base, r, 520, cy + 100 * (1 - pr), 1 + 0.05 * clamp((t - 0.85) / 5), pr)
+        if self.cta:
+            pc = back(prog(t, 0.9, 0.4)); put(c, pill(self.cta, fit_font(self.cta, INTERB, 40, 780), OR), 520, 1460, (0.8 + 0.2 * pc) if pc > 0 else 0, clamp(pc))
+        base.alpha_composite(c); return base
+
+    def scenes(self, need=None):
+        sc = [('hook', 2.2, self.hook)]
+        for i, (k, s) in enumerate(self.points):
+            words = len(clean(' '.join([s.get('headline', ''), s.get('body', ''), s.get('reason', '')] + s['items'])).split())
+            dur = round(min(5.0, 1.6 + 0.2 * words), 1)
+            sc.append((k, dur, lambda t, i=i, s=s, dur=dur: self.point(t, i, s, dur)))
+        sc.append(('end', 3.0, self.end))
+        need = need or {}
+        out = []
+        for k, d, fn in sc:
+            if k in need and need[k] + 0.45 > d and k.startswith('s'):
+                nd = round(need[k] + 0.45, 2); s = dict(self.points)[k]; i = [x for x, _ in self.points].index(k)
+                fn = lambda t, i=i, s=s, nd=nd: self.point(t, i, s, nd); d = nd
+            out.append((k, round(max(d, need[k] + 0.45) if k in need else d, 2), fn))
+        return out
+
+
 def build(post):
     slides = parse_post(post['src'])
     cover = next((s for s in slides if s['type'] == 'cover'), None)
@@ -313,7 +456,11 @@ def build(post):
     if len(groups) < 2:
         # countdown: 2+ [tip] slides with a number (3, 2, 1), one scene each, highest number first
         tips = [s for s in slides if s['type'] == 'tip' and s.get('number', '').strip().isdigit() and s.get('headline')]
-        if len(tips) < 2: return None
+        if len(tips) < 2:
+            points = [('s%d' % (i + 1), sl) for i, sl in enumerate(slides) if sl['type'] in STORY_TYPES]
+            if not points: return None
+            cta = next((sl for sl in slides if sl['type'] == 'cta'), {'images': []})
+            return StoryReel(cover, points, dict(cta, text=cta_text_for(slides, post)))
         tiers = [(str(int(s['number'])), [(clean(s['headline']), clean(s['items'][0]) if s['items'] else '', s['images'][0] if s['images'] else None)])
                  for s in sorted(tips, key=lambda s: -int(s['number']))]
         return Reel(cover, tiers, cta_text_for(slides, post), numbered=True)
@@ -378,6 +525,7 @@ def render(reel, out, need=None, voice=None):
 # File format: the same "=== FRI | slug ===" headers as the week file, then one line per scene:
 #   hook: ...   C: ...   B: ...   A: ...   S: ...   end: ...   (any tier letter; skip a key for no line there)
 #   countdown posts use the numbers instead:   hook: ...   3: ...   2: ...   1: ...   end: ...
+#   story Reels (any other post) use slide numbers:   hook: ...   s2: ...   s3: ...   end: ...
 # Voice "Deep 3" (owner's pick, Dec 2026): 70% am_puck + 30% am_fenrir, speed 1.15, pitch x0.93.
 SR = 24000
 VOICE_MIX, VOICE_SPEED, VOICE_PITCH = (('am_puck', 0.7), ('am_fenrir', 0.3)), 1.15, 0.93
@@ -389,9 +537,9 @@ def voice_scripts(week):
     for line in open(f).read().split('\n'):
         h = re.match(r'^\s*={3,}\s*([A-Za-z]{3})[A-Za-z]*\s*\|\s*([a-z0-9-]+)\s*={3,}\s*$', line)
         if h: cur = out.setdefault((h.group(1).upper(), h.group(2)), {}); continue
-        kv = re.match(r'^\s*(hook|end|[SABCDFsabcdf]|[1-9])\s*:\s*(.+)$', line)
+        kv = re.match(r'^\s*(hook|end|s[0-9]{1,2}|[SABCDFsabcdf]|[1-9])\s*:\s*(.+)$', line)
         if kv and cur is not None:
-            k = kv.group(1); cur[k if k in ('hook', 'end') else k.upper()] = kv.group(2).strip()
+            k = kv.group(1); cur[k if k in ('hook', 'end') or re.match(r's[0-9]', k) else k.upper()] = kv.group(2).strip()
     return out
 
 _tts = None

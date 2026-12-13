@@ -139,6 +139,12 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   numbered `[tip]` slides (headline = name, first bullet = reason, first image) gets the same Reel as a countdown, highest
   number first: "NUMBER THREE" / "NUMBER TWO" scenes with a 3-2-1 tracker -> "AND NUMBER ONE" reveal -> numbered board.
   Colours: 1 orange, 2 light orange, others charcoal. Voiceover keys are the numbers (`3:`, `2:`, `1:`).
+- Story Reels (owner, Dec 13 2026: animated Reels are what works on IG, so every post gets one): any post that is neither
+  a tier list nor a countdown gets `StoryReel`: hook -> one scene per `[explainer]` / `[tip]` / `[reference]` / `[rank]` /
+  `[tier]` slide (label, headline with `**orange**` runs (last word orange when none is marked), body or bullets one by
+  one, image with glow and slow zoom, progress bar top right; 1.6 s + 0.2 s per word, max 5 s) -> CTA scene (headline,
+  body, image, action pill). Text sits on its own layer above the glow. A number keeps the next word on its line.
+  Voiceover keys are the slide numbers in the post (`s2:`, `s3:` ...) plus `hook:` and `end:`.
 - Voiceover: `weeks/<monday>.voice.md` (same `=== DAY | slug ===` headers; lines `hook:`, one per tier letter, `end:`)
   makes the same script also write `reel-voiced.mp4` (manifest `voicedVideo` / `voicedSeconds`): Kokoro TTS, owner's
   voice pick "Deep 3" = 70% am_puck + 30% am_fenrir, speed 1.15, pitch x0.93. Each line starts 0.1 s into its scene and a
