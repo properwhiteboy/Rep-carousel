@@ -8,8 +8,15 @@
 // high-quality JPGs, for TikTok photo posts, which reject PNG) and video.mp4 (the 1080x1920 slides,
 // cover 2 s, CTA 2.5 s, other slides 3 s, no audio). Per week: manifest.json with public Pages URLs,
 // and missing.txt when a post was skipped because an "image:" name is not in library/.
-// Env: PAGES_BASE_URL (default https://properwhiteboy.github.io/Rep-carousel/).
+// Env: PAGES_BASE_URL (default https://properwhiteboy.github.io/Rep-carousel/), REP_FORCE=1 (re-render every post),
+// REP_ONLY=MON[,TUE] (only these days; the others keep their files).
+//
+// Only posts whose inputs changed are re-rendered: each manifest entry carries "hash", a SHA-256 of the post's
+// text, its voice.md block, the library files it names, the renderer code and fonts, and the Pages URL. A post
+// whose hash matches the previous manifest keeps its files and entry (animated-reel.py does the same with
+// "reelHash"). Captions (weeks/<monday>.captions.md) are not part of the hash: they never need a render.
 'use strict';
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 const http = require('http');
@@ -24,6 +31,11 @@ const DAYS = ['MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT', 'SUN'];
 const DURATION = { cover: 2, cta: 2.5 };
 const DURATION_DEFAULT = 3;
 const GH = !!process.env.GITHUB_ACTIONS;
+const FORCE = !!process.env.REP_FORCE;
+// REP_ONLY=MON,TUE: touch only these days; every other post keeps its previous files and entry (used by /fix).
+const ONLY = (process.env.REP_ONLY || '').toUpperCase().split(/[\s,]+/).filter(Boolean);
+// Everything that changes how a post renders. A change to any of these re-renders every post once.
+const CODE_FILES = ['app.js', 'index.html', 'scripts/render-week.js', 'scripts/animated-reel.py'];
 
 const note = (kind, msg) => console.log(GH ? `::${kind}::${msg}` : `${kind.toUpperCase()}: ${msg}`);
 const pad = (n) => String(n).padStart(2, '0');
@@ -50,6 +62,50 @@ function splitWeek(text, week) {
     posts.push(cur);
   });
   return { posts: posts.map((p) => ({ ...p, src: p.lines.join('\n') })), problems };
+}
+
+const sha = (...parts) => { const h = crypto.createHash('sha256'); parts.forEach((p) => h.update(p).update('\0')); return h.digest('hex'); };
+
+let CODE_HASH = null;
+function codeHash() {
+  if (CODE_HASH) return CODE_HASH;
+  const fonts = fs.readdirSync(path.join(ROOT, 'fonts')).sort().map((f) => path.join('fonts', f));
+  CODE_HASH = sha(BASE, ...[...CODE_FILES, ...fonts].map((f) => f + ':' + sha(fs.readFileSync(path.join(ROOT, f)))));
+  return CODE_HASH;
+}
+
+// Same loose matching as the app (libKey): case, spaces and everything after the first dot ignored; largest wins.
+const libKey = (name) => String(name).split('.')[0].replace(/\s+/g, '').toLowerCase();
+let LIB_FILES = null;
+function libFile(name) {
+  if (!LIB_FILES) {
+    LIB_FILES = new Map();
+    const dir = path.join(ROOT, 'library');
+    (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter((f) => /\.(png|jpe?g|webp)$/i.test(f)).forEach((f) => {
+      const p = path.join(dir, f), k = libKey(f), cur = LIB_FILES.get(k);
+      if (fs.statSync(p).isFile() && (!cur || fs.statSync(p).size > fs.statSync(cur).size)) LIB_FILES.set(k, p);
+    });
+  }
+  return LIB_FILES.get(libKey(name)) || null;
+}
+const imageNames = (src) => [...src.matchAll(/^\s*image\s*:\s*(.+)$/gim)].flatMap((m) => m[1].split(',').map((x) => x.trim()).filter(Boolean));
+
+// "=== DAY | slug ===" blocks of a side file (voice.md, captions.md) keyed "MON|slug".
+function sideBlocks(file) {
+  const out = {};
+  if (!fs.existsSync(file)) return out;
+  let cur = null;
+  fs.readFileSync(file, 'utf8').replace(/\r\n?/g, '\n').split('\n').forEach((line) => {
+    const h = line.match(/^\s*={3,}\s*([A-Za-z]{3})[A-Za-z]*\s*\|\s*([a-z0-9-]+)\s*={3,}\s*$/);
+    if (h) { cur = `${h[1].toUpperCase()}|${h[2]}`; out[cur] = ''; } else if (cur) out[cur] += line + '\n';
+  });
+  Object.keys(out).forEach((k) => { out[k] = out[k].trim(); });
+  return out;
+}
+
+function postHash(p, voice) {
+  const imgs = imageNames(p.src).map((n) => { const f = libFile(n); return n + ':' + (f ? sha(fs.readFileSync(f)) : 'missing'); });
+  return sha(codeHash(), p.src.trim(), voice || '', ...imgs);
 }
 
 function addDays(iso, n) {
@@ -101,8 +157,12 @@ function makeVideo(dir, types) {
 async function renderWeek(page, week) {
   const file = path.join(WEEKS, week + '.txt');
   const outDir = path.join(OUT, week);
-  fs.rmSync(outDir, { recursive: true, force: true });
-  if (!fs.existsSync(file)) { console.log(`${week}: no week file, removed output/${week}/`); return { week, removed: true }; }
+  if (!fs.existsSync(file)) { fs.rmSync(outDir, { recursive: true, force: true }); console.log(`${week}: no week file, removed output/${week}/`); return { week, removed: true }; }
+  let prev = { posts: [] };
+  try { prev = JSON.parse(fs.readFileSync(path.join(outDir, 'manifest.json'), 'utf8')); } catch (e) { /* first render */ }
+  const voice = sideBlocks(path.join(WEEKS, week + '.voice.md'));
+  const keep = new Set();
+  let reused = 0;
   if (!/^\d{4}-\d{2}-\d{2}$/.test(week)) note('warning', `${week}.txt: week files should be named by their Monday date, like 2026-11-30.txt.`);
   const { posts, problems } = splitWeek(fs.readFileSync(file, 'utf8'), week);
   problems.forEach((p) => note('warning', p));
@@ -117,6 +177,14 @@ async function renderWeek(page, week) {
     const date = /^\d{4}-\d{2}-\d{2}$/.test(week) ? addDays(week, DAYS.indexOf(p.day)) : null;
     if (seen.has(folder)) { note('error', `${tag}: duplicate post header, skipped.`); manifest.skipped.push({ day: p.day, slug: p.slug, reason: 'duplicate header' }); continue; }
     seen.add(folder);
+    const hash = postHash(p, voice[`${p.day}|${p.slug}`]);
+    const old = prev.posts.find((e) => e.day === p.day && e.slug === p.slug);
+    const other = ONLY.length && !ONLY.includes(p.day);
+    if (old && fs.existsSync(path.join(outDir, folder, 'slide-01.png')) && (other || (!FORCE && old.hash === hash))) {
+      manifest.posts.push(old); keep.add(folder); reused++;
+      console.log(`${tag}: unchanged, kept`);
+      continue;
+    }
     const res = await page.evaluate((src) => window.repAutomation.buildPost(src), p.src);
     // generator messages carry line numbers relative to the post; shift them to the week file
     const errors = res.errors.map((e) => e.replace(/\b(line|Line) (\d+)/g, (_, w, n) => `${w} ${+n + p.line}`));
@@ -133,7 +201,9 @@ async function renderWeek(page, week) {
       continue;
     }
     const dir = path.join(outDir, folder);
+    fs.rmSync(dir, { recursive: true, force: true });   // no stale slide-09.png when a post gets shorter
     fs.mkdirSync(dir, { recursive: true });
+    keep.add(folder);
     const url = (f) => `${BASE}output/${week}/${folder}/${f}`;
     const warnings = [...errors];
     const slides = res.slides.map((s, i) => {
@@ -148,15 +218,19 @@ async function renderWeek(page, week) {
     warnings.slice(errors.length).forEach((w) => note('warning', `${tag}: ${w}`));
     makeVideo(dir, res.slides.map((s) => s.type));
     const seconds = res.slides.reduce((t, s) => t + (DURATION[s.type] || DURATION_DEFAULT), 0);
-    manifest.posts.push({ day: p.day, date, slug: p.slug, folder: `output/${week}/${folder}/`, slides, video: url('video.mp4'), videoSeconds: seconds, warnings });
+    manifest.posts.push({ day: p.day, date, slug: p.slug, folder: `output/${week}/${folder}/`, hash, slides, video: url('video.mp4'), videoSeconds: seconds, warnings });
     console.log(`${tag}: ${slides.length} slides, ${seconds}s video -> output/${week}/${folder}/`);
   }
+  // folders of posts that were removed, renamed or are now skipped
+  fs.readdirSync(outDir).filter((d) => fs.statSync(path.join(outDir, d)).isDirectory() && !keep.has(d))
+    .forEach((d) => { fs.rmSync(path.join(outDir, d), { recursive: true, force: true }); console.log(`${week}: removed stale output/${week}/${d}/`); });
+  fs.rmSync(path.join(outDir, 'missing.txt'), { force: true });
   if (missingLines.length) {
     fs.writeFileSync(path.join(outDir, 'missing.txt'),
       `Posts skipped because these images are not in library/ (add a PNG named like the image, e.g. barbell-curl.png, and push again):\n\n${missingLines.join('\n')}\n`);
   }
   fs.writeFileSync(path.join(outDir, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
-  return { week, rendered: manifest.posts.length, skipped: manifest.skipped.length };
+  return { week, rendered: manifest.posts.length - reused, reused, skipped: manifest.skipped.length };
 }
 
 (async () => {
@@ -181,5 +255,5 @@ async function renderWeek(page, week) {
     server.close();
   }
   console.log('\nSummary:');
-  summary.forEach((s) => console.log(s.removed ? `  ${s.week}: removed` : `  ${s.week}: ${s.rendered} rendered, ${s.skipped} skipped` + (s.skipped ? ` (see output/${s.week}/)` : '')));
+  summary.forEach((s) => console.log(s.removed ? `  ${s.week}: removed` : `  ${s.week}: ${s.rendered} rendered, ${s.reused} unchanged, ${s.skipped} skipped` + (s.skipped ? ` (see output/${s.week}/)` : '')));
 })().catch((e) => { console.error(e); process.exit(1); });

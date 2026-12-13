@@ -4,9 +4,13 @@
     python3 scripts/animated-reel.py                 every week in weeks/
     python3 scripts/animated-reel.py 2026-12-07 ...  only these weeks
 
-Runs after scripts/render-week.js (which rebuilds output/<week>/). For every post with 2+ [tiergroup]
-slides it writes output/<week>/<day>-<slug>/reel-animated.mp4 (1080x1920, 30 fps, no audio) and adds
-"animatedVideo" / "animatedSeconds" to that post in output/<week>/manifest.json.
+Runs after scripts/render-week.js (which rebuilds output/<week>/). For every post it writes into
+output/<week>/<day>-<slug>/: reel-animated.mp4 (1080x1920, 30 fps, no audio), reel-voiced.mp4 (with a
+weeks/<week>.voice.md entry), reel-final.mp4 (the voiced Reel, or the animated one without voice, sped up 1.12x:
+the file to post), cover.jpg (end of the hook scene, centred in Instagram's 3:4 grid crop) and caption.md (from
+weeks/<week>.captions.md), and adds them to the post in manifest.json (animatedVideo, voicedVideo, finalVideo,
+cover, caption, captions, reelWarnings). Posts whose "hash" (set by render-week.js) equals their "reelHash" are
+skipped; REP_FORCE=1 re-renders them all, REP_ONLY=MON,TUE limits rendering to those days.
 
 Scenes: hook (from [cover]) -> one scene per tier, worst to best, with a C/B/A/S progress tracker ->
 "the only S tier" reveal when the top tier has one item -> full tier board with the CTA.
@@ -121,6 +125,21 @@ def wrap(d, text, font, maxw):
         else: out.append(line); line = w
     if line: out.append(line)
     return out
+def wrap_balanced(d, text, font, maxw):
+    """Same number of lines as wrap() but evenly long (like CSS text-wrap: balance / the app's wrapBalanced):
+    the narrowest width that doesn't add a line, so no line ends up with a lone short word."""
+    lines = wrap(d, text, font, maxw)
+    if len(lines) < 2: return lines
+    lo, hi = 1, int(maxw)
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if len(wrap(d, text, font, mid)) <= len(lines): hi = mid
+        else: lo = mid + 1
+    return wrap(d, text, font, lo)
+def wrap_fit(d, text, path, size, maxw, max_lines, smin):
+    """Balanced lines at the largest size (down to smin, step 4) that needs at most max_lines lines."""
+    while size > smin and len(wrap(d, text, F(path, size), maxw)) > max_lines: size -= 4
+    return wrap_balanced(d, text, F(path, size), maxw), size
 def cbox(d, box, text, font, fill):
     x0, y0, x1, y1 = box; bb = d.textbbox((0, 0), text, font=font)
     d.text(((x0 + x1) / 2 - (bb[0] + bb[2]) / 2, (y0 + y1) / 2 - (bb[1] + bb[3]) / 2), text, font=font, fill=fill)
@@ -151,9 +170,11 @@ def glow(base, cx, cy, rw, rh, a):
 def pill(text, font, bg, fg=(255, 255, 255)):
     t = tlayer(text, font, fg); b = Image.new('RGBA', (t.width + 60, t.height + 30), (0, 0, 0, 0))
     ImageDraw.Draw(b).rounded_rectangle((0, 0, b.width - 1, b.height - 1), 40, fill=bg + (255,)); b.alpha_composite(t, (30, 15)); return b
-def canvas():
+def canvas(mark=True):
     c = Image.new('RGBA', (W, H), CREAM + (255,))
-    ImageDraw.Draw(c).text((80, 236), '@repexplains', font=F(INTER, 30), fill=GRAY); return c
+    if mark: wordmark(c)
+    return c
+def wordmark(c, y=236): ImageDraw.Draw(c).text((80, y), '@repexplains', font=F(INTER, 30), fill=GRAY)
 
 
 # ---------- scenes ----------
@@ -182,18 +203,19 @@ class Reel:
                 d.rounded_rectangle((x, y, x + s, y + s), 16, outline=LINE, width=4)
                 cbox(d, (x, y, x + s, y + s), L, F(ANTON, 46), LINE)
 
-    def hook(self, t):
-        c = canvas(); cv = self.cover
+    def hook(self, t, mark=True):
+        c = canvas(mark); cv = self.cover
         title, accent, sub = clean(cv.get('title')), clean(cv.get('accent')), clean(cv.get('sub'))
         img = IMG(cv['images'][0]) if cv['images'] else None
         y = 330
         d = ImageDraw.Draw(c)
-        for ln in (wrap(d, title.upper(), F(ANTON, 100), 860)[:2] if title else []):
-            l = tlayer(ln, fit_font(ln, ANTON, 100, 860), CHAR)
+        tl, tsz = wrap_fit(d, title.upper(), ANTON, 100, 860, 2, 72) if title else ([], 100)
+        for ln in tl:
+            l = tlayer(ln, fit_font(ln, ANTON, tsz, 860), CHAR)
             p = back(prog(t, 0, 0.3)); put(c, l, 520, y + l.height / 2, (0.6 + 0.4 * p) if p > 0 else 0, clamp(p * 1.5)); y += l.height + 14
-        y += 4; lines = wrap(d, accent.upper(), F(ANTON, 170), 860) if accent else []
-        for k, ln in enumerate(lines[:3]):
-            f = fit_font(ln, ANTON, 170, 860); l = tlayer(ln, f, OR)
+        y += 4; lines, asz = wrap_fit(d, accent.upper(), ANTON, 170, 860, 3, 110) if accent else ([], 170)
+        for k, ln in enumerate(lines):
+            f = fit_font(ln, ANTON, asz, 860); l = tlayer(ln, f, OR)
             p = back(prog(t, 0.3 + k * 0.15, 0.3), 2.4); sh = int(8 * math.sin(t * 90)) if 0.45 < t < 0.75 else 0
             put(c, l, 520 + sh, y + l.height / 2, (1.6 - 0.6 * p) if p > 0 else 0, clamp(p * 2)); y += l.height + 14
         top = y + 30; bottom = 1420 if sub else 1500
@@ -565,30 +587,124 @@ def speak(lines):
     return out
 
 
+# ---------- posting files: reel-final.mp4, cover.jpg, caption.md ----------
+SPEED = 1.12   # reel-final.mp4 is the voiced (or animated) Reel sped up 1.12x: the file the owner posts
+GRID_TOP, GRID_BOTTOM = 240, 1680   # Instagram's profile grid shows the centre 3:4 of a 9:16 Reel cover
+
+def make_final(src, out, has_audio):
+    cmd = ['ffmpeg', '-v', 'error', '-y', '-i', src, '-filter:v', f'setpts=PTS/{SPEED}', '-r', str(FPS),
+           '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-pix_fmt', 'yuv420p']
+    cmd += ['-filter:a', f'atempo={SPEED}', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000'] if has_audio else ['-an']
+    subprocess.run(cmd + ['-movflags', '+faststart', out + '.tmp.mp4'], check=True)
+    os.replace(out + '.tmp.mp4', out)
+    r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out], capture_output=True, text=True)
+    return float(r.stdout.strip() or 0)
+
+def make_cover(reel, need, out):
+    """Last frame of the hook scene, its content (title, accent, image, sub) moved and if needed scaled so it is
+    centred inside the grid crop (y 240-1680), with the wordmark just inside the crop's top edge."""
+    import numpy as np
+    dur = reel.scenes(need)[0][1]
+    fr = reel.hook((int(round(dur * FPS)) - 1) / FPS, mark=False).convert('RGB')
+    a = np.asarray(fr).astype(int)
+    ys, xs = np.nonzero(np.abs(a - np.array(CREAM)).max(axis=2) > 90)   # ink only: the soft glow stays out of the box
+    c = canvas(mark=False)
+    if len(xs):
+        x0, x1, y0, y1 = xs.min(), xs.max() + 1, ys.min(), ys.max() + 1
+        top, bottom = GRID_TOP + 90, GRID_BOTTOM - 60           # room for the wordmark, margin at the bottom
+        sc = min(1.0, 920 / (x1 - x0), (bottom - top) / (y1 - y0))
+        if sc < 1: fr = fr.resize((int(W * sc), int(H * sc)), Image.LANCZOS); x0, x1, y0, y1 = [v * sc for v in (x0, x1, y0, y1)]
+        dx, dy = W / 2 - (x0 + x1) / 2, (top + bottom) / 2 - (y0 + y1) / 2
+        c.paste(fr, (int(round(dx)), int(round(dy))))
+    else:
+        c.paste(fr, (0, 0))
+    wordmark(c, GRID_TOP + 32)
+    c.convert('RGB').save(out, quality=95, subsampling=0, dpi=(72, 72))
+
+def side_blocks(week, ext):
+    """{(DAY, slug): text} from weeks/<week>.<ext> (voice.md / captions.md use the week file's headers)."""
+    f = os.path.join(ROOT, 'weeks', f'{week}.{ext}')
+    out, cur = {}, None
+    if not os.path.exists(f): return out
+    for line in open(f, encoding='utf-8').read().replace('\r\n', '\n').split('\n'):
+        h = re.match(r'^\s*={3,}\s*([A-Za-z]{3})[A-Za-z]*\s*\|\s*([a-z0-9-]+)\s*={3,}\s*$', line)
+        if h: cur = (h.group(1).upper(), h.group(2)); out[cur] = []
+        elif cur: out[cur].append(line)
+    return {k: '\n'.join(v).strip() for k, v in out.items()}
+
+CAPTION_PARTS = (('instagram', r'instagram|ig'), ('pinned', r'pinned(\s+comment)?'), ('tiktok', r'tiktok|tik tok'))
+def caption_parts(block):
+    """'## Instagram' / '## Pinned comment' / '## TikTok' sections -> {instagram, pinned, tiktok}."""
+    out, cur = {}, None
+    for line in block.split('\n'):
+        h = re.match(r'^\s*#{1,3}\s*(.+?)\s*$', line)
+        key = next((k for k, rx in CAPTION_PARTS if h and re.fullmatch(rx, h.group(1), re.I)), None) if h else None
+        if key: cur = key; out[cur] = []
+        elif cur: out[cur].append(line)
+    return {k: '\n'.join(v).strip() for k, v in out.items()}
+
+
 def main(weeks):
-    wdir = os.path.join(ROOT, 'weeks')
+    wdir = os.path.join(ROOT, 'weeks'); force = bool(os.environ.get('REP_FORCE'))
+    only = [d for d in re.split(r'[\s,]+', os.environ.get('REP_ONLY', '').upper()) if d]   # REP_ONLY=MON,TUE (as render-week.js)
     if not weeks: weeks = sorted(f[:-4] for f in os.listdir(wdir) if f.endswith('.txt'))
     for week in weeks:
         wf, od = os.path.join(wdir, week + '.txt'), os.path.join(OUT, week)
         mf = os.path.join(od, 'manifest.json')
         if not os.path.exists(wf) or not os.path.exists(mf): continue
         manifest = json.load(open(mf)); base = manifest.get('baseUrl', ''); scripts = voice_scripts(week)
+        captions = side_blocks(week, 'captions.md')
         for post in split_week(open(wf).read()):
             entry = next((p for p in manifest['posts'] if p['day'] == post['day'] and p['slug'] == post['slug']), None)
             if entry is None: continue   # render-week skipped it (missing images etc.)
-            reel = build(post)
-            if reel is None: continue
-            folder = f"{post['day'].lower()}-{post['slug']}"
-            secs = render(reel, os.path.join(od, folder, 'reel-animated.mp4'))
-            entry['animatedVideo'] = f"{base}output/{week}/{folder}/reel-animated.mp4"; entry['animatedSeconds'] = round(secs, 1)
-            print(f"{week} {post['day']} {post['slug']}: animated reel {secs:.1f}s")
-            lines = scripts.get((post['day'], post['slug']))
+            folder = f"{post['day'].lower()}-{post['slug']}"; pdir = os.path.join(od, folder); url = lambda f: f"{base}output/{week}/{folder}/{f}"
+            tag = f"{week} {post['day']} {post['slug']}"
+            reel = build(post); lines = scripts.get((post['day'], post['slug']))
+
+            # checks and captions run every time (cheap, and a caption edit never needs a render)
+            warn = []
+            if reel is not None and not lines:
+                warn.append(f"No voiceover: add a \"=== {post['day']} | {post['slug']} ===\" entry to weeks/{week}.voice.md (every Reel should be voiced).")
+            if reel is not None and lines:
+                keys = [k for k, _, _ in reel.scenes()]
+                extra = [k for k in lines if k not in keys]
+                if extra: warn.append(f"Voice lines with no scene in this Reel (not spoken): {', '.join(extra)}. Scenes: {', '.join(keys)}.")
+            if any(lib_key(n) == 'seated-leg-curl' for sl in parse_post(post['src']) for n in sl['images']):
+                warn.append('library/seated-leg-curl.png is actually a leg extension: replace the image before posting.')
+            cap = captions.get((post['day'], post['slug']))
+            cap_file = os.path.join(pdir, 'caption.md')
+            if cap:
+                with open(cap_file, 'w', encoding='utf-8') as f: f.write(f"# {post['day']} | {post['slug']}\n\n{cap}\n")
+                entry['caption'] = url('caption.md'); entry['captions'] = caption_parts(cap)
+                miss = [k for k, _ in CAPTION_PARTS if not entry['captions'].get(k)]
+                if miss: warn.append(f"Caption is missing: {', '.join(miss)} (weeks/{week}.captions.md).")
+            else:
+                if os.path.exists(cap_file): os.remove(cap_file)
+                entry.pop('caption', None); entry.pop('captions', None)
+                warn.append(f"No caption: add a \"=== {post['day']} | {post['slug']} ===\" entry to weeks/{week}.captions.md.")
+            entry['reelWarnings'] = warn
+            for w in warn: print(f"{tag}: {w}")
+
+            done = all(os.path.exists(os.path.join(pdir, f)) for f in ('reel-final.mp4', 'cover.jpg'))
+            if reel is None or (only and post['day'] not in only) or (not force and entry.get('reelHash') == entry.get('hash') and done): continue
+            secs = render(reel, os.path.join(pdir, 'reel-animated.mp4'))
+            entry['animatedVideo'] = url('reel-animated.mp4'); entry['animatedSeconds'] = round(secs, 1)
+            print(f"{tag}: animated reel {secs:.1f}s")
+            need, src = None, os.path.join(pdir, 'reel-animated.mp4')
+            for k in ('voicedVideo', 'voicedSeconds'): entry.pop(k, None)
+            if os.path.exists(os.path.join(pdir, 'reel-voiced.mp4')): os.remove(os.path.join(pdir, 'reel-voiced.mp4'))
             if lines:
                 audio = speak(lines); need = {k: len(a) / SR for k, a in audio.items()}
-                vs = render(reel, os.path.join(od, folder, 'reel-voiced.mp4'), need, audio)
-                entry['voicedVideo'] = f"{base}output/{week}/{folder}/reel-voiced.mp4"; entry['voicedSeconds'] = round(vs, 1)
-                print(f"{week} {post['day']} {post['slug']}: voiced reel {vs:.1f}s")
-        with open(mf, 'w') as f: f.write(json.dumps(manifest, indent=2) + '\n')
+                vs = render(reel, os.path.join(pdir, 'reel-voiced.mp4'), need, audio)
+                entry['voicedVideo'] = url('reel-voiced.mp4'); entry['voicedSeconds'] = round(vs, 1)
+                src = os.path.join(pdir, 'reel-voiced.mp4')
+                print(f"{tag}: voiced reel {vs:.1f}s")
+            fs_ = make_final(src, os.path.join(pdir, 'reel-final.mp4'), bool(lines))
+            entry['finalVideo'] = url('reel-final.mp4'); entry['finalSeconds'] = round(fs_, 1); entry['finalVoiced'] = bool(lines)
+            make_cover(reel, need, os.path.join(pdir, 'cover.jpg')); entry['cover'] = url('cover.jpg')
+            entry['reelHash'] = entry.get('hash')
+            print(f"{tag}: final reel {fs_:.1f}s ({'voiced' if lines else 'no voice'}), cover.jpg")
+        with open(mf, 'w') as f: f.write(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n')
 
 
 if __name__ == '__main__':

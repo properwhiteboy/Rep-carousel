@@ -177,7 +177,22 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   `## TikTok` sections per post; format in the `rep-caption-rules` skill).
 - `scripts/changed-files.py <before> <after> [--voice-changed]`: lists the files of one post that changed between two
   local renders (pixels for images), for `/fix`. Compare local against local: CI's Chromium anti-aliases differently.
-- `.github/workflows/render-weeks.yml`: on push to `main` touching `weeks/`, `library/` or `scripts/render-week.js` (or manual), renders,
+- Posting files (REP Master Phase 2, written by `animated-reel.py` per post): `reel-final.mp4` = the voiced Reel (or the
+  animated one when the post has no voice entry) sped up 1.12x (`setpts=PTS/1.12`, `atempo=1.12`; the file the owner
+  posts; manifest `finalVideo` / `finalSeconds` / `finalVoiced`); `cover.jpg` = last frame of the hook scene with its ink
+  (threshold 90 from cream, so the glow stays out of the box) moved, and scaled down if needed, to the centre of
+  Instagram's grid crop (centre 3:4, y 240-1680), wordmark at y 272, Pillow quality 95 / subsampling 0 (manifest `cover`);
+  `caption.md` from `weeks/<monday>.captions.md` (manifest `caption` URL and `captions` {instagram, pinned, tiktok}).
+  `reelWarnings` (recomputed every run): no voice.md entry, voice keys with no scene, no caption or a missing caption
+  section, seated-leg-curl used.
+- Hook scene title and accent use balanced wrapping (`wrap_balanced`, like the app's `wrapBalanced`): title at most 2
+  lines (100px, shrinking to 72), accent at most 3 (170px, down to 110). Before Dec 13 2026 words past 2 title lines were dropped.
+- Incremental renders: `render-week.js` stores a per-post `hash` (post text, its voice.md block, the library files it
+  names, `app.js`, `index.html`, both render scripts, `fonts/`, the Pages URL) and keeps a post's files and manifest entry
+  when the hash matches; `animated-reel.py` skips posts whose `reelHash` equals `hash` (and that have reel-final.mp4 and
+  cover.jpg). Captions are outside the hash and rewritten every run. `REP_FORCE=1` re-renders everything. The workflow
+  therefore passes every week (or the one chosen on manual runs).
+- `.github/workflows/render-weeks.yml`: on push to `main` touching `weeks/`, `library/` or the render scripts (or manual), renders changed posts,
   commits `output/`, requests a Pages build and waits for the manifests to be live. `output/` is generated; don't
   hand-edit it.
 
