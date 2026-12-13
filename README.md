@@ -113,6 +113,15 @@ Run it locally (needs Node, Playwright and ffmpeg): `node scripts/render-week.js
 (no argument = every week). The editor also understands `image:` lines, so you can preview a post by
 pasting it in (without the `===` header).
 
+## REP Master (phone app)
+
+`/master/` (https://properwhiteboy.github.io/Rep-carousel/master/) is a phone-first home base for the week: every day's
+cover, status and warnings; each post's final Reel, TikTok slides, cover and captions with copy buttons and one-tap
+"Save all to Photos"; light edits that open and merge a PR and show "rendering…" until CI is done; a posting schedule
+with calendar reminders; analytics; and the image library. Add it to your Home Screen from Safari's Share menu.
+Edits, the schedule and analytics need a fine-grained GitHub token (Settings ⚙︎), stored only on your phone.
+Private data (schedule, analytics) lives in a separate private repo, never here.
+
 ## Slide syntax
 
 Separate slides with a line containing only `---`. First line of a block is the type in brackets;
