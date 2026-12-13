@@ -8,6 +8,29 @@ Reel video. Everything runs in the browser; there is no backend and no build ste
 - User-facing docs and slide syntax: `README.md` and the in-app "Slide syntax" panel (`#help` in `index.html`).
   Keep both in sync with any syntax change.
 
+## REP brain (read first in every session)
+
+- Content rules live in `.claude/skills/` (load the ones that apply before writing anything):
+  `rep-voice` (voice, brand, beliefs, how to ask the owner, anonymity), `rep-hooks`, `rep-slides`,
+  `rep-cover-rules`, `rep-reel-rules` (voice.md format), `rep-caption-rules` (captions.md format),
+  `rep-weekly-workflow` (files, flow, which week a command means, local render).
+- Slash commands (also skills): `/week <monday>`, `/post <day>`, `/fix <day> <what>`, `/caption <day>`, `/ship <monday>`.
+- Ask the owner questions as tappable multiple choice (AskUserQuestion; if it's unavailable or denied, numbered text
+  options they can answer in one line). Direct, no fluff, pounds never kg, never call them a beginner.
+- Known issue: `library/seated-leg-curl.png` is a leg extension. Flag it until the owner replaces it.
+
+## Privacy (non-negotiable)
+
+- This repo and its Pages site are PUBLIC. Never commit analytics, API tokens, schedule state, or anything with the
+  owner's real name, email, age, job or location. REP is anonymous.
+- Private data lives in the PRIVATE repo `rep-data` (analytics JSON, scheduled-post state; API tokens as its Actions
+  secrets). Pages code reads it at runtime through the GitHub API with the token in localStorage `rep.ghToken`;
+  nothing private is ever served by Pages. Unposted drafts in `weeks/` and `output/` stay public (owner's choice, Dec 2026).
+- Never automate comments, follows, likes or DMs. Posting is by hand: REP Master reminds the owner with the files ready
+  (owner's choice, Dec 2026: no auto-publishing to Instagram or TikTok).
+- Analytics sources (owner's choice): Instagram Graph API and TikTok API, with TikTok CSV exports as the fallback until
+  the TikTok app is approved. No Metricool API (free plan).
+
 ## Workflow and deployment
 
 - Work on a feature branch, push, open a PR into `main`, merge. Merging to `main` is the deploy: the
@@ -150,6 +173,10 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   voice pick "Deep 3" = 70% am_puck + 30% am_fenrir, speed 1.15, pitch x0.93. Each line starts 0.1 s into its scene and a
   scene stretches only when its line needs it (line + 0.45 s). `REP_FAKE_TTS=1` swaps in timed beeps for local tests.
   The workflow installs Python 3.12, espeak-ng and Kokoro (CPU torch) for this.
+- Captions: `weeks/<monday>.captions.md` (same `=== DAY | slug ===` headers; `## Instagram`, `## Pinned comment`,
+  `## TikTok` sections per post; format in the `rep-caption-rules` skill).
+- `scripts/changed-files.py <before> <after> [--voice-changed]`: lists the files of one post that changed between two
+  local renders (pixels for images), for `/fix`. Compare local against local: CI's Chromium anti-aliases differently.
 - `.github/workflows/render-weeks.yml`: on push to `main` touching `weeks/`, `library/` or `scripts/render-week.js` (or manual), renders,
   commits `output/`, requests a Pages build and waits for the manifests to be live. `output/` is generated; don't
   hand-edit it.

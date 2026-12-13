@@ -96,6 +96,15 @@ Write a week of posts as text, push, and GitHub renders everything; the editor a
 5. **Missing images**: a post whose `image:` name isn't in `library/` is skipped (the others still build),
    listed in `output/<week>/missing.txt` and shown as an error in the Actions run. Add the PNG and push again.
 
+6. **Voiceover and captions**: `weeks/<monday>.voice.md` holds the Reel voice lines and
+   `weeks/<monday>.captions.md` the Instagram caption, pinned comment and TikTok caption for each post (same
+   `=== MON | slug ===` headers; sections `## Instagram`, `## Pinned comment`, `## TikTok`).
+
+**With Claude Code**: `/week <monday>` plans and writes a whole week (it asks your take on each post),
+`/post <day>` does one post, `/fix <day> <what>` changes one post and shows only the slides that changed,
+`/caption <day>` writes the captions, and `/ship <monday>` merges and lists what's ready. The rules these follow
+are in `.claude/skills/`.
+
 Run it locally (needs Node, Playwright and ffmpeg): `node scripts/render-week.js 2026-11-30`
 (no argument = every week). The editor also understands `image:` lines, so you can preview a post by
 pasting it in (without the `===` header).

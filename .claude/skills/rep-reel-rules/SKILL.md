@@ -1,0 +1,31 @@
+---
+name: rep-reel-rules
+description: Rules for @repexplains animated Reels and voiceover scripts (weeks/<monday>.voice.md), Reel safe zone, speed-up and the AI label. Use when writing voice lines or checking a Reel.
+---
+
+# Reel rules
+
+- Every IG post gets an animated, voiced Reel. CI makes it from the week file (scripts/animated-reel.py):
+  tier Reel (2+ `[tiergroup]`), countdown Reel (2+ numbered `[tip]`), otherwise a story Reel.
+- Voice: Kokoro "Deep 3" (70% am_puck + 30% am_fenrir, speed 1.15, pitch x0.93). Don't change it unless asked.
+- The posted file is `reel-final.mp4`: the voiced Reel (or the animated one if there's no voiceover) sped up
+  1.12x. The owner turns on Instagram's AI label for voiced Reels and adds trending audio in the app.
+- A post without a `voice.md` entry is a warning: every Reel should be voiced.
+
+## weeks/<monday>.voice.md
+Same `=== DAY | slug ===` headers as the week file, one `key: line` per scene:
+- tier Reel: `hook:`, one line per tier letter present (`C:`, `B:`, `A:`, `S:`), `end:`
+- countdown: `hook:`, `3:`, `2:`, `1:`, `end:`
+- story Reel: `hook:`, `s2:`, `s3:` ... (the slide's number in the post, cover = 1), `end:`
+  (the `[cta]` slide is the `end:` scene, so it has no `sN:` line)
+
+Writing the lines:
+- Spoken, plain, short: about 3 words per second. A scene holds 1.6 s + 0.2 s per on-screen word (max 5 s)
+  and stretches only when its line needs it, so long lines make a slow Reel.
+- Write numbers as words ("ninety seconds", "ten reps") so the TTS reads them right.
+- The hook line says the cover's sentence (plus the sub if it adds tension). The end line says the CTA.
+- No hedge words; the same voice as the slides.
+
+## Visual rules (checked by CI and by eye)
+- 1080x1920, 30 fps, no audio except the voiceover.
+- Everything inside the Reel safe zone: x 80-960, y 220-1520 (nothing in the top 220, bottom 400, right 120).

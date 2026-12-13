@@ -1,0 +1,19 @@
+---
+name: caption
+description: Write the Instagram caption, pinned comment and TikTok caption for one @repexplains post into weeks/<monday>.captions.md.
+argument-hint: <day MON-SUN> [monday]
+---
+
+# /caption $ARGUMENTS
+
+Load rep-voice, rep-hooks and rep-caption-rules.
+
+1. Resolve the week and day (rep-weekly-workflow). Read that post's slides in `weeks/<monday>.txt` and
+   its voice lines.
+2. Ask one tappable question only if the ask is unclear (save / comment SPLIT / follow for part 2);
+   otherwise use the post's `[cta]` action.
+3. Write the three sections. Run the caption self-check (125-character line 1, one ask, up to 5 hashtags,
+   no links, no AI tells, no hedge words, pounds, normal capitals, nothing identifying).
+4. Write or replace the post's block in `weeks/<monday>.captions.md` (create the file with all three
+   sections per post if it doesn't exist; keep MON-SUN order; leave other posts unchanged).
+5. Show the three texts in chat as plain blocks ready to paste, then the receipt. Commit the file.
