@@ -90,6 +90,10 @@ Write a week of posts as text, push, and GitHub renders everything; the editor a
    `reel-01.png` … (1080×1920), `reel-01.jpg` … (the same 1080×1920 slides as high-quality JPGs, for
    TikTok photo posts, which reject PNG) and `video.mp4` (the 1080×1920 slides: cover 2 s, CTA 2.5 s, others 3 s,
    no audio). Then it waits until GitHub Pages serves the files.
+   Per post it also writes `reel-animated.mp4` and, with a voice entry, `reel-voiced.mp4`, then the files to post:
+   `reel-final.mp4` (the voiced Reel, or the animated one without voice, sped up 1.12x), `cover.jpg` (the Reel cover,
+   centred for the profile grid's 3:4 crop) and `caption.md` (from `weeks/<monday>.captions.md`). Only posts whose
+   text, voice lines or images changed are rendered again; the others keep their files.
 4. **Links**: `output/<week>/manifest.json` lists every post (day, date, slug) with the public URL of each
    PNG (`png`, `reel`), reel JPG (`reelJpg`) and the MP4, e.g.
    `https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/manifest.json`.

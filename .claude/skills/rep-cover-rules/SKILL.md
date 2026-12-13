@@ -16,7 +16,7 @@ description: Rules for the [cover] slide and the Reel cover image (cover.jpg) of
 - Headline wrapping is balanced (no lone short word on a line). If a render still strands a word, fix the
   copy or use a typed non-breaking space, not ` | `, unless the owner wants a specific break.
 
-## The Reel cover (cover.jpg, Phase 2 of REP Master)
+## The Reel cover (cover.jpg, made by CI)
 - Made from the end of the animated Reel's hook scene, 1080x1920.
 - Instagram's profile grid shows the center 3:4 (y 240-1680). Title, accent and image must sit inside that
   crop, centered. Check by cropping and looking at it, not by trusting the maths.
