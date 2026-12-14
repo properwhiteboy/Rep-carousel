@@ -669,8 +669,6 @@ def main(weeks):
                 keys = [k for k, _, _ in reel.scenes()]
                 extra = [k for k in lines if k not in keys]
                 if extra: warn.append(f"Voice lines with no scene in this Reel (not spoken): {', '.join(extra)}. Scenes: {', '.join(keys)}.")
-            if any(lib_key(n) == 'seated-leg-curl' for sl in parse_post(post['src']) for n in sl['images']):
-                warn.append('library/seated-leg-curl.png is actually a leg extension: replace the image before posting.')
             cap = captions.get((post['day'], post['slug']))
             cap_file = os.path.join(pdir, 'caption.md')
             if cap:

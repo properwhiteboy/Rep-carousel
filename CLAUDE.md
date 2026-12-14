@@ -17,7 +17,6 @@ Reel video. Everything runs in the browser; there is no backend and no build ste
 - Slash commands (also skills): `/week <monday>`, `/post <day>`, `/fix <day> <what>`, `/caption <day>`, `/ship <monday>`.
 - Ask the owner questions as tappable multiple choice (AskUserQuestion; if it's unavailable or denied, numbered text
   options they can answer in one line). Direct, no fluff, pounds never kg, never call them a beginner.
-- Known issue: `library/seated-leg-curl.png` is a leg extension. Flag it until the owner replaces it.
 
 ## Privacy (non-negotiable)
 
@@ -186,7 +185,7 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   Instagram's grid crop (centre 3:4, y 240-1680), wordmark at y 272, Pillow quality 95 / subsampling 0 (manifest `cover`);
   `caption.md` from `weeks/<monday>.captions.md` (manifest `caption` URL and `captions` {instagram, pinned, tiktok}).
   `reelWarnings` (recomputed every run): no voice.md entry, voice keys with no scene, no caption or a missing caption
-  section, seated-leg-curl used.
+  section.
 - Hook scene title and accent use balanced wrapping (`wrap_balanced`, like the app's `wrapBalanced`): title at most 2
   lines (100px, shrinking to 72), accent at most 3 (170px, down to 110). Before Dec 13 2026 words past 2 title lines were dropped.
 - Incremental renders: `render-week.js` stores a per-post `hash` (post text, its voice.md block, the library files it
