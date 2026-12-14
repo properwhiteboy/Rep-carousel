@@ -7,7 +7,7 @@
       "date": "2026-12-07",
       "slug": "triceps-tier-list",
       "folder": "output/2026-12-07/mon-triceps-tier-list/",
-      "hash": "a5681e5a3257fc12ea314b2280d800ab8adf7d1d8d1749175478195bfdc8ef72",
+      "hash": "dad9e09b73719675f499e9146d09b99cbb2c9377628151c987e8460c5fb56da8",
       "slides": [
         {
           "n": 1,
@@ -72,14 +72,14 @@
       "finalSeconds": 14.4,
       "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/mon-triceps-tier-list/cover.jpg",
-      "reelHash": "a5681e5a3257fc12ea314b2280d800ab8adf7d1d8d1749175478195bfdc8ef72"
+      "reelHash": "dad9e09b73719675f499e9146d09b99cbb2c9377628151c987e8460c5fb56da8"
     },
     {
       "day": "TUE",
       "date": "2026-12-08",
       "slug": "gym-splits-ranked",
       "folder": "output/2026-12-07/tue-gym-splits-ranked/",
-      "hash": "ff3611cbd4ffdc609f87f4cb059f7b41548f25437ac21867219e4c8b5c5dba21",
+      "hash": "2837e274b4cbee7a72e90f803c984ae9e5368363c0548a2a8117b5063396be3e",
       "slides": [
         {
           "n": 1,
@@ -151,14 +151,14 @@
       "finalSeconds": 13.5,
       "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/tue-gym-splits-ranked/cover.jpg",
-      "reelHash": "ff3611cbd4ffdc609f87f4cb059f7b41548f25437ac21867219e4c8b5c5dba21"
+      "reelHash": "2837e274b4cbee7a72e90f803c984ae9e5368363c0548a2a8117b5063396be3e"
     },
     {
       "day": "WED",
       "date": "2026-12-09",
       "slug": "calves-tier-list",
       "folder": "output/2026-12-07/wed-calves-tier-list/",
-      "hash": "af0c51622c572ffe08f79c97d9d23fa0d89f6742ee20756077bbcec2bd00160d",
+      "hash": "cc6fc4ec06224ecb56042c3b5970c4c4808fc476a1cfb40457542c30cdba57b0",
       "slides": [
         {
           "n": 1,
@@ -230,14 +230,14 @@
       "finalSeconds": 13.5,
       "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/wed-calves-tier-list/cover.jpg",
-      "reelHash": "af0c51622c572ffe08f79c97d9d23fa0d89f6742ee20756077bbcec2bd00160d"
+      "reelHash": "cc6fc4ec06224ecb56042c3b5970c4c4808fc476a1cfb40457542c30cdba57b0"
     },
     {
       "day": "THU",
       "date": "2026-12-10",
       "slug": "creatine-forms-ranked",
       "folder": "output/2026-12-07/thu-creatine-forms-ranked/",
-      "hash": "75a252eead061fcd451d90c97ac64b6eebec740ce1cc2eaed095d329f00112f1",
+      "hash": "ca81457480717e238e2bb0a50bed0f9793daba4b9ef9e1827336aadd72f917f1",
       "slides": [
         {
           "n": 1,
@@ -302,14 +302,14 @@
       "finalSeconds": 11.8,
       "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/thu-creatine-forms-ranked/cover.jpg",
-      "reelHash": "75a252eead061fcd451d90c97ac64b6eebec740ce1cc2eaed095d329f00112f1"
+      "reelHash": "ca81457480717e238e2bb0a50bed0f9793daba4b9ef9e1827336aadd72f917f1"
     },
     {
       "day": "FRI",
       "date": "2026-12-11",
       "slug": "hardest-muscles-to-grow",
       "folder": "output/2026-12-07/fri-hardest-muscles-to-grow/",
-      "hash": "7ffa60e9c17224f353542cbf73a730c6e91f55f82214b37b0f08f92037e77e48",
+      "hash": "febebf74a1d3b58f023dba11044abde99205c2140ece78dccf0849309706911e",
       "slides": [
         {
           "n": 1,
@@ -372,7 +372,6 @@
       "videoSeconds": 22.5,
       "warnings": [],
       "reelWarnings": [
-        "library/seated-leg-curl.png is actually a leg extension: replace the image before posting.",
         "No caption: add a \"=== FRI | hardest-muscles-to-grow ===\" entry to weeks/2026-12-07.captions.md."
       ],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/reel-animated.mp4",
@@ -383,14 +382,14 @@
       "finalSeconds": 18.2,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/fri-hardest-muscles-to-grow/cover.jpg",
-      "reelHash": "7ffa60e9c17224f353542cbf73a730c6e91f55f82214b37b0f08f92037e77e48"
+      "reelHash": "febebf74a1d3b58f023dba11044abde99205c2140ece78dccf0849309706911e"
     },
     {
       "day": "SAT",
       "date": "2026-12-12",
       "slug": "back-exercises-ranked",
       "folder": "output/2026-12-07/sat-back-exercises-ranked/",
-      "hash": "e233bd6da3603433d6323546dd32ed226240bfe13fd025e7fdd89752556082d6",
+      "hash": "f7969df6ff6f0e4547577aaaf7b38afd302022e185a0efc7f6278f5bce75fc46",
       "slides": [
         {
           "n": 1,
@@ -451,19 +450,19 @@
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sat-back-exercises-ranked/reel-animated.mp4",
       "animatedSeconds": 15.5,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sat-back-exercises-ranked/reel-voiced.mp4",
-      "voicedSeconds": 29.4,
+      "voicedSeconds": 29.5,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sat-back-exercises-ranked/reel-final.mp4",
-      "finalSeconds": 26.3,
+      "finalSeconds": 26.4,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sat-back-exercises-ranked/cover.jpg",
-      "reelHash": "e233bd6da3603433d6323546dd32ed226240bfe13fd025e7fdd89752556082d6"
+      "reelHash": "f7969df6ff6f0e4547577aaaf7b38afd302022e185a0efc7f6278f5bce75fc46"
     },
     {
       "day": "SUN",
       "date": "2026-12-13",
       "slug": "stop-blaming-genetics",
       "folder": "output/2026-12-07/sun-stop-blaming-genetics/",
-      "hash": "388c132fed6a55338818f2a17a3f5eb96dee44df1b5a772169e03b7002ec46dc",
+      "hash": "5eaffc8dd215b519c7e112e2f326633802a5636be074133b2a50766afe5d4cf0",
       "slides": [
         {
           "n": 1,
@@ -522,7 +521,7 @@
       "finalSeconds": 20.5,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-07/sun-stop-blaming-genetics/cover.jpg",
-      "reelHash": "388c132fed6a55338818f2a17a3f5eb96dee44df1b5a772169e03b7002ec46dc"
+      "reelHash": "5eaffc8dd215b519c7e112e2f326633802a5636be074133b2a50766afe5d4cf0"
     }
   ],
   "skipped": []

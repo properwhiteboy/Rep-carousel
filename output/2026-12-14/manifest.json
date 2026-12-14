@@ -7,7 +7,7 @@
       "date": "2026-12-14",
       "slug": "rest-too-short",
       "folder": "output/2026-12-14/mon-rest-too-short/",
-      "hash": "74d5470b54d1ca52c618adaa252f90eca0972de19f9684cad92f0e8d3355d754",
+      "hash": "abd73de14700fd9037bcfaac8b903b4147e004525e95a30d4bb4139752b9706f",
       "slides": [
         {
           "n": 1,
@@ -62,9 +62,13 @@
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/video.mp4",
       "videoSeconds": 19.5,
       "warnings": [],
-      "reelWarnings": [
-        "No caption: add a \"=== MON | rest-too-short ===\" entry to weeks/2026-12-14.captions.md."
-      ],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/caption.md",
+      "captions": {
+        "instagram": "Set one: 10 reps. Set two: 7. Same weight, same leg press. Your legs weren't weaker, they just weren't back yet.\n\nThe 90 seconds you rest between sets is the problem. Trained lifters who rested 3 minutes gained more strength and more quad size than lifters who rested 1 (Schoenfeld et al., 2016).\n\nREP's rule: rest 2-3 minutes between hard sets and start a timer so you don't guess. Getting 10 reps, then 8 or 9 on set two is normal. Still crashing after 3 minutes? Then drop the weight.\n\nSave this for leg day.\n\n#legday #restbetweensets #progressiveoverload #legpress #gymtips",
+        "pinned": "How long do you actually rest between leg press sets? 👇",
+        "tiktok": "Your 90-second rest is too short. Set two proves it.\nLifters resting 3 minutes gained more strength and more quad size than lifters resting 1.\nSave this for leg day.\n#gymtok #legday #restbetweensets #gymtips"
+      },
+      "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-animated.mp4",
       "animatedSeconds": 30.0,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-voiced.mp4",
@@ -73,14 +77,14 @@
       "finalSeconds": 31.1,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/cover.jpg",
-      "reelHash": "74d5470b54d1ca52c618adaa252f90eca0972de19f9684cad92f0e8d3355d754"
+      "reelHash": "abd73de14700fd9037bcfaac8b903b4147e004525e95a30d4bb4139752b9706f"
     },
     {
       "day": "TUE",
       "date": "2026-12-15",
       "slug": "pull-day",
       "folder": "output/2026-12-14/tue-pull-day/",
-      "hash": "76ec4ef6e60303e58ccb012d09884879e01398a27dc38ff8e58aaf1e99f06b9a",
+      "hash": "c6c2782a741eabe59db581972194edefb84c519f351fbc806343adebc18b63bd",
       "slides": [
         {
           "n": 1,
@@ -128,24 +132,29 @@
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/video.mp4",
       "videoSeconds": 16.5,
       "warnings": [],
-      "reelWarnings": [
-        "No voiceover: add a \"=== TUE | pull-day ===\" entry to weeks/2026-12-14.voice.md (every Reel should be voiced).",
-        "No caption: add a \"=== TUE | pull-day ===\" entry to weeks/2026-12-14.captions.md."
-      ],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/caption.md",
+      "captions": {
+        "instagram": "25 sets on pull day and you're still the same size. The fix is fewer sets, done harder.\n\nHere's the whole pull day: lat pulldown, chest-supported T-bar row, reverse pec deck, preacher curl and hammer curl. 2 sets each, 6-10 reps, 0-1 reps left in the tank.\n\nProgressive overload keeps it simple. Hit 10 reps on both sets, add the smallest weight jump and start back at 6. Same 5 exercises for 8 weeks, no program hopping.\n\nComment SPLIT for the full 4-day plan. It's free.\n\n#pullday #backworkout #progressiveoverload #bicepsworkout #gymtips",
+        "pinned": "How many sets is your pull day right now? 👇",
+        "tiktok": "Stopped growing? Here's your new pull day.\n5 exercises, 10 sets, every set 0-1 reps from failure.\nComment SPLIT for the full 4-day plan.\n#gymtok #pullday #backworkout #gymtips"
+      },
+      "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-animated.mp4",
       "animatedSeconds": 25.2,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-voiced.mp4",
+      "voicedSeconds": 34.4,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/reel-final.mp4",
-      "finalSeconds": 22.6,
-      "finalVoiced": false,
+      "finalSeconds": 30.8,
+      "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/cover.jpg",
-      "reelHash": "76ec4ef6e60303e58ccb012d09884879e01398a27dc38ff8e58aaf1e99f06b9a"
+      "reelHash": "c6c2782a741eabe59db581972194edefb84c519f351fbc806343adebc18b63bd"
     },
     {
       "day": "WED",
       "date": "2026-12-16",
       "slug": "abs-ranked",
       "folder": "output/2026-12-14/wed-abs-ranked/",
-      "hash": "cfb2729a672ec2dfd2d294fb769458d4d77420c3f25a34f1919041e242e459e2",
+      "hash": "2697b265d442c42d2f38fff7b3a4597ec0a4ce2b13134cd9161cbc54209fc321",
       "slides": [
         {
           "n": 1,
@@ -200,25 +209,29 @@
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/video.mp4",
       "videoSeconds": 19.5,
       "warnings": [],
-      "reelWarnings": [
-        "No caption: add a \"=== WED | abs-ranked ===\" entry to weeks/2026-12-14.captions.md."
-      ],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/caption.md",
+      "captions": {
+        "instagram": "Planks feel hard because you hold them for 2 minutes. That builds endurance, not bigger abs.\n\nTrain abs like biceps: load them, stretch them, 6-10 reps and add weight over time. Cable crunches and hanging leg raises top the list, with the ab wheel and weighted decline sit-ups right behind.\n\nPick one S and one A, do 2 hard sets each, and that's your ab workout. You still need low body fat to see them.\n\nFollow for the next ranking.\n\n#absworkout #coreworkout #cablecrunch #abs #gymtips",
+        "pinned": "What's your go-to ab exercise right now? 👇",
+        "tiktok": "You're training your abs with the wrong exercises.\nPlanks landed in C tier. Swipe for the S tier.\nFollow for the next ranking.\n#gymtok #absworkout #coreworkout #gymtips"
+      },
+      "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-animated.mp4",
       "animatedSeconds": 15.1,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-voiced.mp4",
-      "voicedSeconds": 21.8,
+      "voicedSeconds": 21.9,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-final.mp4",
       "finalSeconds": 19.6,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/cover.jpg",
-      "reelHash": "cfb2729a672ec2dfd2d294fb769458d4d77420c3f25a34f1919041e242e459e2"
+      "reelHash": "2697b265d442c42d2f38fff7b3a4597ec0a4ce2b13134cd9161cbc54209fc321"
     },
     {
       "day": "THU",
       "date": "2026-12-17",
       "slug": "protein-target",
       "folder": "output/2026-12-14/thu-protein-target/",
-      "hash": "d88d0ce233776e1e0e2b14a0ab5201536bfd0edd061690c0a9bfca77344184e0",
+      "hash": "8695977e94c1d8ddee8aa3a02d1bac1e77df07f38ab76ab4169fa53250289b5a",
       "slides": [
         {
           "n": 1,
@@ -259,24 +272,29 @@
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/video.mp4",
       "videoSeconds": 13.5,
       "warnings": [],
-      "reelWarnings": [
-        "No voiceover: add a \"=== THU | protein-target ===\" entry to weeks/2026-12-14.voice.md (every Reel should be voiced).",
-        "No caption: add a \"=== THU | protein-target ===\" entry to weeks/2026-12-14.captions.md."
-      ],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/caption.md",
+      "captions": {
+        "instagram": "1 g of protein per lb sounds safe. It's more than you need, and it eats into your carbs.\n\nA meta-analysis of 49 studies found extra protein stopped adding muscle around 0.7 g per lb of bodyweight a day (Morton et al., 2018). 0.8 g per lb puts you just past that line.\n\nA 170 lb lifter needs 136 g, not 170. That frees up about 140 calories for carbs, and carbs fuel the sets that make you grow.\n\nSave this before your next meal prep.\n\n#protein #highprotein #mealprep #musclebuilding #gymtips",
+        "pinned": "How many grams of protein are you eating a day? 👇",
+        "tiktok": "You're eating more protein than you need.\n0.8 g per lb is enough. 1 g per lb just eats into your carbs.\nSave this before your next meal prep.\n#gymtok #protein #mealprep #gymtips"
+      },
+      "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-animated.mp4",
       "animatedSeconds": 20.2,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-voiced.mp4",
+      "voicedSeconds": 28.4,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-final.mp4",
-      "finalSeconds": 18.1,
-      "finalVoiced": false,
+      "finalSeconds": 25.4,
+      "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/cover.jpg",
-      "reelHash": "d88d0ce233776e1e0e2b14a0ab5201536bfd0edd061690c0a9bfca77344184e0"
+      "reelHash": "8695977e94c1d8ddee8aa3a02d1bac1e77df07f38ab76ab4169fa53250289b5a"
     },
     {
       "day": "FRI",
       "date": "2026-12-18",
       "slug": "must-do-exercises",
       "folder": "output/2026-12-14/fri-must-do-exercises/",
-      "hash": "7d1064c42938ca81e46b334847377b537edb7e115c522801a48175c0cd345376",
+      "hash": "d4f1c9598ca430bb1917a54b26b1ca3b47602f98be259f9de98198951d51d066",
       "slides": [
         {
           "n": 1,
@@ -345,18 +363,22 @@
       "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/video.mp4",
       "videoSeconds": 25.5,
       "warnings": [],
-      "reelWarnings": [
-        "No voiceover: add a \"=== FRI | must-do-exercises ===\" entry to weeks/2026-12-14.voice.md (every Reel should be voiced).",
-        "library/seated-leg-curl.png is actually a leg extension: replace the image before posting.",
-        "No caption: add a \"=== FRI | must-do-exercises ===\" entry to weeks/2026-12-14.captions.md."
-      ],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/caption.md",
+      "captions": {
+        "instagram": "Squats, bench and rows leave gaps. These 5 exercises fill them, and most people skip at least 2.\n\nStanding calf raises, incline dumbbell curls, seated leg curls, overhead extensions and lateral raises. Each one hits a muscle your big lifts barely train, or trains it in the stretch.\n\nDo 2 sets of 6-10 reps with 0-1 reps left in the tank. Add them to days you already train, no extra gym day needed.\n\nComment SPLIT for my free 4-day plan.\n\n#legday #armday #lateralraises #workoutplan #gymtips",
+        "pinned": "Which of the 5 do you skip? 👇",
+        "tiktok": "You're skipping at least 2 of these 5 exercises.\nYour big lifts leave gaps. Swipe to see which.\nComment SPLIT for my free 4-day plan.\n#gymtok #gymtips #legday #armday"
+      },
+      "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-animated.mp4",
       "animatedSeconds": 34.0,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-voiced.mp4",
+      "voicedSeconds": 40.0,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-final.mp4",
-      "finalSeconds": 30.4,
-      "finalVoiced": false,
+      "finalSeconds": 35.7,
+      "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/cover.jpg",
-      "reelHash": "7d1064c42938ca81e46b334847377b537edb7e115c522801a48175c0cd345376"
+      "reelHash": "d4f1c9598ca430bb1917a54b26b1ca3b47602f98be259f9de98198951d51d066"
     }
   ],
   "skipped": []
