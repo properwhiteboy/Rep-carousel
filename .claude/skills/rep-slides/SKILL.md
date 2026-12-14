@@ -32,7 +32,6 @@ Syntax: CLAUDE.md "Slide types and syntax" and README "Slide syntax". Week files
 - Only names that exist in `library/` (matched loosely: see CLAUDE.md "Weekly pipeline"). Check with
   `ls library/` before writing. A missing name makes CI skip the whole post.
 - List any image the post needs that isn't in `library/` and ask the owner; never generate REP.
-- `seated-leg-curl` is really a leg extension: flag it (rep-voice).
 
 ## Self-check before showing copy
 Hedge words; anything not true or defensible; jargon; reasons too long for the slide; repeated words;

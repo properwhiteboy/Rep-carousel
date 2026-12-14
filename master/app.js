@@ -274,8 +274,8 @@
       if (p.failed) chips.push('<span class="chip fail">Render failed</span>');
       const wn = p.warnings.filter((x) => !/^Not rendered/.test(x));
       if (wn.some((x) => /No voiceover/.test(x))) chips.push('<span class="chip warn">No voice</span>');
-      if (wn.some((x) => /leg extension|missing from library|no image/i.test(x))) chips.push('<span class="chip warn">Image</span>');
-      const other = wn.filter((x) => !/No voiceover|leg extension|missing from library|no image/i.test(x)).length;
+      if (wn.some((x) => /missing from library|no image/i.test(x))) chips.push('<span class="chip warn">Image</span>');
+      const other = wn.filter((x) => !/No voiceover|missing from library|no image/i.test(x)).length;
       if (other) chips.push(`<span class="chip warn">${other} warning${other > 1 ? 's' : ''}</span>`);
       return `<a class="day${isCur && p.day === todayDay() ? ' today' : ''}" href="#/post/${state.week}/${p.day}">${thumb}
         <div><div class="dname">${dl}</div><div class="dslug">${esc(p.cover)}</div><div class="chips">${chips.join('')}</div></div><span class="chev">›</span></a>`;
@@ -572,7 +572,7 @@
     }
     return cache.library;
   }
-  const FLAGS = { 'seated-leg-curl': 'This is a leg extension, not a leg curl. Replace it.' };
+  const FLAGS = {}; // libKey -> note shown on a library image that needs replacing
   async function renderLibrary(pickCb) {
     if (!pickCb) { setTitle('Library'); loading(); }
     const lib = await library();

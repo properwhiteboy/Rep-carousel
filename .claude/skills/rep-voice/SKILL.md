@@ -44,8 +44,3 @@ description: REP's voice, brand, beliefs and how to talk to the owner of @repexp
 
 Lead magnet: comment **SPLIT** for REP's Simple Split, a free 4-day upper/lower program
 (Upper A, Lower A, rest, Upper B, Lower B). Use it as the CTA on program/split/workout posts.
-
-## Known library issues
-- `library/seated-leg-curl.png` is actually a LEG EXTENSION. Flag it whenever a post uses
-  `seated-leg-curl` (or needs a leg curl) until the owner replaces the file. Never use it for a leg extension
-  either without asking: the name will be fixed.
