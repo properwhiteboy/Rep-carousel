@@ -171,8 +171,8 @@ image: rep-thumbs-up
 
 === FRI | must-do-exercises ===
 [cover]
-title: You're skipping at least 2
-accent: of these 5 exercises
+title: You're skipping at least
+accent: 2 of these 5 exercises
 sub: (the gaps your big lifts leave)
 image: rep-two-fingers-box
 ---
@@ -186,7 +186,7 @@ image: rep-one-finger-barbell
 [explainer]
 label: Must-do 1 of 5
 headline: **Standing calf raise**
-body: Pause at the bottom. Squats barely touch your calves.
+body: Pause at the bottom. Most people skip these. Train it like every other muscle, twice a week.
 corner: center
 image: standing-calf-raise
 ---
@@ -200,14 +200,14 @@ image: incline-db-curl
 [explainer]
 label: Must-do 3 of 5
 headline: **Seated leg curl**
-body: Beat lying curls for hamstring growth in a study.
+body: Stretches the hamstring more than a lying leg curl, which leads to more hamstring growth.
 corner: center
 image: seated-leg-curl
 ---
 [explainer]
 label: Must-do 4 of 5
 headline: **Overhead extension**
-body: Beat pushdowns for triceps growth.
+body: Trains the lateral head and long head.
 corner: center
 image: overhead-extension
 ---
