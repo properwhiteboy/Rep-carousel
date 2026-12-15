@@ -96,7 +96,7 @@ image: rep-clipboard
 title: You're training your abs
 accent: with the wrong exercises
 sub: (planks aren't even close)
-image: rep-side-pose
+image: rep-plank-cover
 ---
 [explainer]
 label: How I ranked them
