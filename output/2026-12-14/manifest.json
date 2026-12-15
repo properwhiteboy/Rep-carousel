@@ -70,7 +70,7 @@
       },
       "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-animated.mp4",
-      "animatedSeconds": 30.0,
+      "animatedSeconds": 30,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-voiced.mp4",
       "voicedSeconds": 34.7,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-final.mp4",
@@ -154,7 +154,7 @@
       "date": "2026-12-16",
       "slug": "abs-ranked",
       "folder": "output/2026-12-14/wed-abs-ranked/",
-      "hash": "2697b265d442c42d2f38fff7b3a4597ec0a4ce2b13134cd9161cbc54209fc321",
+      "hash": "5cf3e2a2ec07cdf5f99869f16553dc8bdeada461cc6ff62c24439a5e84a81b26",
       "slides": [
         {
           "n": 1,
@@ -224,7 +224,7 @@
       "finalSeconds": 19.6,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/cover.jpg",
-      "reelHash": "2697b265d442c42d2f38fff7b3a4597ec0a4ce2b13134cd9161cbc54209fc321"
+      "reelHash": "5cf3e2a2ec07cdf5f99869f16553dc8bdeada461cc6ff62c24439a5e84a81b26"
     },
     {
       "day": "THU",
@@ -294,7 +294,7 @@
       "date": "2026-12-18",
       "slug": "must-do-exercises",
       "folder": "output/2026-12-14/fri-must-do-exercises/",
-      "hash": "d4f1c9598ca430bb1917a54b26b1ca3b47602f98be259f9de98198951d51d066",
+      "hash": "aafcdedaebbf4934e605d68ac6b702f87025e1cdac9e29dbffc54937ec94927b",
       "slides": [
         {
           "n": 1,
@@ -371,14 +371,14 @@
       },
       "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-animated.mp4",
-      "animatedSeconds": 34.0,
+      "animatedSeconds": 36.4,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-voiced.mp4",
-      "voicedSeconds": 40.0,
+      "voicedSeconds": 44.2,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-final.mp4",
-      "finalSeconds": 35.7,
+      "finalSeconds": 39.5,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/cover.jpg",
-      "reelHash": "d4f1c9598ca430bb1917a54b26b1ca3b47602f98be259f9de98198951d51d066"
+      "reelHash": "aafcdedaebbf4934e605d68ac6b702f87025e1cdac9e29dbffc54937ec94927b"
     }
   ],
   "skipped": []
