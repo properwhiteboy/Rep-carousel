@@ -23,6 +23,8 @@ Writing the lines:
 - Spoken, plain, short: about 3 words per second. A scene holds 1.6 s + 0.2 s per on-screen word (max 5 s)
   and stretches only when its line needs it, so long lines make a slow Reel.
 - Write numbers as words ("ninety seconds", "ten reps") so the TTS reads them right.
+- Fix a mispronounced word inline with Kokoro's phoneme syntax: `[word](/IPA/)`. Known: "ab"/"Ab" reads as
+  "aub", so write `[ab](/ˈæb/)` (plain "abs" is fine). Check a word with misaki's lexicon (`us_gold.json` / `us_silver.json`).
 - The hook line says the cover's sentence (plus the sub if it adds tension). The end line says the CTA.
 - No hedge words; the same voice as the slides.
 
