@@ -7,7 +7,7 @@
       "date": "2026-12-14",
       "slug": "rest-too-short",
       "folder": "output/2026-12-14/mon-rest-too-short/",
-      "hash": "abd73de14700fd9037bcfaac8b903b4147e004525e95a30d4bb4139752b9706f",
+      "hash": "bccb45f1d86e7ffd6d1b9381c575ff4f71f94519221860d22f83f3b8d6ecaa05",
       "slides": [
         {
           "n": 1,
@@ -70,21 +70,21 @@
       },
       "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-animated.mp4",
-      "animatedSeconds": 30,
+      "animatedSeconds": 30.0,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-voiced.mp4",
       "voicedSeconds": 34.7,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-final.mp4",
       "finalSeconds": 31.1,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/cover.jpg",
-      "reelHash": "abd73de14700fd9037bcfaac8b903b4147e004525e95a30d4bb4139752b9706f"
+      "reelHash": "bccb45f1d86e7ffd6d1b9381c575ff4f71f94519221860d22f83f3b8d6ecaa05"
     },
     {
       "day": "TUE",
       "date": "2026-12-15",
       "slug": "pull-day",
       "folder": "output/2026-12-14/tue-pull-day/",
-      "hash": "c6c2782a741eabe59db581972194edefb84c519f351fbc806343adebc18b63bd",
+      "hash": "ca44baa55f76a1254c9969d99bab5a89c0d229831353f5d562539d165a89400b",
       "slides": [
         {
           "n": 1,
@@ -147,14 +147,14 @@
       "finalSeconds": 30.8,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/cover.jpg",
-      "reelHash": "c6c2782a741eabe59db581972194edefb84c519f351fbc806343adebc18b63bd"
+      "reelHash": "ca44baa55f76a1254c9969d99bab5a89c0d229831353f5d562539d165a89400b"
     },
     {
       "day": "WED",
       "date": "2026-12-16",
       "slug": "abs-ranked",
       "folder": "output/2026-12-14/wed-abs-ranked/",
-      "hash": "5cf3e2a2ec07cdf5f99869f16553dc8bdeada461cc6ff62c24439a5e84a81b26",
+      "hash": "548ce3a7433e75cea8a488a472dcb30e275eccae36b9aa31dba783eb86f6050b",
       "slides": [
         {
           "n": 1,
@@ -224,161 +224,271 @@
       "finalSeconds": 19.6,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/cover.jpg",
-      "reelHash": "5cf3e2a2ec07cdf5f99869f16553dc8bdeada461cc6ff62c24439a5e84a81b26"
+      "reelHash": "548ce3a7433e75cea8a488a472dcb30e275eccae36b9aa31dba783eb86f6050b"
     },
     {
       "day": "THU",
       "date": "2026-12-17",
-      "slug": "protein-target",
-      "folder": "output/2026-12-14/thu-protein-target/",
-      "hash": "8695977e94c1d8ddee8aa3a02d1bac1e77df07f38ab76ab4169fa53250289b5a",
+      "slug": "back-day-two-exercises",
+      "folder": "output/2026-12-14/thu-back-day-two-exercises/",
+      "hash": "0fb0cc32155ccc7ee31663f503c20f0eec81d597df2c0bb78d8200112b4eba0b",
       "slides": [
         {
           "n": 1,
           "type": "cover",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-01.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-01.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-01.jpg"
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-01.jpg"
         },
         {
           "n": 2,
-          "type": "explainer",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-02.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-02.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-02.jpg"
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-02.jpg"
         },
         {
           "n": 3,
-          "type": "explainer",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-03.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-03.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-03.jpg"
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-03.jpg"
         },
         {
           "n": 4,
-          "type": "explainer",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-04.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-04.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-04.jpg"
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-04.jpg"
         },
         {
           "n": 5,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-05.jpg"
+        },
+        {
+          "n": 6,
           "type": "cta",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/slide-05.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-05.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-05.jpg"
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-06.jpg"
         }
       ],
-      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/video.mp4",
-      "videoSeconds": 13.5,
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/video.mp4",
+      "videoSeconds": 16.5,
       "warnings": [],
-      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/caption.md",
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/caption.md",
       "captions": {
-        "instagram": "1 g of protein per lb sounds safe. It's more than you need, and it eats into your carbs.\n\nA meta-analysis of 49 studies found extra protein stopped adding muscle around 0.7 g per lb of bodyweight a day (Morton et al., 2018). 0.8 g per lb puts you just past that line.\n\nA 170 lb lifter needs 136 g, not 170. That frees up about 140 calories for carbs, and carbs fuel the sets that make you grow.\n\nSave this before your next meal prep.\n\n#protein #highprotein #mealprep #musclebuilding #gymtips",
-        "pinned": "How many grams of protein are you eating a day? 👇",
-        "tiktok": "You're eating more protein than you need.\n0.8 g per lb is enough. 1 g per lb just eats into your carbs.\nSave this before your next meal prep.\n#gymtok #protein #mealprep #gymtips"
+        "instagram": "I deleted deadlifts from back day. Go ahead, get mad.\n\nDeadlifts are a great strength lift. For growing your back, your grip and lower back quit before your lats get a hard set. Barbell rows have the same problem.\n\nWhat's left is a chest-supported T-bar row and a lat pulldown. 2 hard sets each, 6-10 reps, twice a week. Hit 10 reps on both sets, then add weight.\n\nWhich one do you want back? Make your case 👇\n\n#backworkout #backday #latpulldown #tbarrow #gymtips",
+        "pinned": "Deadlifts on back day: yes or no? 👇",
+        "tiktok": "Your back day only needs 2 exercises. I deleted the other 4, including deadlifts 💀\nWhich one do you want back?\n#gymtok #backday #backworkout #deadlift #gymtips"
       },
       "reelWarnings": [],
-      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-animated.mp4",
-      "animatedSeconds": 20.2,
-      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-voiced.mp4",
-      "voicedSeconds": 28.4,
-      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/reel-final.mp4",
-      "finalSeconds": 25.4,
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-animated.mp4",
+      "animatedSeconds": 22.2,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-voiced.mp4",
+      "voicedSeconds": 26.4,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/reel-final.mp4",
+      "finalSeconds": 23.7,
       "finalVoiced": true,
-      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-protein-target/cover.jpg",
-      "reelHash": "8695977e94c1d8ddee8aa3a02d1bac1e77df07f38ab76ab4169fa53250289b5a"
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/cover.jpg",
+      "reelHash": "0fb0cc32155ccc7ee31663f503c20f0eec81d597df2c0bb78d8200112b4eba0b"
     },
     {
       "day": "FRI",
       "date": "2026-12-18",
-      "slug": "must-do-exercises",
-      "folder": "output/2026-12-14/fri-must-do-exercises/",
-      "hash": "aafcdedaebbf4934e605d68ac6b702f87025e1cdac9e29dbffc54937ec94927b",
+      "slug": "leg-day-too-many",
+      "folder": "output/2026-12-14/fri-leg-day-too-many/",
+      "hash": "ead7bf04b550346e8f5e3ed4c7c8b3f025929fbe8dd45c6f1915dde341766a42",
       "slides": [
         {
           "n": 1,
           "type": "cover",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-01.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-01.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-01.jpg"
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-01.jpg"
         },
         {
           "n": 2,
-          "type": "explainer",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-02.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-02.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-02.jpg"
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-06.jpg"
+        },
+        {
+          "n": 7,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/slide-07.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-07.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-07.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/video.mp4",
+      "videoSeconds": 19.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/caption.md",
+      "captions": {
+        "instagram": "Squats got deleted from leg day. I'll wait while you type.\n\nSquats are a great lift. They're just not needed to grow your quads, because your balance and your back tire out too. Leg press lets your quads be the thing that quits.\n\nLeg press, leg extension, seated leg curl and standing calf raise. 2 hard sets each. That's the whole leg day.\n\nDefend squats in the comments 👇\n\n#legday #legworkout #legpress #quads #gymtips",
+        "pinned": "Squats or leg press for bigger quads? 👇",
+        "tiktok": "Your leg day has 3 exercises too many. Yes, squats got deleted 💀\nDefend them in the comments.\n#gymtok #legday #squats #legpress #gymtips"
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-animated.mp4",
+      "animatedSeconds": 26.2,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-final.mp4",
+      "finalSeconds": 23.4,
+      "finalVoiced": false,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/cover.jpg",
+      "reelHash": "ead7bf04b550346e8f5e3ed4c7c8b3f025929fbe8dd45c6f1915dde341766a42"
+    },
+    {
+      "day": "SAT",
+      "date": "2026-12-19",
+      "slug": "upper-day-sheet",
+      "folder": "output/2026-12-14/sat-upper-day-sheet/",
+      "hash": "b2d36288ff107d46d851b0686e6c53517659a23be6d37d2a91c34c68ce2d1b61",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-04.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/video.mp4",
+      "videoSeconds": 10.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/caption.md",
+      "captions": {
+        "instagram": "6 exercises, 12 sets, and you're out of the gym in under an hour.\n\nIncline dumbbell press, chest-supported row, lat pulldown, lateral raise, preacher curl, overhead extension. 2 sets each, 6-10 reps, 0-1 reps left in the tank.\n\nRun it twice a week for 8 weeks. When you hit 10 reps on both sets, add the smallest weight jump and start back at 6.\n\nSave this for your next upper day.\n\n#upperbodyworkout #workoutplan #progressiveoverload #upperlower #gymtips",
+        "pinned": "How many sets is your upper day right now? 👇",
+        "tiktok": "Copy this upper day. 12 sets, that's it.\nScreenshot slide 2 and save this for your next session.\n#gymtok #upperbody #workoutplan #gymtips"
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-animated.mp4",
+      "animatedSeconds": 15.2,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-voiced.mp4",
+      "voicedSeconds": 17.2,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-final.mp4",
+      "finalSeconds": 15.4,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/cover.jpg",
+      "reelHash": "b2d36288ff107d46d851b0686e6c53517659a23be6d37d2a91c34c68ce2d1b61"
+    },
+    {
+      "day": "SUN",
+      "date": "2026-12-20",
+      "slug": "chest-day-audit",
+      "folder": "output/2026-12-14/sun-chest-day-audit/",
+      "hash": "e41204e29e1be1082fb66ff42e24004bb7224b8f9b58a1e7dcb9d8b0f7f94cdb",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/reel-02.jpg"
         },
         {
           "n": 3,
           "type": "explainer",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-03.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-03.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-03.jpg"
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/reel-03.jpg"
         },
         {
           "n": 4,
-          "type": "explainer",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-04.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-04.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-04.jpg"
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/reel-04.jpg"
         },
         {
           "n": 5,
-          "type": "explainer",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-05.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-05.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-05.jpg"
-        },
-        {
-          "n": 6,
-          "type": "explainer",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-06.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-06.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-06.jpg"
-        },
-        {
-          "n": 7,
-          "type": "explainer",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-07.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-07.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-07.jpg"
-        },
-        {
-          "n": 8,
-          "type": "tip",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-08.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-08.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-08.jpg"
-        },
-        {
-          "n": 9,
           "type": "cta",
-          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/slide-09.png",
-          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-09.png",
-          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-09.jpg"
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/reel-05.jpg"
         }
       ],
-      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/video.mp4",
-      "videoSeconds": 25.5,
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/video.mp4",
+      "videoSeconds": 13.5,
       "warnings": [],
-      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/caption.md",
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/caption.md",
       "captions": {
-        "instagram": "Squats, bench and rows leave gaps. These 5 exercises fill them, and most people skip at least 2.\n\nStanding calf raises, incline dumbbell curls, seated leg curls, overhead extensions and lateral raises. Each one hits a muscle your big lifts barely train, or trains it in the stretch.\n\nDo 2 sets of 6-10 reps with 0-1 reps left in the tank. Add them to days you already train, no extra gym day needed.\n\nComment SPLIT for my free 4-day plan.\n\n#legday #armday #lateralraises #workoutplan #gymtips",
-        "pinned": "Which of the 5 do you skip? 👇",
-        "tiktok": "You're skipping at least 2 of these 5 exercises.\nYour big lifts leave gaps. Swipe to see which.\nComment SPLIT for my free 4-day plan.\n#gymtok #gymtips #legday #armday"
+        "instagram": "5 chest exercises deep and you're still doing push-ups \"to finish.\" Finish what?\n\nI audited the classic 25-set chest day and deleted 21 sets. Incline dumbbell press and cable fly survived, at 2 hard sets each, twice a week.\n\nBarbell bench is a great lift. If you love it, keep it and delete something else. Just don't do all 6.\n\nDrop your chest day below and I'll audit one next 👇\n\n#chestday #chestworkout #benchpress #workoutplan #gymtips",
+        "pinned": "How many sets is your chest day? Be honest 👇",
+        "tiktok": "25 sets for chest? I deleted 21 💀 Workout audit #1.\nComment your chest day and I'll audit one next.\n#gymtok #chestday #chestworkout #benchpress #gymtips"
       },
       "reelWarnings": [],
-      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-animated.mp4",
-      "animatedSeconds": 36.4,
-      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-voiced.mp4",
-      "voicedSeconds": 44.2,
-      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/reel-final.mp4",
-      "finalSeconds": 39.5,
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/reel-animated.mp4",
+      "animatedSeconds": 18.6,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/reel-voiced.mp4",
+      "voicedSeconds": 20.7,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/reel-final.mp4",
+      "finalSeconds": 18.5,
       "finalVoiced": true,
-      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-must-do-exercises/cover.jpg",
-      "reelHash": "aafcdedaebbf4934e605d68ac6b702f87025e1cdac9e29dbffc54937ec94927b"
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/cover.jpg",
+      "reelHash": "e41204e29e1be1082fb66ff42e24004bb7224b8f9b58a1e7dcb9d8b0f7f94cdb"
     }
   ],
   "skipped": []
