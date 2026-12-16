@@ -15,6 +15,6 @@ Drop your chest day below and I'll audit one next 👇
 How many sets is your chest day? Be honest 👇
 
 ## TikTok
-25 sets for chest? I deleted 21 💀 Workout audit #1.
+Your 25-set chest day? I deleted 21 💀 Workout audit #1.
 Comment your chest day and I'll audit one next.
 #gymtok #chestday #chestworkout #benchpress #gymtips

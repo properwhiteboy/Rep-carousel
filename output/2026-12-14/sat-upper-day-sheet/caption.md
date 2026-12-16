@@ -15,6 +15,6 @@ Save this for your next upper day.
 How many sets is your upper day right now? 👇
 
 ## TikTok
-Copy this upper day. 12 sets, that's it.
+Your upper day needs 12 sets. Not 30.
 Screenshot slide 2 and save this for your next session.
 #gymtok #upperbody #workoutplan #gymtips

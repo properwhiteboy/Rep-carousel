@@ -15,6 +15,6 @@ Which one do you want back? Make your case 👇
 Deadlifts on back day: yes or no? 👇
 
 ## TikTok
-Your back day only needs 2 exercises. I deleted the other 4, including deadlifts 💀
+Your back day has 4 exercises too many. The deadlift went first 💀
 Which one do you want back?
 #gymtok #backday #backworkout #deadlift #gymtips
