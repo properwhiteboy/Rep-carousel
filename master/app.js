@@ -147,7 +147,7 @@
     const sl = slidesOf(src), type = postType(src);
     if (type === 'tier') return ['hook', ...'FDCBAS'.split('').filter((L) => sl.some((s) => s.type === 'tiergroup' && (s.letter || '').toUpperCase().startsWith(L))), 'end'];
     if (type === 'countdown') return ['hook', ...sl.filter((s) => s.type === 'tip' && /^\d+$/.test(s.number || '')).map((s) => s.number).sort((a, b) => b - a), 'end'];
-    return ['hook', ...sl.map((s, i) => (['explainer', 'tip', 'reference', 'rank', 'tier'].includes(s.type) ? 's' + (i + 1) : null)).filter(Boolean), 'end'];
+    return ['hook', ...sl.map((s, i) => (['explainer', 'tip', 'reference', 'rank', 'tier', 'cut', 'sheet'].includes(s.type) ? 's' + (i + 1) : null)).filter(Boolean), 'end'];
   }
 
   // ---------- data model ----------

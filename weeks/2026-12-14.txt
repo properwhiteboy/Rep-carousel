@@ -135,98 +135,174 @@ body: One S, one A, 2 hard sets each. You still need low body fat to see them.
 action: **Follow** for the next ranking
 image: rep-thumbs-up
 
-=== THU | protein-target ===
+=== THU | back-day-two-exercises ===
 [cover]
-title: You're eating more protein
-accent: than you need
-sub: (0.8 g per lb is enough)
-image: rep-sad-chicken-plate
+title: Your back day only needs
+accent: 2 exercises
+sub: (I deleted the other 4)
+fit: hero
+image: rep-back-double-biceps
 ---
-[explainer]
-label: The research
-headline: Gains level off at **0.7 g per lb**
-body: A meta-analysis of 49 studies found extra protein stopped adding muscle around 0.7 g per lb a day.
-corner: right
-image: rep-holding-paper
+[cut]
+verdict: deleted
+headline: Your lower back **quits first**
+- Deadlift: Grip and lower back fail before your lats
+- Barbell row: You fight to hold the position
+image: conventional-deadlift, barbell-bent-over-row
 ---
-[explainer]
-label: The target
-headline: **0.8 g per lb.** | That's it.
-body: It puts you just past where gains level off. 1 g per lb works, it's just more than you need.
-corner: center
-image: rep-chicken-and-rice
+[cut]
+verdict: deleted
+headline: Good lifts. **Same job twice.**
+- Seated cable row: Same pull as the row I kept
+- Straight-arm pulldown: Lats again, with less weight
+image: seated-cable-row, straight-arm-pulldown
 ---
-[explainer]
-label: 170 lb lifter
-headline: **136 g**, not 170
-body: 1 g per lb = 170 g. 0.8 g per lb = 136 g. That frees up ~140 calories for carbs.
-corner: center
-image: rep-holding-paper
+[cut]
+verdict: kept
+headline: These 2 **do the work**
+- Chest-supported T-bar row: The pad holds you. Your back pulls.
+- Lat pulldown: Full stretch, easy to add weight
+image: chest-supported-t-bar-row, lat-pulldown
+---
+[sheet]
+label: How to run it
+headline: 4 sets. **Done.**
+- Sets: 2 each
+- Reps: 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Every week: 2 times
+- Hit 10 on both sets: Add weight
 ---
 [cta]
-headline: Hit **0.8**. Then eat your carbs.
-body: Protein builds the muscle. Carbs fuel the sets that make it grow. Simple wins.
-action: **Save** this before your next meal prep
-image: rep-thumbs-up
+headline: Which one do you | **want back?**
+body: One exercise. Make your case.
+action: Comment it
+fit: hero
+image: rep-holding-paper
 
-=== FRI | must-do-exercises ===
+=== FRI | leg-day-too-many ===
 [cover]
-title: You're skipping at least
-accent: 2 of these 5 exercises
-sub: (the gaps your big lifts leave)
-image: rep-two-fingers-box
+title: Your leg day has
+accent: 3 exercises too many
+sub: (yes, squats got deleted)
+fit: hero
+image: back-squat
 ---
-[explainer]
-label: Why these 5
-headline: Your big lifts **miss these**
-body: Each one hits a muscle your compounds barely train, or trains it in the stretch. Skip them and that muscle lags.
-corner: right
-image: rep-one-finger-barbell
+[cut]
+verdict: deleted
+headline: Great lifts. **Not needed.**
+- Back squat: Balance and your back limit your quads
+- Hip thrust: Leg press already works your glutes
+image: back-squat, hip-thrust
 ---
-[explainer]
-label: Must-do 1 of 5
-headline: **Standing calf raise**
-body: Pause at the bottom. Most people skip these. Train it like every other muscle, twice a week.
-corner: center
-image: standing-calf-raise
+[cut]
+verdict: deleted
+headline: Sitting skips the | **calf you can see**
+- Seated calf raise: Bent knee, so the big calf muscle goes slack
+image: seated-calf-raise
 ---
-[explainer]
-label: Must-do 2 of 5
-headline: **Incline DB curl**
-body: Your arms start behind you, so your biceps work in the stretch.
-corner: center
-image: incline-db-curl
+[cut]
+verdict: kept
+headline: Quads: **these 2 stay**
+- Leg press: Heavy, stable, deep stretch
+- Leg extension: Hits the quad squats miss
+image: leg-press, leg-extension
 ---
-[explainer]
-label: Must-do 3 of 5
-headline: **Seated leg curl**
-body: Stretches the hamstring more than a lying leg curl, which leads to more hamstring growth.
-corner: center
-image: seated-leg-curl
+[cut]
+verdict: kept
+headline: Hamstrings and calves: **1 each**
+- Seated leg curl: Hips bent, big stretch
+- Standing calf raise: Straight knee, easy to load
+image: seated-leg-curl, standing-calf-raise
 ---
-[explainer]
-label: Must-do 4 of 5
-headline: **Overhead extension**
-body: Trains the lateral head and long head.
-corner: center
-image: overhead-extension
----
-[explainer]
-label: Must-do 5 of 5
-headline: **Lateral raise**
-body: Presses barely hit your side delts.
-corner: center
-image: lateral-raise
----
-[tip]
-headline: How to **run them**
-- 2 sets each, 6-10 reps
-- 0-1 reps left in the tank
-- Add them to days you already train
-image: rep-hard-set
+[sheet]
+label: The whole leg day
+headline: 4 exercises. **8 sets.**
+- Leg press: 2 x 6-10
+- Leg extension: 2 x 6-10
+- Seated leg curl: 2 x 6-10
+- Standing calf raise: 2 x 6-10
+- Rest: 2-3 min
+- Hit 10 on both sets: Add weight
 ---
 [cta]
-headline: Want them in a **plan**?
-body: My free 4-day split. Upper A, Lower A, rest, Upper B, Lower B.
-action: Comment **SPLIT**
+headline: Defend squats. | **I'll wait.**
+body: Best argument gets a reply.
+action: Comment your case
+fit: hero
+image: rep-checking-watch
+
+=== SAT | upper-day-sheet ===
+[cover]
+title: Copy this upper day.
+accent: 12 sets. That's it.
+sub: (screenshot the next slide)
+fit: hero
+image: incline-db-press
+---
+[sheet]
+label: Screenshot this
+headline: The whole **upper day**
+- Incline DB press: 2 x 6-10
+- Chest-supported row: 2 x 6-10
+- Lat pulldown: 2 x 6-10
+- Lateral raise: 2 x 6-10
+- Preacher curl: 2 x 6-10
+- Overhead extension: 2 x 6-10
+---
+[sheet]
+label: The rules
+headline: Easy to read. **Hard to do.**
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Run it: 2x a week
+- Keep it for: 8 weeks
+- Hit 10 on both sets: Add weight
+---
+[cta]
+headline: 6 exercises. | **No extras.**
+body: Beat one number every week.
+action: Save this for upper day
+fit: hero
+image: rep-add-plate
+
+=== SUN | chest-day-audit ===
+[cover]
+title: 25 sets for chest?
+accent: I deleted 21
+sub: (workout audit #1)
+fit: hero
+image: db-bench-press
+---
+[sheet]
+label: Workout audit #1
+headline: The 25-set **chest day**
+- Barbell bench, 5 sets: DELETED
+- Incline DB press, 4 sets: KEPT
+- Decline bench, 4 sets: DELETED
+- DB fly, 4 sets: DELETED
+- Cable fly, 4 sets: KEPT
+- Push-ups, 4 sets: DELETED
+---
+[explainer]
+label: Audit note
+headline: You said "last set." | **That was 4 sets ago.**
+corner: center
+image: rep-checking-watch
+---
+[sheet]
+label: What's left
+headline: 4 sets. **All hard.**
+- Incline DB press: 2 x 6-10
+- Cable fly: 2 x 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Every week: 2 times
+---
+[cta]
+headline: Your workout | **is next**
+body: Drop your chest day. I'll audit one.
+action: Comment your chest day
+fit: hero
 image: rep-clipboard

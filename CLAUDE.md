@@ -64,7 +64,7 @@ Reel video. Everything runs in the browser; there is no backend and no build ste
 - Headlines Anton (condensed heavy), body Inter regular, labels small caps with wide spacing.
   `**double asterisks**` = bold orange.
 - Every slide: `@repexplains` wordmark top-left (optional logo icon before it), slide counter pill top-right.
-- No gradients; no shadows except the subtle one under badges.
+- No gradients except the orange glow behind a `fit: hero` image; no shadows except the subtle one under badges.
 - Never draw or generate REP or any illustration. Only the owner's uploaded images; dashed placeholders in the
   preview until then. Placeholders and missing-field hints appear in the preview only, never in exports.
 
@@ -74,7 +74,9 @@ Blocks separated by a `---` line; first line is the type in brackets; fields are
 `- ` lines. Types: `[cover]` (title, accent, sub, fit), `[tip]` (number optional, no badge without it; headline, bullets), `[rank]` (number,
 name, rating 0–5 halves ok, reason), `[tier]` (letter, verdict), `[tiergroup]` (letter, items as
 `- Name: reason`, 1–4), `[reference]` (headline, number, breakdown, labels 1–4), `[cta]` (headline, body,
-action), `[explainer]` (label, headline, body, corner).
+action), `[explainer]` (label, headline, body, corner),
+`[cut]` (verdict deleted|kept, headline, 1-2 items as `- Name: reason`), `[sheet]` (label, headline, 1-8 rows as `- Name: value`;
+value DELETED / KEPT draws a stamp; optional image). `[cover]` and `[cta]` take `fit: hero`.
 Text rules in every field: ` | ` forces a line break; a number keeps the next word on its line
 (`NUMBER_TOKEN`); an emoji never starts a line (`EMOJI_ONLY`); typed U+00A0 keeps words together.
 The parser (`parse`) reports line numbers, unknown types, misspelled fields ("did you mean"), missing
@@ -122,6 +124,13 @@ required fields (`REQUIRED`), bad ratings, tier letters, `fit` and `corner` valu
 - `[tiergroup]` with no image in any slot: exports (and the weekly render) skip the grid and its labels (`textOnly`),
   items start at 52px and use the space down to `BOTTOM`. The editor preview still shows the placeholder grid.
 - `[tier]` / `[tiergroup]` badge letters: S A B C D F only.
+
+- `fit: hero` (Dec 2026, from the owner's growth plan): image trimmed and at least half the slide, orange glow, title + accent
+  at most 400px tall, sub 46px. `[cta]` hero = centred headline, body 48px, action as an orange pill, big REP. In the Reel the hero
+  hook shows everything from frame 0 (`hook_hero`), punch-in then slow zoom.
+- `[cut]` cards: image left (55% opacity when deleted) with a tilted stamp, name and reason right. Reel: stamps land one by one.
+  `sfx()` places REP's scan / reject / approve sounds (synthesised in `sfx_sound`), mixed under the voice.
+- `voice: off` in a voice.md block = silent on purpose: sounds only, no warning.
 
 ## App features to keep working
 

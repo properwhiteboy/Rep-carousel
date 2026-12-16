@@ -31,10 +31,13 @@ if none exists, the coming Monday. Say which week you picked.
    hand at the scheduled time (adding trending audio and Instagram's AI label for voiced Reels).
 
 ## Mix for a week
-- 7 posts, never the same format two days in a row. About 2 tier lists, 2 countdowns, 3 story posts;
-  only use tiers when the content really has tiers (rep-slides).
-- Vary hook formulas across the week (rep-hooks). At least one post per week ends with the SPLIT ask.
-- Don't repeat a topic from the last 3 weeks (read the older `weeks/*.txt` first).
+- 4 Cuts, 2 Sheets, 1 Audit (rep-slides), through Jan 15, 2027. Default order: MON Cut, TUE Sheet, WED Cut, THU Cut, FRI Sheet,
+  SAT Cut, SUN Audit. Then compare medians per format before changing the mix.
+- Change one thing at a time. Cream background stays until the week of Jan 4, 2027, when a darker "inspection bay" look gets
+  tested on Cuts only (6 posts).
+- No new tools or pipeline features until Jan 16, 2027 unless something is broken.
+- Vary hook formulas across the week (rep-hooks). At most one post per week ends with the SPLIT ask.
+- Don't repeat the same Cut within 4 weeks. An older tier list on that muscle doesn't count: the Cut is a new claim.
 - Only images that exist in `library/`. If a great post needs new images, list them and ask.
 
 ## Local render (checking, not committing)

@@ -4,7 +4,7 @@ Single-page web app that turns structured text plus your uploaded images into br
 1080×1350 Instagram carousel slides for **@repexplains**.
 
 - Live, swipeable preview of every slide (auto slide counter)
-- Eight slide types: `[cover]`, `[tip]`, `[rank]`, `[tier]`, `[tiergroup]`, `[reference]`, `[cta]`, `[explainer]`
+- Ten slide types: `[cover]`, `[tip]`, `[rank]`, `[tier]`, `[tiergroup]`, `[reference]`, `[cta]`, `[explainer]`, `[cut]`, `[sheet]`
 - Image slots per slide; uploads are saved in a browser image library (IndexedDB) with
   categories, including REP expressions (neutral, thinking, friendly, full-body)
 - Optional wordmark logo icon
@@ -165,6 +165,24 @@ least 300px tall (image + label) that fill the space below the items; images are
 padding and each label sits 12px below its image. To keep that space, the item text can shrink to 28px.
 A `[tiergroup]` with no image in any slot exports as text only: no empty grid or item labels, and the
 items start at 52px instead of 40px. If at least one image is set, the grid is drawn as usual.
+
+`[cover]` and `[cta]` take `fit: hero`: REP fills at least half the slide with an orange glow behind him.
+
+`[cut]` stamps exercises DELETED or KEPT (1 or 2 per slide), `[sheet]` puts a whole workout or audit on one slide:
+
+```
+[cut]
+verdict: deleted
+headline: Your lower back **quits first**
+- Deadlift: Grip and lower back fail before your lats
+image: conventional-deadlift
+---
+[sheet]
+label: Screenshot this
+headline: The whole **upper day**
+- Incline DB press: 2 x 6-10
+- Cable fly, 4 sets: KEPT
+```
 
 `[explainer]` takes an optional `corner`: `right` (default) or `left` puts a small REP image in that
 bottom corner; `center` scales it as large as fits between the body text and the 80px bottom margin,

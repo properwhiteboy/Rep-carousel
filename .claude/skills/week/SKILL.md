@@ -13,7 +13,7 @@ rep-weekly-workflow first and follow them.
    `weeks/<monday>.txt` exists, ask whether to replace it, fill only the missing days, or stop.
 2. Read the last 3 weeks' files (topics to avoid repeating), `ls library/` (images you may use) and any
    analytics summary the owner pastes or REP Master shows (what worked).
-3. Plan: for each day MON-SUN propose a topic, format (tier / countdown / story) and cover (title + accent).
+3. Plan: for each day MON-SUN propose a topic, format (Cut / Sheet / Audit, see rep-slides) and cover (title + accent).
    Ask as tappable questions, up to 4 per call (two calls for 7 days), 3 options per day, the
    recommended one first and labelled "(Recommended)". Keep the format mix rule.
 4. Per post, in day order: ask 2-4 tappable questions about the owner's take on each point (the main claim,

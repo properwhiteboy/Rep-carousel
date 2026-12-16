@@ -18,7 +18,9 @@ Countdown posts (no tiers, 2+ numbered [tip] slides) get the same Reel with numb
 "and number one" reveal -> numbered board.
 Every other post gets a story Reel: hook -> one scene per content slide ([explainer], [tip], [reference], [rank],
 [tier]: label, headline with orange accent, body or bullets one by one, REP with glow, progress bar) -> CTA scene.
-Voiceover keys for story Reels: hook, s2, s3 ... (the slide's number in the post), end.
+[cut] and [sheet] slides are story scenes too: exercise cards or rows that get stamped DELETED / KEPT, with REP's scan / reject /
+approve sounds. [cover] fit: hero = REP fills half the frame from the first frame.
+Voiceover keys for story Reels: hook, s2, s3 ... (the slide's number in the post), end. "voice: off" = silent on purpose.
 Everything stays inside Instagram's Reel safe zone (x 80-960, y 220-1520). Needs Pillow and ffmpeg.
 """
 import json, math, os, re, subprocess, sys, urllib.parse
@@ -203,7 +205,33 @@ class Reel:
                 d.rounded_rectangle((x, y, x + s, y + s), 16, outline=LINE, width=4)
                 cbox(d, (x, y, x + s, y + s), L, F(ANTON, 46), LINE)
 
+    def hook_hero(self, t, mark=True):
+        """[cover] fit: hero. REP fills half the frame and everything readable is on screen in the first frame:
+        the image punches in from 112%, the accent pops, then a slow zoom keeps the held frame moving."""
+        c = canvas(mark); cv = self.cover; d = ImageDraw.Draw(c); y = 300
+        title, accent, sub = clean(cv.get('title')).upper(), clean(cv.get('accent')).upper(), clean(cv.get('sub')).strip('()')
+        tl, tsz = wrap_fit(d, title, ANTON, 100, 870, 2, 72) if title else ([], 100)
+        al, asz = wrap_fit(d, accent, ANTON, 150, 870, 2, 96) if accent else ([], 150)
+        for ln in tl:
+            l = tlayer(ln, fit_font(ln, ANTON, tsz, 870), CHAR); put(c, l, 520, y + l.height / 2); y += l.height + 12
+        p = 1.12 - 0.12 * eo(prog(t, 0, 0.35)); y += 4
+        for ln in al:
+            l = tlayer(ln, fit_font(ln, ANTON, asz, 870), OR); put(c, l, 520, y + l.height / 2, p); y += l.height + 14
+        if sub:
+            l = tlayer(sub, fit_font(sub, INTERB, 46, 860), GRAY); put(c, l, 520, y + 14 + l.height / 2); y += l.height + 24
+        img = IMG(cv['images'][0]) if cv['images'] else None
+        top, bottom = y + 16, 1512
+        if img is not None:
+            r = fit(img, 880, bottom - top); cy = (top + bottom) / 2
+            glow(c, 520, int(cy), 430, int((bottom - top) / 2), 1)
+            z = min(1.0, 880 / (r.width * 1.05), (bottom - top) / (r.height * 1.05))   # room for the zoom inside the safe zone
+            put(c, r, 520, cy, z * (1.05 - 0.05 * eo(prog(t, 0, 0.3)) + 0.05 * clamp((t - 0.3) / 3)))
+        return c
+
+    def sfx(self, need=None): return []   # [(seconds from the start, 'scan' | 'reject' | 'approve')]
+
     def hook(self, t, mark=True):
+        if self.cover.get('fit', '').strip().lower() == 'hero': return self.hook_hero(t, mark)
         c = canvas(mark); cv = self.cover
         title, accent, sub = clean(cv.get('title')), clean(cv.get('accent')), clean(cv.get('sub'))
         img = IMG(cv['images'][0]) if cv['images'] else None
@@ -331,7 +359,7 @@ class Reel:
 
 
 # ---------- story Reels: every other post (no tiers, no countdown) ----------
-STORY_TYPES = ('explainer', 'tip', 'reference', 'rank', 'tier')
+STORY_TYPES = ('explainer', 'tip', 'reference', 'rank', 'tier', 'cut', 'sheet')
 
 def rich_tokens(text):
     """'Same **10 reps**, then 7' -> words as [(text, is_orange)] runs; punctuation after a bold run stays on its word."""
@@ -371,6 +399,20 @@ def rich_layer(line, font, base=CHAR, accent=OR):
     return im
 
 
+_sc = {}
+def stamp_layer(text, size, col, angle=8):
+    """Tilted rubber-stamp box with an inner outline (same look as the slides' stamp())."""
+    k = (text, size, col, angle)
+    if k not in _sc:
+        t = tlayer(text, F(ANTON, size), CREAM); w, h = int(t.width + size * 0.7), int(size * 1.5)
+        b = Image.new('RGBA', (w * 2, h * 2), (0, 0, 0, 0)); d = ImageDraw.Draw(b); m = int(size * 0.28)
+        d.rounded_rectangle((0, 0, 2 * w - 1, 2 * h - 1), int(size * 0.4), fill=col + (255,))
+        d.rounded_rectangle((m, m, 2 * w - 1 - m, 2 * h - 1 - m), int(size * 0.24), outline=CREAM + (255,), width=max(5, int(size * 0.12)))
+        b = b.resize((w, h), Image.LANCZOS); b.alpha_composite(t, ((w - t.width) // 2, (h - t.height) // 2))
+        _sc[k] = b.rotate(angle, Image.BICUBIC, expand=True)
+    return _sc[k]
+
+
 class StoryReel(Reel):
     """Hook -> one animated scene per content slide (label, headline, body or bullets, REP with glow) -> CTA.
     Scene keys for the voiceover: 'hook', 's2', 's3', ... (the slide's number in the post), 'end'."""
@@ -405,7 +447,113 @@ class StoryReel(Reel):
             put(c, l, 520, y + l.height / 2, (0.7 + 0.3 * p) if p > 0 else 0, clamp(p * 1.6)); y += l.height + 10
         return y + 26
 
+    @staticmethod
+    def head_lines(text, size):
+        """Wrapped headline lines; " | " is a real break, and a headline that needs 2 lines breaks before its orange
+        run when both halves fit, so no line ends up with one stranded word."""
+        f = F(ANTON, size)
+        if ' | ' in text: return [l for part in text.split(' | ') for l in rich_wrap(rich_upper(rich_tokens(part)), f, 880)]
+        lines = rich_wrap(rich_upper(rich_tokens(text)), f, 880); m = re.match(r'^(.+?)\s+(\*\*.+)$', text)
+        if len(lines) == 2 and m:
+            two = [rich_wrap(rich_upper(rich_tokens(x)), f, 880) for x in m.groups()]
+            if all(len(x) == 1 for x in two): return two[0] + two[1]
+        return lines
+
+    def head_at(self, c, t, y, text, size, lines_max):
+        while True:
+            lines = self.head_lines(text, size)
+            if len(lines) <= lines_max or size <= 60: break
+            size -= 6
+        for k, ln in enumerate(lines):
+            l = rich_layer(ln, F(ANTON, size)); p = eo(prog(t, k * 0.08, 0.25))
+            if p > 0: put(c, l, 80 + l.width / 2 - 40 * (1 - p), y + l.height / 2, 1.0, p)
+            y += l.height + 12
+        return y
+
+    @staticmethod
+    def stamp_at(n, dur):
+        """Second each stamp lands: cards slide in together, then one verdict after the other."""
+        return [0.75 + i * max(0.7, (dur - 1.5) / max(1, n)) for i in range(n)]
+
+    def cut_scene(self, t, idx, s, dur):
+        """[cut]: headline, 1-2 exercise cards, then a DELETED / KEPT stamp slams onto each one."""
+        c = canvas(); self.dots(c, idx); kept = s.get('verdict', '').strip().lower() == 'kept'
+        y = self.head_at(c, t, 300, s.get('headline', ''), 112, 2) + 22
+        items = s['items'][:2]; n = max(1, len(items)); gap = 26; ch = int((1505 - y - gap * (n - 1)) / n); at = self.stamp_at(n, dur)
+        for i, it in enumerate(items):
+            name, _, reason = it.partition(':'); p = eo(prog(t, 0.1 + i * 0.12, 0.35))
+            if p <= 0: continue
+            hit = t >= at[i]; shake = int(9 * math.sin(t * 95) * (1 - prog(t, at[i], 0.25))) if hit else 0
+            card = Image.new('RGBA', (880, ch), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
+            cd.rounded_rectangle((0, 0, 879, ch - 1), 36, fill=(HL if kept else CARD) + (255,))
+            im = IMG(s['images'][i]) if i < len(s['images']) else None
+            if im is not None:
+                r = fit(im, 400, ch - 40)
+                put(card, r, 225, ch / 2, 1.0 if kept else 0.96 + 0.04 * (1 - prog(t, at[i], 0.2)), 0.55 if hit and not kept else 1.0)
+            nf_s, rf_s = 78, 42
+            while True:
+                nl, rl = wrap(cd, clean(name).upper(), F(ANTON, nf_s), 410), wrap(cd, clean(reason), F(INTER, rf_s), 410)
+                th = len(nl) * nf_s * 1.16 + (12 + len(rl) * rf_s * 1.26 if rl else 0)
+                if (th <= ch - 36 and all(cd.textlength(x, font=F(ANTON, nf_s)) <= 410 for x in nl)) or nf_s <= 44: break
+                nf_s -= 4; rf_s = max(34, rf_s - 1)
+            ty = (ch - th) / 2
+            for x in nl: cd.text((452, ty - nf_s * 0.12), x, font=F(ANTON, nf_s), fill=CHAR); ty += nf_s * 1.16
+            ty += 12
+            for x in rl: cd.text((452, ty), x, font=F(INTER, rf_s), fill=GRAY); ty += rf_s * 1.26
+            if p < 1: card.putalpha(card.split()[3].point(lambda v: int(v * p)))
+            cy = y + i * (ch + gap); c.alpha_composite(card, (max(0, 80 + int((1 - p) * 500) + shake), int(cy)))
+            if hit:
+                q = eo(prog(t, at[i], 0.16)); st = stamp_layer('KEPT' if kept else 'DELETED', 80, OR if kept else CHAR)
+                put(c, st, 305 + shake, cy + ch * 0.72, 1.7 - 0.7 * q, clamp(q * 2))
+        return c
+
+    def sheet_scene(self, t, idx, s, dur):
+        """[sheet]: the whole workout (or an audit with DELETED / KEPT rows) on one screen, row by row."""
+        c = canvas(); self.dots(c, idx); y = 300
+        if s.get('label'):
+            l = tlayer(clean(s['label']).upper(), F(INTERB, 40), OR); put(c, l, 80 + l.width / 2, y + 16); y += 56
+        y = self.head_at(c, t, y, s.get('headline', ''), 124, 2) + 24
+        items = s['items'][:8]; n = max(1, len(items)); im = IMG(s['images'][0]) if s['images'] else None
+        rh = min(130, (1505 - y - (330 if im is not None else 0)) / n)
+        for i, it in enumerate(items):
+            name, _, val = it.partition(':'); name, val = clean(name), clean(val).upper(); ry = y + i * rh; st = val in ('DELETED', 'KEPT')
+            p = eo(prog(t, 0.1 + i * 0.1, 0.3)); land = self.row_at(i, n, dur) if st else 0.2 + i * 0.1
+            if p <= 0: continue
+            row = Image.new('RGBA', (880, int(rh)), (0, 0, 0, 0)); rd = ImageDraw.Draw(row)
+            if i % 2 == 0: rd.rounded_rectangle((0, 0, 879, int(rh) - 1), 18, fill=CARD + (255,))
+            vl = stamp_layer(val, int(rh * 0.4), OR if val == 'KEPT' else CHAR, 2) if st else tlayer(val, F(ANTON, min(66, rh * 0.6)), OR) if val else None
+            vw = vl.width + 30 if vl else 0; nm = tlayer(name, fit_font(name, INTERB, 50, 820 - vw), GRAY if val == 'DELETED' and t >= land else CHAR)
+            put(row, nm, 26 + nm.width / 2, rh / 2)
+            if vl is not None and t >= land:
+                q = eo(prog(t, land, 0.15)); put(row, vl, 880 - 22 - vl.width / 2, rh / 2, (1.5 - 0.5 * q) if st else 1.0, clamp(q * 2) if st else 1.0)
+            put(c, row, 520 - 50 * (1 - p), ry + rh / 2, 1.0, p)
+        if im is not None:
+            top = y + n * rh + 24; r = fit(im, 700, 1505 - top); glow(c, 520, int((top + 1505) / 2), 380, int((1505 - top) / 2), 1)
+            put(c, r, 520, (top + 1505) / 2, 0.95 + 0.05 * clamp(t / 4))
+        return c
+
+    @staticmethod
+    def row_at(i, n, dur): return 0.6 + i * max(0.28, (dur - 1.3) / max(1, n))
+
+    def sfx(self, need=None):
+        out, at, pts = [], 0.0, dict(self.points)
+        for k, dur, _ in self.scenes(need):
+            s = pts.get(k)
+            if k == 'hook' and any(p['type'] in ('cut', 'sheet') for p in pts.values()): out.append((at + 0.05, 'scan'))
+            if s and s['type'] == 'cut':
+                v = 'approve' if s.get('verdict', '').strip().lower() == 'kept' else 'reject'
+                out += [(at + x, v) for x in self.stamp_at(max(1, len(s['items'][:2])), dur)]
+            if s and s['type'] == 'sheet':
+                items = s['items'][:8]
+                for i, it in enumerate(items):
+                    v = clean(it.partition(':')[2]).upper()
+                    if v in ('DELETED', 'KEPT'): out.append((at + self.row_at(i, len(items), dur), 'approve' if v == 'KEPT' else 'reject'))
+            at += int(round(dur * FPS)) / FPS
+        return out
+
     def point(self, t, idx, s, dur):
+        if s['type'] == 'cut': return self.cut_scene(t, idx, s, dur)
+        if s['type'] == 'sheet': return self.sheet_scene(t, idx, s, dur)
         base = canvas(); self.dots(base, idx); c = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(c)
         y = self.text_block(c, t, 310, s, 1500)
         body = clean(s.get('body') or s.get('reason') or s.get('breakdown') or '')
@@ -437,7 +585,7 @@ class StoryReel(Reel):
     def end(self, t):
         base = canvas(); c = Image.new('RGBA', (W, H), (0, 0, 0, 0)); s = self.cta_slide
         y = 360; toks = rich_tokens(s.get('headline', ''))
-        lines = rich_wrap(rich_upper(toks), F(ANTON, 116), 880)
+        lines = self.head_lines(s.get('headline', ''), 116) if s.get('fit') == 'hero' else rich_wrap(rich_upper(toks), F(ANTON, 116), 880)
         for k, ln in enumerate(lines[:3]):
             l = rich_layer(ln, F(ANTON, 116)); p = back(prog(t, k * 0.12, 0.35)); put(c, l, 520, y + l.height / 2, (0.7 + 0.3 * p) if p > 0 else 0, clamp(p * 1.6)); y += l.height + 10
         body = clean(s.get('body', ''))
@@ -457,7 +605,7 @@ class StoryReel(Reel):
         sc = [('hook', 2.2, self.hook)]
         for i, (k, s) in enumerate(self.points):
             words = len(clean(' '.join([s.get('headline', ''), s.get('body', ''), s.get('reason', '')] + s['items'])).split())
-            dur = round(min(5.0, 1.6 + 0.2 * words), 1)
+            dur = round(min(4.0 if s['type'] == 'cut' else 5.0, 1.6 + 0.2 * words), 1)
             sc.append((k, dur, lambda t, i=i, s=s, dur=dur: self.point(t, i, s, dur)))
         sc.append(('end', 3.0, self.end))
         need = need or {}
@@ -503,6 +651,19 @@ def cta_text_for(slides, post):
     return 'Comment SPLIT for the free 4-day program' if 'SPLIT' in blob or 'SPLIT' in post['src'] else clean(cta.get('action', ''))
 
 
+def sfx_sound(kind):
+    """REP's three signature sounds, made from scratch (no samples, no licences): scan, reject, approve."""
+    import numpy as np
+    def tt(d): return np.arange(int(SR * d)) / SR
+    if kind == 'scan':
+        t = tt(0.45); return (0.16 * np.sin(2 * np.pi * (500 * t + 900 * t * t)) * np.sin(np.pi * t / 0.45)).astype(np.float32)
+    if kind == 'reject':   # stamp thud + short buzz
+        t = tt(0.3); thud = 0.9 * np.sin(2 * np.pi * (70 * t + 18 * (1 - np.exp(-t * 30)))) * np.exp(-t * 16)
+        return (thud + 0.12 * np.sign(np.sin(2 * np.pi * 130 * t)) * np.exp(-t * 14)).astype(np.float32)
+    t = tt(0.4); two = np.where(t < 0.1, np.sin(2 * np.pi * 660 * t), np.sin(2 * np.pi * 990 * t))   # approve: two-note ding
+    return (0.3 * two * np.exp(-t * 7) + 0.6 * np.sin(2 * np.pi * 80 * t) * np.exp(-t * 20)).astype(np.float32)
+
+
 def render(reel, out, need=None, voice=None):
     """Write the Reel to out; with voice ({key: float32 24 kHz}) each line starts 0.1 s into its scene."""
     scenes = reel.scenes(need)
@@ -522,14 +683,18 @@ def render(reel, out, need=None, voice=None):
     tmp = out + '.tmp.mp4'
     cmd = ['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst]
     wav = None
-    if voice:
+    fx = reel.sfx(need)
+    if voice or fx:
         import numpy as np, wave
         track = np.zeros(int(total * SR) + SR, dtype=np.float32); at = 0.0
         for k, dur, _ in scenes:
-            a = voice.get(k)
+            a = (voice or {}).get(k)
             if a is not None:
                 i0 = int((at + 0.1) * SR); track[i0:i0 + len(a)] += a[:max(0, len(track) - i0)]
             at += int(round(dur * FPS)) / FPS
+        if voice: track = track / float(np.abs(track).max() or 1)
+        for at, kind in fx:   # under the voice, so every word stays clear
+            a = sfx_sound(kind) * (0.45 if voice else 1.0); i0 = int(at * SR); n = max(0, min(len(a), len(track) - i0)); track[i0:i0 + n] += a[:n]
         pk = float(np.abs(track).max() or 1); track = (track / pk * 0.89 * 32767).astype('<i2')
         wav = os.path.join(tmpd, 'voice.wav')
         with wave.open(wav, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(track.tobytes())
@@ -653,17 +818,20 @@ def main(weeks):
         mf = os.path.join(od, 'manifest.json')
         if not os.path.exists(wf) or not os.path.exists(mf): continue
         manifest = json.load(open(mf)); base = manifest.get('baseUrl', ''); scripts = voice_scripts(week)
-        captions = side_blocks(week, 'captions.md')
+        captions = side_blocks(week, 'captions.md'); voice_blocks = side_blocks(week, 'voice.md')
         for post in split_week(open(wf).read()):
             entry = next((p for p in manifest['posts'] if p['day'] == post['day'] and p['slug'] == post['slug']), None)
             if entry is None: continue   # render-week skipped it (missing images etc.)
             folder = f"{post['day'].lower()}-{post['slug']}"; pdir = os.path.join(od, folder); url = lambda f: f"{base}output/{week}/{folder}/{f}"
             tag = f"{week} {post['day']} {post['slug']}"
             reel = build(post); lines = scripts.get((post['day'], post['slug']))
+            # "voice: off" in the post's voice.md block = silent on purpose (the voiceover test), so no warning
+            muted = bool(re.search(r'^\s*voice\s*:\s*off\s*$', voice_blocks.get((post['day'], post['slug']), ''), re.M | re.I))
+            if muted: lines = None
 
             # checks and captions run every time (cheap, and a caption edit never needs a render)
             warn = []
-            if reel is not None and not lines:
+            if reel is not None and not lines and not muted:
                 warn.append(f"No voiceover: add a \"=== {post['day']} | {post['slug']} ===\" entry to weeks/{week}.voice.md (every Reel should be voiced).")
             if reel is not None and lines:
                 keys = [k for k, _, _ in reel.scenes()]
@@ -697,7 +865,7 @@ def main(weeks):
                 entry['voicedVideo'] = url('reel-voiced.mp4'); entry['voicedSeconds'] = round(vs, 1)
                 src = os.path.join(pdir, 'reel-voiced.mp4')
                 print(f"{tag}: voiced reel {vs:.1f}s")
-            fs_ = make_final(src, os.path.join(pdir, 'reel-final.mp4'), bool(lines))
+            fs_ = make_final(src, os.path.join(pdir, 'reel-final.mp4'), bool(lines) or bool(reel.sfx(need)))
             entry['finalVideo'] = url('reel-final.mp4'); entry['finalSeconds'] = round(fs_, 1); entry['finalVoiced'] = bool(lines)
             make_cover(reel, need, os.path.join(pdir, 'cover.jpg')); entry['cover'] = url('cover.jpg')
             entry['reelHash'] = entry.get('hash')

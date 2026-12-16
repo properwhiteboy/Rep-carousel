@@ -18,7 +18,14 @@ exercises" got ~10x the views of a cover with a character's name in it).
 - The first frame / slide 2 must stand alone: no setup, the promise is delivered before the halfway mark.
 - The last line of the post or Reel echoes a word from the hook so the loop lands.
 
+- Name the muscle, exercise or workout in the first 4 words. No tier letters on a cover.
+- The Reel's first frame must be readable and moving: use `fit: hero` on the cover (rep-cover-rules).
+
 ## Formulas that fit REP (pick one, name it when presenting options)
+- Too many (default for a Cut): "Your [muscle] day has [N] exercises too many" / "Your [muscle] day only needs 2 exercises".
+- Swap: "Hate [exercise]? Do this instead."
+- Copy this (default for a Sheet): "Copy this [upper] day. 12 sets. That's it."
+- Audit: "25 sets for [muscle]? I deleted 21."
 - Callout: "You're training your [muscle] with the wrong exercises" (REP's best performer).
 - Permission: "You don't need [thing everyone says you need]".
 - Wrong way: "Your [habit] is [wrong]" ("Your 90-second rest is | too short").

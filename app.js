@@ -26,6 +26,11 @@
     cta: () => [{ key: 'main', label: 'Product / REP image', cat: 'Product' }],
     explainer: () => [{ key: 'main', label: 'REP expression', cat: 'REP · neutral' }],
     tier: () => [],
+    sheet: () => [{ key: 'main', label: 'REP image (optional)', cat: 'REP · full-body' }],
+    cut: (f) => {
+      const n = Math.max(1, Math.min(2, f.items.length || 1));
+      return Array.from({ length: n }, (_, i) => ({ key: 'ex' + i, label: (f.items[i] && f.items[i].name) || `Exercise ${i + 1}`, cat: 'Exercise' }));
+    },
     tiergroup: (f) => {
       const n = Math.max(1, Math.min(4, f.items.length || 1));
       return Array.from({ length: n }, (_, i) => ({ key: 'ex' + i, label: (f.items[i] && f.items[i].name) || `Exercise ${i + 1}`, cat: 'Exercise' }));
@@ -235,14 +240,16 @@ Use lighter weights and slow down the lowering phase.`;
     rank: ['number', 'name', 'rating', 'reason'],
     tier: ['letter', 'verdict'],
     reference: ['headline', 'number', 'breakdown', 'labels'],
-    cta: ['headline', 'body', 'action'],
+    cta: ['headline', 'body', 'action', 'fit'],
     explainer: ['label', 'headline', 'body', 'corner'],
     tiergroup: ['letter', 'items'],
+    cut: ['verdict', 'headline', 'items'],
+    sheet: ['label', 'headline', 'items'],
   };
   const LIST_KEYS = new Set(['bullets', 'labels', 'items', 'image']);
   // "- " lines always belong to the slide's list, so "bullets:" / "items:" / "labels:" can be left out
   // (e.g. "- Name: reason" lines right under "letter:" in a [tiergroup]).
-  const DASH_LIST = { tip: 'bullets', tiergroup: 'items', reference: 'labels' };
+  const DASH_LIST = { tip: 'bullets', tiergroup: 'items', reference: 'labels', cut: 'items', sheet: 'items' };
   // "image: <name>" works in every block: pulls library/<name>.png into the slide's image slots,
   // in slot order (see SLOT_DEFS). Several names: comma-separated, repeated image: lines or "- " lines.
   const COMMON_KEYS = ['image'];
@@ -251,6 +258,7 @@ Use lighter weights and slow down the lowering phase.`;
   const REQUIRED = {
     cover: [['title', 'accent']], tip: ['headline'], rank: ['name', 'rating'], tier: ['letter', 'verdict'],
     reference: ['headline', 'labels'], cta: ['headline'], explainer: ['headline'], tiergroup: ['letter', 'items'],
+    cut: ['verdict', 'items'], sheet: ['headline', 'items'],
   };
   function editDistance(a, b) {
     const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
@@ -318,8 +326,18 @@ Use lighter weights and slow down the lowering phase.`;
       if (type === 'cover') {
         // fit: contain (default) shows the whole image; bleed fills the bottom and runs off the edge
         const fit = (f.fit || '').trim().toLowerCase();
-        if (fit && fit !== 'contain' && fit !== 'bleed') errors.push(`${tag}: fit "${f.fit}" should be contain or bleed. Using contain.`);
-        f.fit = fit === 'bleed' ? 'bleed' : 'contain';
+        if (fit && fit !== 'contain' && fit !== 'bleed' && fit !== 'hero') errors.push(`${tag}: fit "${f.fit}" should be contain, bleed or hero. Using contain.`);
+        f.fit = fit === 'bleed' || fit === 'hero' ? fit : 'contain';
+      }
+      if (type === 'cta') {
+        const fit = (f.fit || '').trim().toLowerCase();
+        if (fit && fit !== 'hero') errors.push(`${tag}: fit "${f.fit}" should be hero (or left out).`);
+        f.fit = fit === 'hero' ? 'hero' : '';
+      }
+      if (type === 'cut') {
+        const v = (f.verdict || '').trim().toLowerCase();
+        if (v && v !== 'deleted' && v !== 'kept') errors.push(`${tag}: verdict "${f.verdict}" should be deleted or kept. Using deleted.`);
+        f.verdict = v === 'kept' ? 'KEPT' : 'DELETED';
       }
       if (type === 'explainer') {
         // corner: right (default) / left = small corner image; center = large centered image
@@ -333,13 +351,14 @@ Use lighter weights and slow down the lowering phase.`;
         if (f.rating && (isNaN(r) || r < 0 || r > 5)) errors.push(`${tag}: rating "${f.rating}" should be a number from 0 to 5 (halves allowed).`);
         f.rating = isNaN(r) ? 0 : Math.max(0, Math.min(5, Math.round(r * 2) / 2));
       }
-      if (type === 'tiergroup') {
+      if (type === 'tiergroup' || type === 'cut' || type === 'sheet') {
         // "- Name: one-line reason" (split at the first colon; the reason is optional)
         f.items = f.items.map((line) => {
           const k = line.indexOf(':');
           return k > 0 ? { name: line.slice(0, k).trim(), reason: line.slice(k + 1).trim() } : { name: line.trim(), reason: '' };
         }).filter((it) => it.name);
-        if (f.items.length > 4) { errors.push(`${tag}: up to 4 items are supported. Extra ones were ignored.`); f.items = f.items.slice(0, 4); }
+        const maxItems = { cut: 2, sheet: 8 }[type] || 4;
+        if (f.items.length > maxItems) { errors.push(`${tag}: up to ${maxItems} items are supported. Extra ones were ignored.`); f.items = f.items.slice(0, maxItems); }
       }
       if (type === 'tier' || type === 'tiergroup') {
         const L = (f.letter || '').trim().toUpperCase();
@@ -758,13 +777,44 @@ Use lighter weights and slow down the lowering phase.`;
     }
   }
 
+  // ---- hero layouts (Dec 2026): REP fills at least half the slide, big text, DELETED / KEPT stamps ----
+  // Soft orange glow behind a hero image (ellipse, fades out before the box edge).
+  function heroGlow(ctx, cx, cy, rx, ry) {
+    ctx.save();
+    ctx.translate(cx, cy); ctx.scale(rx, ry);
+    const g = ctx.createRadialGradient(0, 0, 0, 0, 0, 1);
+    g.addColorStop(0, 'rgba(232,120,30,0.55)'); g.addColorStop(0.55, 'rgba(240,160,90,0.28)'); g.addColorStop(1, 'rgba(247,239,227,0)');
+    ctx.fillStyle = g; ctx.fillRect(-1, -1, 2, 2);
+    ctx.restore();
+  }
+  function heroImage(ctx, R, top, label) {
+    heroGlow(ctx, W / 2, (top + BOTTOM) / 2, 520, (BOTTOM - top) / 2 + 40);
+    placeImage(ctx, R, 'main', { x: 40, y: top, w: W - 80, h: BOTTOM - top }, { trim: true, label });
+  }
+  // Rubber-stamp verdict: a tilted box, charcoal for DELETED, orange for KEPT.
+  function stamp(ctx, text, cx, cy, size, angle) {
+    ctx.save();
+    ctx.translate(cx, cy); ctx.rotate(angle);
+    ctx.font = HEAD(size); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    const w = ctx.measureText(text).width + size * 0.7, h = size * 1.5;
+    ctx.fillStyle = text === 'KEPT' ? C.orange : C.charcoal;
+    rr(ctx, -w / 2, -h / 2, w, h, size * 0.2); ctx.fill();
+    ctx.strokeStyle = C.cream; ctx.lineWidth = Math.max(3, size * 0.06);
+    const k = size * 0.14;
+    rr(ctx, -w / 2 + k, -h / 2 + k, w - 2 * k, h - 2 * k, size * 0.12); ctx.stroke();
+    ctx.fillStyle = C.cream; ctx.fillText(text, 0, size * 0.04);
+    ctx.restore();
+    ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+  }
+
   const RENDER = {
     cover(ctx, f, R) {
       const segs = [];
       f.title.forEach((t) => segs.push({ t, color: C.charcoal }));
       f.accent.forEach((t) => segs.push({ t, color: C.orange }));
       if (!segs.length && !R.exporting) segs.push({ t: 'Your title', color: C.charcoal });
-      const maxW = W - 2 * M, lh = 0.98, maxH = 600;
+      const hero = f.fit === 'hero';
+      const maxW = W - 2 * M, lh = hero ? 1.06 : 0.98, maxH = hero ? 400 : 600;
       const o = { font: HEAD, maxW, upper: true };
       let size = 170, laid;
       for (;;) {
@@ -793,6 +843,11 @@ Use lighter weights and slow down the lowering phase.`;
       let y = TOP - 10;
       for (const s of laid) {
         y = drawLines(ctx, s.lines, W / 2, y, size, { font: HEAD, lh, color: s.color, boldColor: s.color, align: 'center', ascent: 0.86 });
+      }
+      if (hero) {
+        if (f.sub) y = richBlock(ctx, f.sub.trim().replace(/^\(|\)$/g, ''), W / 2, y + 14, BODY_O(46, 36, { font: (s) => BODY(s, true), lh: 1.2, maxLines: 1, align: 'center', name: 'Sub line' })).bottom;
+        heroImage(ctx, R, Math.min(y + 24, H / 2), 'Cover image');
+        return;
       }
       if (f.sub) {
         y += 26;
@@ -1044,7 +1099,74 @@ Use lighter weights and slow down the lowering phase.`;
       }
     },
 
+    cut(ctx, f, R) {
+      let y = TOP - 14;
+      if (f.headline) y = richBlock(ctx, f.headline, M, y, HEAD_O(104, 64, { maxLines: 2, name: 'Headline' })).bottom + 26;
+      const items = f.items.slice(0, 2), n = Math.max(1, items.length), gap = 26;
+      const ch = (BOTTOM + 20 - y - gap * (n - 1)) / n, kept = f.verdict === 'KEPT';
+      for (let i = 0; i < n; i++) {
+        const cy = y + i * (ch + gap), it = items[i] || { name: '', reason: '' };
+        ctx.fillStyle = kept ? '#FFECD6' : '#EEE4D4';
+        rr(ctx, M, cy, W - 2 * M, ch, 36); ctx.fill();
+        const iw = 440, pad = 24;
+        ctx.save();
+        if (!kept) ctx.globalAlpha = 0.55;
+        placeImage(ctx, R, 'ex' + i, { x: M + pad, y: cy + pad, w: iw - pad, h: ch - 2 * pad }, { trim: true, label: 'Exercise ' + (i + 1) });
+        ctx.restore();
+        const tx = M + iw + 36, tw = W - M - 30 - tx;
+        const no = HEAD_O(84, 48, { maxW: tw, maxLines: 3, balance: false, name: `Item ${i + 1} name` });
+        const ro = BODY_O(44, 38, { maxW: tw, lh: 1.24, maxLines: 4, name: `Item ${i + 1} reason` });
+        const nf = fitRich(ctx, it.name.toUpperCase(), no), rf = it.reason ? fitRich(ctx, it.reason, ro) : null;
+        const th = nf.lines.length * nf.size * no.lh + (rf ? 14 + rf.lines.length * rf.size * ro.lh : 0);
+        if (th > ch - 30) warn(`Item ${i + 1} is too tall for its card. Shorten the name or the reason.`);
+        let ty = drawLines(ctx, nf.lines, tx, cy + (ch - th) / 2, nf.size, no);
+        if (rf) drawLines(ctx, rf.lines, tx, ty + 14, rf.size, ro);
+        stamp(ctx, f.verdict, M + iw / 2 + 12, cy + ch * 0.74, kept ? 78 : 70, -0.14);
+      }
+    },
+
+    sheet(ctx, f, R) {
+      let y = TOP - 14;
+      if (f.label) { ctx.fillStyle = C.orange; ctx.font = BODY(40, true); ctx.fillText(f.label.toUpperCase(), M, y + 34); y += 62; }
+      y = richBlock(ctx, f.headline, M, y, HEAD_O(128, 72, { maxLines: 2, name: 'Headline' })).bottom + 26;
+      const n = f.items.length, withImg = !!(R.slot('main') || {}).img;
+      const room = BOTTOM - y - (withImg ? 360 : 0), rh = Math.min(128, room / Math.max(1, n));
+      if (rh < 74) warn('Too many rows for this sheet. Use fewer rows or drop the image.');
+      f.items.forEach((it, i) => {
+        const ry = y + i * rh, v = it.reason.toUpperCase(), st = v === 'DELETED' || v === 'KEPT';
+        ctx.fillStyle = i % 2 ? C.cream : '#EEE4D4'; rr(ctx, M, ry, W - 2 * M, rh, 18); ctx.fill();
+        let vw = 0;
+        if (st) { const z = rh * 0.42; ctx.font = HEAD(z); vw = ctx.measureText(v).width + z * 0.7 + 20; stamp(ctx, v, W - M - 24 - (vw - 20) / 2, ry + rh / 2, z, -0.03); }
+        else if (v) { ctx.font = HEAD(Math.min(66, rh * 0.6)); vw = ctx.measureText(v).width + 20; ctx.fillStyle = C.orange; ctx.textAlign = 'right'; ctx.textBaseline = 'middle'; ctx.fillText(v, W - M - 28, ry + rh / 2 + 3); }
+        const mw = W - 2 * M - 70 - vw;
+        let z = 52; for (; z > 32; z -= 2) { ctx.font = BODY(z, true); if (ctx.measureText(it.name).width <= mw) break; }
+        ctx.font = BODY(z, true);
+        if (ctx.measureText(it.name).width > mw) warn(`Row ${i + 1} is too long. Shorten it.`);
+        ctx.fillStyle = v === 'DELETED' ? C.gray : C.charcoal; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+        ctx.fillText(it.name, M + 28, ry + rh / 2 + 2);
+        ctx.textBaseline = 'alphabetic';
+      });
+      y += n * rh;
+      if (withImg) placeImage(ctx, R, 'main', { x: M, y: y + 24, w: W - 2 * M, h: BOTTOM - y - 24 }, { trim: true, label: 'REP image' });
+    },
+
     cta(ctx, f, R) {
+      if (f.fit === 'hero') {
+        let y = richBlock(ctx, hint(R, f.headline, 'Headline'), W / 2, TOP - 10, HEAD_O(136, 80, { maxLines: 2, align: 'center', name: 'Headline' })).bottom + 16;
+        if (f.body) y = richBlock(ctx, f.body, W / 2, y, BODY_O(48, 40, { lh: 1.28, maxLines: 2, align: 'center', name: 'Body' })).bottom + 22;
+        if (f.action) {
+          const t = f.action.replace(/\*\*/g, '');
+          let z = 56; for (; z > 36; z -= 2) { ctx.font = BODY(z, true); if (ctx.measureText(t).width <= W - 2 * M - 90) break; }
+          ctx.font = BODY(z, true);
+          const pw = ctx.measureText(t).width + 90, ph = z * 1.9;
+          ctx.fillStyle = C.orange; rr(ctx, (W - pw) / 2, y, pw, ph, ph / 2); ctx.fill();
+          ctx.fillStyle = C.cream; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(t, W / 2, y + ph / 2 + 2);
+          ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+          y += ph;
+        }
+        heroImage(ctx, R, y + 24, 'REP image');
+        return;
+      }
       let y = TOP - 6;
       y = richBlock(ctx, hint(R, f.headline, 'Headline'), M, y, HEAD_O(112, 64, { maxLines: 3, name: 'Headline' })).bottom + 30;
       y = divider(ctx, M, y) + 32;
@@ -2326,7 +2448,7 @@ Use lighter weights and slow down the lowering phase.`;
           const cv = document.createElement('canvas');
           const R = ctxFor(i, true);
           renderSlide(cv, s, R);
-          const empty = SLOT_DEFS[s.type](s.f).filter((d) => !slotEntry(i, d.key)).map((d) => d.label);
+          const empty = s.type === 'sheet' ? [] : SLOT_DEFS[s.type](s.f).filter((d) => !slotEntry(i, d.key)).map((d) => d.label);
           return { type: s.type, warnings: R.warnings.slice(), empty, png: cv.toDataURL('image/png'), reel: reelCanvas(i).toDataURL('image/png') };
         }),
       };
