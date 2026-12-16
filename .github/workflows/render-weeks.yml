@@ -45,8 +45,9 @@ jobs:
           npm install --no-save --no-package-lock playwright@1.49.1
           npx playwright install --with-deps chromium
           python -m pip install -q pillow fonttools brotli numpy
-          # Kokoro voice for Reel voiceovers (weeks/<monday>.voice.md); CPU-only torch
-          python -m pip install -q "kokoro>=0.9.4" soundfile torch --extra-index-url https://download.pytorch.org/whl/cpu
+          # Kokoro voice for Reel voiceovers (weeks/<monday>.voice.md); CPU-only torch. Pinned: a newer torch
+          # dropped torch.jit.script on Dec 16, 2026 and broke every voiced render.
+          python -m pip install -q "kokoro==0.9.4" soundfile "torch==2.15.0" --extra-index-url https://download.pytorch.org/whl/cpu
 
       - name: Pick weeks to render
         id: pick
