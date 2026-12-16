@@ -137,9 +137,9 @@ image: rep-thumbs-up
 
 === THU | back-day-two-exercises ===
 [cover]
-title: Your back day only needs
-accent: 2 exercises
-sub: (I deleted the other 4)
+title: Your back day has
+accent: 4 exercises too many
+sub: (the deadlift goes first)
 fit: hero
 image: rep-back-double-biceps
 ---
@@ -235,8 +235,8 @@ image: rep-checking-watch
 
 === SAT | upper-day-sheet ===
 [cover]
-title: Copy this upper day.
-accent: 12 sets. That's it.
+title: Your upper day needs
+accent: 12 sets. Not 30.
 sub: (screenshot the next slide)
 fit: hero
 image: incline-db-press
@@ -269,7 +269,7 @@ image: rep-add-plate
 
 === SUN | chest-day-audit ===
 [cover]
-title: 25 sets for chest?
+title: Your 25-set chest day?
 accent: I deleted 21
 sub: (workout audit #1)
 fit: hero
