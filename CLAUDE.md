@@ -14,7 +14,8 @@ Reel video. Everything runs in the browser; there is no backend and no build ste
   `rep-voice` (voice, brand, beliefs, how to ask the owner, anonymity), `rep-hooks`, `rep-slides`,
   `rep-cover-rules`, `rep-reel-rules` (voice.md format), `rep-caption-rules` (captions.md format),
   `rep-weekly-workflow` (files, flow, which week a command means, local render).
-- Slash commands (also skills): `/week <monday>`, `/post <day>`, `/fix <day> <what>`, `/caption <day>`, `/ship <monday>`.
+- Slash commands (also skills): `/week <monday>`, `/post <day>`, `/fix <day> <what>`, `/caption <day>`, `/ship <monday>`,
+  `/hook-check <day>` (the owner's 5 hook and video standards, verdict per check).
 - Ask the owner questions as tappable multiple choice (AskUserQuestion; if it's unavailable or denied, numbered text
   options they can answer in one line). Direct, no fluff, pounds never kg, never call them a beginner.
 
