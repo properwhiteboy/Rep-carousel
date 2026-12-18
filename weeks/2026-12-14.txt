@@ -183,44 +183,44 @@ image: rep-holding-paper
 
 === FRI | leg-day-too-many ===
 [cover]
-title: Your leg day has
-accent: 3 exercises too many
-sub: (yes, squats got deleted)
+title: Your leg day has 2 exercises too many.
+accent: One is squats.
+sub: (you'll want to argue)
 fit: hero
 image: back-squat
 ---
 [cut]
 verdict: deleted
-headline: Great lifts. **Not needed.**
-- Back squat: Balance and your back limit your quads
-- Hip thrust: Leg press already works your glutes
-image: back-squat, hip-thrust
+headline: Great lift. **Not needed.**
+- Back squat: Your back and balance give out first
+image: back-squat
 ---
 [cut]
 verdict: deleted
 headline: Sitting skips the | **calf you can see**
-- Seated calf raise: Bent knee, so the big calf muscle goes slack
+- Seated calf raise: Bent knee turns the big calf muscle off
 image: seated-calf-raise
 ---
 [cut]
 verdict: kept
 headline: Quads: **these 2 stay**
-- Leg press: Heavy, stable, deep stretch
+- Leg press: Heavy, steady, deep stretch
 - Leg extension: Hits the quad squats miss
 image: leg-press, leg-extension
 ---
 [cut]
 verdict: kept
-headline: Hamstrings and calves: **1 each**
+headline: Glutes and hamstrings: **1 each**
+- Hip thrust: Glutes do the work. Easy to load.
 - Seated leg curl: Hips bent, big stretch
-- Standing calf raise: Straight knee, easy to load
-image: seated-leg-curl, standing-calf-raise
+image: hip-thrust, seated-leg-curl
 ---
 [sheet]
 label: The whole leg day
-headline: 4 exercises. **8 sets.**
+headline: 5 exercises. **10 sets.**
 - Leg press: 2 x 6-10
 - Leg extension: 2 x 6-10
+- Hip thrust: 2 x 6-10
 - Seated leg curl: 2 x 6-10
 - Standing calf raise: 2 x 6-10
 - Rest: 2-3 min
