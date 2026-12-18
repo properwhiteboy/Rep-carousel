@@ -184,17 +184,16 @@ image: rep-holding-paper
 === FRI | leg-day-too-many ===
 [cover]
 title: Your leg day has
-accent: 3 exercises too many
+accent: 2 exercises too many
 sub: (yes, squats got deleted)
 fit: hero
 image: back-squat
 ---
 [cut]
 verdict: deleted
-headline: Great lifts. **Not needed.**
+headline: Great lift. **Not needed.**
 - Back squat: Balance and your back limit your quads
-- Hip thrust: Leg press already works your glutes
-image: back-squat, hip-thrust
+image: back-squat
 ---
 [cut]
 verdict: deleted
@@ -211,6 +210,12 @@ image: leg-press, leg-extension
 ---
 [cut]
 verdict: kept
+headline: Glutes: **this one stays**
+- Hip thrust: Glutes do the work. Easy to load.
+image: hip-thrust
+---
+[cut]
+verdict: kept
 headline: Hamstrings and calves: **1 each**
 - Seated leg curl: Hips bent, big stretch
 - Standing calf raise: Straight knee, easy to load
@@ -218,9 +223,10 @@ image: seated-leg-curl, standing-calf-raise
 ---
 [sheet]
 label: The whole leg day
-headline: 4 exercises. **8 sets.**
+headline: 5 exercises. **10 sets.**
 - Leg press: 2 x 6-10
 - Leg extension: 2 x 6-10
+- Hip thrust: 2 x 6-10
 - Seated leg curl: 2 x 6-10
 - Standing calf raise: 2 x 6-10
 - Rest: 2-3 min
