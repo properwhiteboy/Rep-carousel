@@ -301,7 +301,7 @@
       "date": "2026-12-18",
       "slug": "leg-day-too-many",
       "folder": "output/2026-12-14/fri-leg-day-too-many/",
-      "hash": "0811781c8d34de24823a983653e4d32a9f30cd315abad07ef39462eaddff97e6",
+      "hash": "386885cea7f6549aff2090b13d438e3820495825118e476a76e38bc7bfc19bbf",
       "slides": [
         {
           "n": 1,
@@ -365,11 +365,13 @@
       "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-animated.mp4",
       "animatedSeconds": 26.2,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-voiced.mp4",
+      "voicedSeconds": 30.7,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/reel-final.mp4",
-      "finalSeconds": 23.4,
-      "finalVoiced": false,
+      "finalSeconds": 27.4,
+      "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/cover.jpg",
-      "reelHash": "0811781c8d34de24823a983653e4d32a9f30cd315abad07ef39462eaddff97e6"
+      "reelHash": "386885cea7f6549aff2090b13d438e3820495825118e476a76e38bc7bfc19bbf"
     },
     {
       "day": "SAT",
