@@ -46,9 +46,9 @@ image: rep-stop-hand
 
 === TUE | push-day-sheet ===
 [cover]
-title: Copy this push day. 12 sets.
-accent: No bench press.
-sub: (yes, on purpose)
+title: You don't need bench press.
+accent: Copy this instead.
+sub: (12 sets. The reason is last.)
 fit: hero
 image: rep-hard-set
 ---
@@ -123,9 +123,9 @@ image: rep-checking-watch
 
 === THU | triceps-two-exercises ===
 [cover]
-title: Your triceps only need 2 exercises.
-accent: Pushdowns are out.
-sub: (4 got deleted)
+title: Your triceps routine has 4 lifts too many.
+accent: Pushdowns go first.
+sub: (you'll miss one)
 fit: hero
 image: rope-pushdown
 ---
@@ -202,9 +202,9 @@ image: rep-two-fingers-box
 
 === SAT | only-six-exercises ===
 [cover]
-title: You only need 6 exercises.
-accent: Pull-ups aren't one.
-sub: (4 famous lifts got deleted)
+title: Your workout has 4 lifts too many.
+accent: Pull-ups are one.
+sub: (the other 3 are famous too)
 fit: hero
 image: pull-up
 ---
