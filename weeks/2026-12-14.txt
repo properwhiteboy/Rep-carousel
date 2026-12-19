@@ -237,7 +237,7 @@ image: rep-checking-watch
 [cover]
 title: Your upper day needs
 accent: 12 sets. Not 30.
-sub: (screenshot the next slide)
+sub: (the last rule is the hard part)
 fit: hero
 image: incline-db-press
 ---
