@@ -378,7 +378,7 @@
       "date": "2026-12-19",
       "slug": "upper-day-sheet",
       "folder": "output/2026-12-14/sat-upper-day-sheet/",
-      "hash": "e9b6e6482ca138c9a607907d45295821bdb9f9696b83a699748702dd97ea422d",
+      "hash": "a1b3c02934aa7bb2ab054ccdee40f1905c971b6dda0c6a494b97f2179f27e295",
       "slides": [
         {
           "n": 1,
@@ -422,12 +422,12 @@
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-animated.mp4",
       "animatedSeconds": 15.2,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-voiced.mp4",
-      "voicedSeconds": 17.3,
+      "voicedSeconds": 21.0,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/reel-final.mp4",
-      "finalSeconds": 15.5,
+      "finalSeconds": 18.8,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/cover.jpg",
-      "reelHash": "e9b6e6482ca138c9a607907d45295821bdb9f9696b83a699748702dd97ea422d"
+      "reelHash": "a1b3c02934aa7bb2ab054ccdee40f1905c971b6dda0c6a494b97f2179f27e295"
     },
     {
       "day": "SUN",
