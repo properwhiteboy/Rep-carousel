@@ -1,0 +1,287 @@
+=== MON | biceps-four-curls ===
+[cover]
+title: Your biceps routine has 4 curls too many.
+accent: One is the barbell curl.
+sub: (only 2 survived)
+fit: hero
+image: barbell-curl
+---
+[cut]
+verdict: deleted
+headline: Famous curls. **Still deleted.**
+- Barbell curl: Your back swings the weight up
+- Drag curl: Same bar, less weight, same job
+image: barbell-curl, drag-curl
+---
+[cut]
+verdict: deleted
+headline: Fun burn. **Not needed.**
+- Dumbbell curl: Too easy at the bottom
+- 21s: Half reps with a lighter weight
+image: standing-db-curl, twenty-ones
+---
+[cut]
+verdict: kept
+headline: Only 2 **made it**
+- Preacher curl: Arm pinned. No swinging. Big stretch.
+- Bayesian curl: The cable pulls hardest at the stretch
+image: preacher-curl, bayesian-curl
+---
+[sheet]
+label: How to run it
+headline: 4 sets. **That's it.**
+- Preacher curl: 2 x 6-10
+- Bayesian curl: 2 x 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Every week: 2 times
+- Hit 10 on both sets: Add weight
+---
+[cta]
+headline: Barbell curl fans. | **Make your case.**
+body: One curl. One reason.
+action: Comment it
+fit: hero
+image: rep-stop-hand
+
+=== TUE | push-day-sheet ===
+[cover]
+title: Copy this push day. 12 sets.
+accent: No bench press.
+sub: (yes, on purpose)
+fit: hero
+image: rep-hard-set
+---
+[sheet]
+label: Screenshot this
+headline: The whole **push day**
+- Incline dumbbell press: 2 x 6-10
+- Cable fly: 2 x 6-10
+- Machine shoulder press: 2 x 6-10
+- Lateral raise: 2 x 6-10
+- Machine dips: 2 x 6-10
+- Overhead extension: 2 x 6-10
+---
+[sheet]
+label: The rules
+headline: 12 sets. **All hard.**
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Run it: 2x a week
+- Hit 10 on both sets: Add weight
+- Flat bench: DELETED
+---
+[cta]
+headline: 12 sets. | **No bench.**
+body: Incline does the job.
+action: Save this for push day
+fit: hero
+image: rep-thumbs-up
+
+=== WED | abs-cut-planks ===
+[cover]
+title: Your ab workout has 2 exercises too many.
+accent: One is planks.
+sub: (the other one hurts too)
+fit: hero
+image: plank
+---
+[cut]
+verdict: deleted
+headline: Holding still **isn't training**
+- Plank: Holding still won't grow your abs
+image: plank
+---
+[cut]
+verdict: deleted
+headline: Fast twists. **No load.**
+- Russian twist: Swinging does the work, not your abs
+image: russian-twist
+---
+[cut]
+verdict: kept
+headline: Abs are a muscle. **Load them.**
+- Cable crunch: Easy to add weight, full stretch
+- Hanging leg raise: Curl your hips up, not just legs
+image: cable-crunch, hanging-leg-raise
+---
+[sheet]
+label: How to run it
+headline: 4 sets. **Twice a week.**
+- Cable crunch: 2 x 6-10
+- Hanging leg raise: 2 x 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Hit 10 on both sets: Add weight
+---
+[cta]
+headline: Still planking? | **Tell me why.**
+body: One reason. I'll read every one.
+action: Comment your case
+fit: hero
+image: rep-checking-watch
+
+=== THU | triceps-two-exercises ===
+[cover]
+title: Your triceps only need 2 exercises.
+accent: Pushdowns are out.
+sub: (4 got deleted)
+fit: hero
+image: rope-pushdown
+---
+[cut]
+verdict: deleted
+headline: The gym's favourite. **Deleted.**
+- Rope pushdown: Overhead work grows more triceps
+- Skull crusher: Elbows hurt before triceps give out
+image: rope-pushdown, skull-crusher
+---
+[cut]
+verdict: deleted
+headline: Extra work. **No extra growth.**
+- Dumbbell kickback: Only hard at the top
+- Diamond push-up: Chest and shoulders steal the work
+image: db-kickback, diamond-push-up
+---
+[cut]
+verdict: kept
+headline: These 2 **stay**
+- Overhead extension: Biggest stretch for your triceps
+- Machine dips: Heavy, steady, easy to add weight
+image: seated-db-overhead-extension, seated-dip-machine
+---
+[sheet]
+label: How to run it
+headline: 4 sets. **Hard ones.**
+- Overhead extension: 2 x 6-10
+- Machine dips: 2 x 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Every week: 2 times
+- Hit 10 on both sets: Add weight
+---
+[cta]
+headline: Rope pushdown fans. | **Make your case.**
+body: One reason. Best one gets a reply.
+action: Comment it
+fit: hero
+image: rep-one-finger
+
+=== FRI | christmas-full-body ===
+[cover]
+title: Only one gym day this week?
+accent: Do these 10 sets.
+sub: (the last rule is the best one)
+fit: hero
+image: leg-press
+---
+[sheet]
+label: Screenshot this
+headline: One day. **Whole body.**
+- Leg press: 2 x 6-10
+- Seated leg curl: 2 x 6-10
+- Incline dumbbell press: 2 x 6-10
+- Lat pulldown: 2 x 6-10
+- Lateral raise: 2 x 6-10
+---
+[sheet]
+label: The rules
+headline: One hard day **keeps it**
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Missed days: Don't make up
+- Next week: Back to normal
+- Christmas guilt: DELETED
+---
+[cta]
+headline: One day. | **No guilt.**
+body: Train once. Eat the food.
+action: Save this for Christmas week
+fit: hero
+image: rep-two-fingers-box
+
+=== SAT | only-six-exercises ===
+[cover]
+title: You only need 6 exercises.
+accent: Pull-ups aren't one.
+sub: (4 famous lifts got deleted)
+fit: hero
+image: pull-up
+---
+[cut]
+verdict: deleted
+headline: Bodyweight. **You can't pick it.**
+- Pull-up: A pulldown, but the weight is you
+- Dips: Hard to load, hard on shoulders
+image: pull-up, dips
+---
+[cut]
+verdict: deleted
+headline: Big lifts. **Not needed.**
+- Back squat: Your back and balance quit first
+- Deadlift: Your lower back quits before your muscles
+image: back-squat, conventional-deadlift
+---
+[cut]
+verdict: kept
+headline: They do the **same job better**
+- Lat pulldown: Pick the weight. Add 5 lb.
+- Leg press: Your legs are the only thing working
+image: lat-pulldown, leg-press
+---
+[sheet]
+label: The only 6
+headline: Everything else **is extra**
+- Leg press: KEPT
+- Seated leg curl: KEPT
+- Incline dumbbell press: KEPT
+- Chest-supported row: KEPT
+- Lat pulldown: KEPT
+- Lateral raise: KEPT
+---
+[cta]
+headline: Which one do you | **want back?**
+body: Pull-ups, dips, squats or deadlifts.
+action: Comment it
+fit: hero
+image: rep-holding-paper
+
+=== SUN | shoulder-day-audit ===
+[cover]
+title: Your 24-set shoulder day?
+accent: Overhead press is out.
+sub: (workout audit #2)
+fit: hero
+image: rep-one-finger-barbell
+---
+[sheet]
+label: Workout audit #2: a classic
+headline: The 24-set **shoulder day**
+- Overhead press, 5 sets: DELETED
+- Arnold press, 4 sets: KEPT
+- Front raise, 4 sets: DELETED
+- Upright row, 4 sets: DELETED
+- Shrugs, 3 sets: DELETED
+- Lateral raise, 4 sets: KEPT
+---
+[explainer]
+label: Audit note
+headline: 2 presses and a front raise. | **Your front delts are fine.**
+corner: center
+image: rep-holding-paper
+---
+[sheet]
+label: What's left
+headline: 4 sets. **Delts covered.**
+- Arnold press: 2 x 6-10
+- Lateral raise: 2 x 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Every week: 2 times
+---
+[cta]
+headline: Audit #3 | **could be yours**
+body: Drop your workout. I'll stamp every line.
+action: Comment your workout
+fit: hero
+image: rep-clipboard
