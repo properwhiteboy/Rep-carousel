@@ -1,0 +1,20 @@
+# SAT | only-six-exercises
+
+## Instagram
+Pull-ups didn't make my list. Neither did dips.
+
+Pull-ups and dips are great lifts, but the weight is you, so it's hard to add 5 lb at a time. Lat pulldown and leg press do the same job and let you pick the weight.
+
+Leg press, seated leg curl, incline dumbbell press, chest-supported row, lat pulldown and lateral raise. That's the list. Everything else is extra.
+
+Which one do you want back? 👇
+
+#workoutplan #gymtips #latpulldown #pullups #progressiveoverload
+
+## Pinned comment
+Pull-ups or lat pulldown? Pick one 👇
+
+## TikTok
+Your workout has 4 lifts too many. Pull-ups are one 💀
+Which one do you want back?
+#gymtok #gymtips #pullups #workoutplan #progressiveoverload

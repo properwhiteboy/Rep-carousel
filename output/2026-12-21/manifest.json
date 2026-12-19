@@ -1,0 +1,456 @@
+{
+  "week": "2026-12-21",
+  "baseUrl": "https://properwhiteboy.github.io/Rep-carousel/",
+  "posts": [
+    {
+      "day": "MON",
+      "date": "2026-12-21",
+      "slug": "biceps-four-curls",
+      "folder": "output/2026-12-21/mon-biceps-four-curls/",
+      "hash": "96b8a597834d79acdcfd9afc2a73ade4531b921f20333dbf52d82d5614d07191",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-06.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/video.mp4",
+      "videoSeconds": 16.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/caption.md",
+      "captions": {
+        "instagram": "I deleted the barbell curl. Before you type, read why.\n\nYour back swings a barbell curl up long before your biceps quit. Drag curls, dumbbell curls and 21s are fine, but your biceps routine doesn't need them.\n\nPreacher curl and Bayesian curl. 2 hard sets each, 6-10 reps, twice a week. Hit 10 reps on both sets, then add weight.\n\nBarbell curl fans, make your case 👇\n\n#bicepsworkout #armday #preachercurl #bicepcurls #gymtips",
+        "pinned": "Barbell curl or preacher curl for bigger biceps? 👇",
+        "tiktok": "Your biceps routine has 4 curls too many. The barbell curl went first 💀\nBarbell curl fans, make your case.\n#gymtok #biceps #armday #bicepcurls #gymtips"
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-animated.mp4",
+      "animatedSeconds": 22.2,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/reel-final.mp4",
+      "finalSeconds": 19.9,
+      "finalVoiced": false,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/mon-biceps-four-curls/cover.jpg",
+      "reelHash": "96b8a597834d79acdcfd9afc2a73ade4531b921f20333dbf52d82d5614d07191"
+    },
+    {
+      "day": "TUE",
+      "date": "2026-12-22",
+      "slug": "push-day-sheet",
+      "folder": "output/2026-12-21/tue-push-day-sheet/",
+      "hash": "de88413e54a00518d4e339939bd464be14a8974534cff1bfc291e4a22bba218e",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/reel-04.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/video.mp4",
+      "videoSeconds": 10.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/caption.md",
+      "captions": {
+        "instagram": "A push day with no flat bench. On purpose.\n\nIncline dumbbell press, cable fly, machine shoulder press, lateral raise, machine dips and overhead extension. 2 sets each, 6-10 reps, 0-1 reps left in the tank.\n\nIncline press already hits your chest hard, so flat bench is extra. Run this push day twice a week and add weight when you hit 10 reps on both sets.\n\nSave this for your next push day.\n\n#pushday #chestworkout #shoulderworkout #workoutplan #gymtips",
+        "pinned": "Would you drop flat bench from your push day? 👇",
+        "tiktok": "You don't need bench press. Copy this push day instead.\nSwipe for the rules. Save it for push day.\n#gymtok #pushday #chestday #workoutplan #gymtips"
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/reel-animated.mp4",
+      "animatedSeconds": 15.2,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/reel-voiced.mp4",
+      "voicedSeconds": 20.4,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/reel-final.mp4",
+      "finalSeconds": 18.3,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/tue-push-day-sheet/cover.jpg",
+      "reelHash": "de88413e54a00518d4e339939bd464be14a8974534cff1bfc291e4a22bba218e"
+    },
+    {
+      "day": "WED",
+      "date": "2026-12-23",
+      "slug": "abs-cut-planks",
+      "folder": "output/2026-12-21/wed-abs-cut-planks/",
+      "hash": "e73190b9062dc12d4ccc13a5c62cfa3aaa04c5a0a31334a17887e58c476198c9",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-06.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/video.mp4",
+      "videoSeconds": 16.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/caption.md",
+      "captions": {
+        "instagram": "Planks got deleted. Russian twists too.\n\nHolding still for 2 minutes won't grow your abs. Russian twists are mostly swinging. Your abs are a muscle, so train them like one: load them and add weight.\n\nCable crunch and hanging leg raise. 2 hard sets each, 6-10 reps, twice a week. You still need low body fat to see them.\n\nStill planking? Tell me why 👇\n\n#absworkout #coreworkout #cablecrunch #sixpack #gymtips",
+        "pinned": "How long is your longest plank? 👇",
+        "tiktok": "Your ab workout has 2 exercises too many. One is planks 💀\nStill planking? Tell me why.\n#gymtok #abs #absworkout #planks #gymtips"
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-animated.mp4",
+      "animatedSeconds": 22.0,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-voiced.mp4",
+      "voicedSeconds": 24.5,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/reel-final.mp4",
+      "finalSeconds": 21.9,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/wed-abs-cut-planks/cover.jpg",
+      "reelHash": "e73190b9062dc12d4ccc13a5c62cfa3aaa04c5a0a31334a17887e58c476198c9"
+    },
+    {
+      "day": "THU",
+      "date": "2026-12-24",
+      "slug": "triceps-two-exercises",
+      "folder": "output/2026-12-21/thu-triceps-two-exercises/",
+      "hash": "a7e92b7996b9d7c7234e2f3f0d7f2b6283bc96a2ae179d60f019d128de0b590f",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-06.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/video.mp4",
+      "videoSeconds": 16.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/caption.md",
+      "captions": {
+        "instagram": "Rope pushdowns are out. Skull crushers too.\n\nYour triceps grow most when they're stretched, and overhead work does that best. Kickbacks and diamond push-ups are extra work with no extra growth.\n\nOverhead extension and machine dips. 2 hard sets each, 6-10 reps, twice a week. Hit 10 reps on both sets, then add weight.\n\nRope pushdown fans, make your case 👇\n\n#tricepsworkout #armday #tricepsextension #dips #gymtips",
+        "pinned": "Rope pushdown or overhead extension for bigger triceps? 👇",
+        "tiktok": "Your triceps routine has 4 lifts too many. Pushdowns go first 💀\nMake your case in the comments.\n#gymtok #triceps #armday #tricepsworkout #gymtips"
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-animated.mp4",
+      "animatedSeconds": 22.2,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/reel-final.mp4",
+      "finalSeconds": 19.9,
+      "finalVoiced": false,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/thu-triceps-two-exercises/cover.jpg",
+      "reelHash": "a7e92b7996b9d7c7234e2f3f0d7f2b6283bc96a2ae179d60f019d128de0b590f"
+    },
+    {
+      "day": "FRI",
+      "date": "2026-12-25",
+      "slug": "christmas-full-body",
+      "folder": "output/2026-12-21/fri-christmas-full-body/",
+      "hash": "0bb128564f513d02249485e0f55dea55df213a2ef533374cfe48825ecfc3ec79",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/reel-04.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/video.mp4",
+      "videoSeconds": 10.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/caption.md",
+      "captions": {
+        "instagram": "Only one gym day this week? That's enough.\n\nLeg press, seated leg curl, incline dumbbell press, lat pulldown and lateral raise. 2 hard sets each, 0-1 reps left in the tank. In and out in under 45 minutes.\n\nOne hard full body workout keeps what you built. Don't make up missed days. Next week, back to normal.\n\nSave this for Christmas week.\n\n#fullbodyworkout #christmasworkout #holidayworkout #workoutplan #gymtips",
+        "pinned": "How many gym days are you getting this week? 👇",
+        "tiktok": "Only one gym day this week? Do these 10 sets.\n10 sets, then go eat. Save it.\n#gymtok #fullbodyworkout #christmas #workoutplan #gymtips"
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/reel-animated.mp4",
+      "animatedSeconds": 15.2,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/reel-voiced.mp4",
+      "voicedSeconds": 21.2,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/reel-final.mp4",
+      "finalSeconds": 19.0,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/fri-christmas-full-body/cover.jpg",
+      "reelHash": "0bb128564f513d02249485e0f55dea55df213a2ef533374cfe48825ecfc3ec79"
+    },
+    {
+      "day": "SAT",
+      "date": "2026-12-26",
+      "slug": "only-six-exercises",
+      "folder": "output/2026-12-21/sat-only-six-exercises/",
+      "hash": "44847d598df6e65ebab16313b0db5dc7003464745797d4e0d94fafa98a02f4c4",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-06.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/video.mp4",
+      "videoSeconds": 16.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/caption.md",
+      "captions": {
+        "instagram": "Pull-ups didn't make my list. Neither did dips.\n\nPull-ups and dips are great lifts, but the weight is you, so it's hard to add 5 lb at a time. Lat pulldown and leg press do the same job and let you pick the weight.\n\nLeg press, seated leg curl, incline dumbbell press, chest-supported row, lat pulldown and lateral raise. That's the list. Everything else is extra.\n\nWhich one do you want back? 👇\n\n#workoutplan #gymtips #latpulldown #pullups #progressiveoverload",
+        "pinned": "Pull-ups or lat pulldown? Pick one 👇",
+        "tiktok": "Your workout has 4 lifts too many. Pull-ups are one 💀\nWhich one do you want back?\n#gymtok #gymtips #pullups #workoutplan #progressiveoverload"
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-animated.mp4",
+      "animatedSeconds": 22.2,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/reel-final.mp4",
+      "finalSeconds": 19.9,
+      "finalVoiced": false,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sat-only-six-exercises/cover.jpg",
+      "reelHash": "44847d598df6e65ebab16313b0db5dc7003464745797d4e0d94fafa98a02f4c4"
+    },
+    {
+      "day": "SUN",
+      "date": "2026-12-27",
+      "slug": "shoulder-day-audit",
+      "folder": "output/2026-12-21/sun-shoulder-day-audit/",
+      "hash": "13adac2f74d8dfb834e77f54269c069adbd67d42448af944b929e8f9ca03e0d6",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/reel-05.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/video.mp4",
+      "videoSeconds": 13.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/caption.md",
+      "captions": {
+        "instagram": "I audited a classic 24-set shoulder day. 4 sets survived.\n\nOverhead press, front raise, upright row and shrugs got deleted. Your front delts already work on every press, so a front raise is extra.\n\nArnold press and lateral raise. 2 hard sets each, 6-10 reps, twice a week. Hit 10 reps on both sets, then add weight.\n\nWant your workout audited? Comment it 👇\n\n#shoulderworkout #shoulderday #lateralraise #workoutplan #gymtips",
+        "pinned": "How many sets is your shoulder day right now? 👇",
+        "tiktok": "Your 24-set shoulder day? The overhead press is out 💀\nComment your workout. Audit #3 could be yours.\n#gymtok #shoulderday #shoulderworkout #gymtips #workoutplan"
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/reel-animated.mp4",
+      "animatedSeconds": 19.0,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/reel-voiced.mp4",
+      "voicedSeconds": 23.8,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/reel-final.mp4",
+      "finalSeconds": 21.3,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-21/sun-shoulder-day-audit/cover.jpg",
+      "reelHash": "13adac2f74d8dfb834e77f54269c069adbd67d42448af944b929e8f9ca03e0d6"
+    }
+  ],
+  "skipped": []
+}
