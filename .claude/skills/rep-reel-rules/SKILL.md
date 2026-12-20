@@ -10,8 +10,9 @@ description: Rules for @repexplains animated Reels and voiceover scripts (weeks/
 - Voice: Kokoro "Deep 3" (70% am_puck + 30% am_fenrir, speed 1.15, pitch x0.93). Don't change it unless asked.
 - The posted file is `reel-final.mp4`: the voiced Reel (or the animated one if there's no voiceover) sped up
   1.12x. The owner turns on Instagram's AI label for voiced Reels and adds trending audio in the app.
-- A post without a `voice.md` entry is a warning. Voiceover test until 3 voiced and 3 silent Cuts are out: alternate them, and mark a
-  silent one with `voice: off` as the only line of its voice.md block (no warning then).
+- A post without a `voice.md` entry is a warning. Every post is voiced (owner, Dec 20 2026: both winning Cuts were voiced, so the
+  voiced vs silent test ended; post what works). `voice: off` as the only line of a voice.md block still marks a silent post
+  (no warning), but only when the owner asks for one.
 - Sounds: posts with `[cut]` or `[sheet]` get REP's scan / reject / approve sounds automatically, under the voice.
 - Length target 18-25 s. Something changes on screen about every second.
 - Animated Reels are for Instagram. TikTok gets the photo slides; don't repost the Reel there.

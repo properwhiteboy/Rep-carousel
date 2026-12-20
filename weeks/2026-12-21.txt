@@ -4,7 +4,7 @@ title: Your biceps routine has 4 curls too many.
 accent: One is the barbell curl.
 sub: (only 2 survived)
 fit: hero
-image: barbell-curl
+image: rep-tossing-barbell
 ---
 [cut]
 verdict: deleted
@@ -36,11 +36,12 @@ headline: 4 sets. **That's it.**
 - Rest: 2-3 min
 - Every week: 2 times
 - Hit 10 on both sets: Add weight
+ask: Defend barbell curls. **I'll wait.**
 ---
 [cta]
-headline: Barbell curl fans. | **Make your case.**
-body: One curl. One reason.
-action: Comment it
+headline: Bench gets cut | **Tuesday.**
+body: A push day without it. 12 sets.
+action: Follow
 fit: hero
 image: rep-stop-hand
 
@@ -50,7 +51,7 @@ title: You don't need bench press.
 accent: Copy this instead.
 sub: (12 sets. The reason is last.)
 fit: hero
-image: rep-hard-set
+image: rep-bench-taped-off
 ---
 [sheet]
 label: Screenshot this
@@ -90,13 +91,8 @@ image: plank
 verdict: deleted
 headline: Holding still **isn't training**
 - Plank: Holding still won't grow your abs
-image: plank
----
-[cut]
-verdict: deleted
-headline: Fast twists. **No load.**
 - Russian twist: Swinging does the work, not your abs
-image: russian-twist
+image: plank, russian-twist
 ---
 [cut]
 verdict: kept
@@ -113,11 +109,12 @@ headline: 4 sets. **Twice a week.**
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
 - Hit 10 on both sets: Add weight
+ask: Defend planks. **One reason.**
 ---
 [cta]
-headline: Still planking? | **Tell me why.**
-body: One reason. I'll read every one.
-action: Comment your case
+headline: Triceps get cut | **Thursday.**
+body: 4 lifts go. 2 stay.
+action: Follow
 fit: hero
 image: rep-checking-watch
 
@@ -127,7 +124,7 @@ title: Your triceps routine has 4 lifts too many.
 accent: Pushdowns go first.
 sub: (you'll miss one)
 fit: hero
-image: rope-pushdown
+image: rep-rope-in-trash
 ---
 [cut]
 verdict: deleted
@@ -159,11 +156,12 @@ headline: 4 sets. **Hard ones.**
 - Rest: 2-3 min
 - Every week: 2 times
 - Hit 10 on both sets: Add weight
+ask: Defend pushdowns. **Go on.**
 ---
 [cta]
-headline: Rope pushdown fans. | **Make your case.**
-body: One reason. Best one gets a reply.
-action: Comment it
+headline: Christmas workout | **drops Friday.**
+body: One gym day. 10 sets.
+action: Follow
 fit: hero
 image: rep-one-finger
 
@@ -173,7 +171,7 @@ title: Only one gym day this week?
 accent: Do these 10 sets.
 sub: (the last rule is the best one)
 fit: hero
-image: leg-press
+image: rep-christmas-plate
 ---
 [sheet]
 label: Screenshot this
@@ -202,11 +200,11 @@ image: rep-two-fingers-box
 
 === SAT | only-six-exercises ===
 [cover]
-title: Your workout has 4 lifts too many.
-accent: Pull-ups are one.
+title: Your workout has 4 overrated lifts.
+accent: Pull-ups went first.
 sub: (the other 3 are famous too)
 fit: hero
-image: pull-up
+image: rep-pulldown-side-eye
 ---
 [cut]
 verdict: deleted
@@ -238,11 +236,12 @@ headline: Everything else **is extra**
 - Chest-supported row: KEPT
 - Lat pulldown: KEPT
 - Lateral raise: KEPT
+ask: Defend pull-ups. **Go.**
 ---
 [cta]
-headline: Which one do you | **want back?**
-body: Pull-ups, dips, squats or deadlifts.
-action: Comment it
+headline: Shoulder day audit | **drops Sunday.**
+body: 24 sets. Overhead press is in it.
+action: Follow
 fit: hero
 image: rep-holding-paper
 
@@ -252,7 +251,7 @@ title: Your 24-set shoulder day?
 accent: Overhead press is out.
 sub: (workout audit #2)
 fit: hero
-image: rep-one-finger-barbell
+image: rep-audit-barbell
 ---
 [sheet]
 label: Workout audit #2: a classic

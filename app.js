@@ -244,7 +244,7 @@ Use lighter weights and slow down the lowering phase.`;
     explainer: ['label', 'headline', 'body', 'corner'],
     tiergroup: ['letter', 'items'],
     cut: ['verdict', 'headline', 'items'],
-    sheet: ['label', 'headline', 'items'],
+    sheet: ['label', 'headline', 'items', 'ask'],
   };
   const LIST_KEYS = new Set(['bullets', 'labels', 'items', 'image']);
   // "- " lines always belong to the slide's list, so "bullets:" / "items:" / "labels:" can be left out
@@ -643,6 +643,7 @@ Use lighter weights and slow down the lowering phase.`;
       const y = va === 'top' ? box.y : va === 'bottom' ? box.y + box.h - h : box.y + (box.h - h) / 2;
       if (opts.trim) ctx.drawImage(im, src.x, src.y, src.w, src.h, x, y, w, h);
       else ctx.drawImage(im, x, y, w, h);
+      return { x, y, w, h };
     } else if (!R.exporting) {
       // dashed placeholder (preview only), clipped to canvas
       const bx = Math.max(box.x, 24), by = box.y, bw = Math.min(box.x + box.w, W - 24) - bx;
@@ -1104,6 +1105,25 @@ Use lighter weights and slow down the lowering phase.`;
       if (f.headline) y = richBlock(ctx, f.headline, M, y, HEAD_O(104, 64, { maxLines: 2, name: 'Headline' })).bottom + 26;
       const items = f.items.slice(0, 2), n = Math.max(1, items.length), gap = 26;
       const ch = (BOTTOM + 20 - y - gap * (n - 1)) / n, kept = f.verdict === 'KEPT';
+      if (n === 1) {
+        // one item: name and reason across the top of the card, REP fills the rest, the stamp lands on him
+        const it = items[0] || { name: '', reason: '' }, pad = 40, tw = W - 2 * M - 2 * pad;
+        ctx.fillStyle = kept ? '#FFECD6' : '#EEE4D4';
+        rr(ctx, M, y, W - 2 * M, ch, 36); ctx.fill();
+        const no = HEAD_O(84, 56, { maxW: tw, maxLines: 2, balance: false, name: 'Item 1 name' });
+        const ro = BODY_O(44, 36, { maxW: tw, lh: 1.24, maxLines: 2, name: 'Item 1 reason' });
+        const nf = fitRich(ctx, it.name.toUpperCase(), no), rf = it.reason ? fitRich(ctx, it.reason, ro) : null;
+        let ty = drawLines(ctx, nf.lines, M + pad, y + pad, nf.size, no);
+        if (rf) ty = drawLines(ctx, rf.lines, M + pad, ty + 10, rf.size, ro);
+        const box = { x: M + pad, y: ty + 20, w: tw, h: y + ch - pad - ty - 20 };
+        if (box.h < 300) warn('Item 1 text leaves too little room for the image. Shorten the name or the reason.');
+        ctx.save();
+        if (!kept) ctx.globalAlpha = 0.55;
+        const r = placeImage(ctx, R, 'ex0', box, { trim: true, label: 'Exercise 1' }) || box;
+        ctx.restore();
+        stamp(ctx, f.verdict, r.x + r.w / 2, r.y + r.h * 0.6, kept ? 112 : 100, -0.14);
+        return;
+      }
       for (let i = 0; i < n; i++) {
         const cy = y + i * (ch + gap), it = items[i] || { name: '', reason: '' };
         ctx.fillStyle = kept ? '#FFECD6' : '#EEE4D4';
@@ -1130,7 +1150,10 @@ Use lighter weights and slow down the lowering phase.`;
       if (f.label) { ctx.fillStyle = C.orange; ctx.font = BODY(40, true); ctx.fillText(f.label.toUpperCase(), M, y + 34); y += 62; }
       y = richBlock(ctx, f.headline, M, y, HEAD_O(128, 72, { maxLines: 2, name: 'Headline' })).bottom + 26;
       const n = f.items.length, withImg = !!(R.slot('main') || {}).img;
-      const room = BOTTOM - y - (withImg ? 360 : 0), rh = Math.min(128, room / Math.max(1, n));
+      // ask: the comment question, under the rows
+      const ao = HEAD_O(76, 52, { maxLines: 2, name: 'Ask' }), af = f.ask ? fitRich(ctx, f.ask, ao) : null;
+      const ah = af ? 40 + af.lines.length * af.size * ao.lh : 0;
+      const room = BOTTOM - y - ah - (withImg ? 360 : 0), rh = Math.min(128, room / Math.max(1, n));
       if (rh < 74) warn('Too many rows for this sheet. Use fewer rows or drop the image.');
       f.items.forEach((it, i) => {
         const ry = y + i * rh, v = it.reason.toUpperCase(), st = v === 'DELETED' || v === 'KEPT';
@@ -1147,6 +1170,7 @@ Use lighter weights and slow down the lowering phase.`;
         ctx.textBaseline = 'alphabetic';
       });
       y += n * rh;
+      if (af) y = drawLines(ctx, af.lines, M, y + 40, af.size, ao);
       if (withImg) placeImage(ctx, R, 'main', { x: M, y: y + 24, w: W - 2 * M, h: BOTTOM - y - 24 }, { trim: true, label: 'REP image' });
     },
 
