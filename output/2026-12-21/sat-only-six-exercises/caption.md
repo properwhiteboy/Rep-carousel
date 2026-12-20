@@ -7,7 +7,7 @@ Pull-ups and dips are great lifts, but the weight is you, so it's hard to add 5 
 
 Leg press, seated leg curl, incline dumbbell press, chest-supported row, lat pulldown and lateral raise. That's the list. Everything else is extra.
 
-Which one do you want back? 👇
+Defend pull-ups in the comments 👇
 
 #workoutplan #gymtips #latpulldown #pullups #progressiveoverload
 
@@ -15,6 +15,6 @@ Which one do you want back? 👇
 Pull-ups or lat pulldown? Pick one 👇
 
 ## TikTok
-Your workout has 4 lifts too many. Pull-ups are one 💀
-Which one do you want back?
+Your workout has 4 overrated lifts. Pull-ups went first 💀
+Defend them in the comments.
 #gymtok #gymtips #pullups #workoutplan #progressiveoverload

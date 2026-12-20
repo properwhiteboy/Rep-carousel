@@ -7,7 +7,7 @@ Holding still for 2 minutes won't grow your abs. Russian twists are mostly swing
 
 Cable crunch and hanging leg raise. 2 hard sets each, 6-10 reps, twice a week. You still need low body fat to see them.
 
-Still planking? Tell me why 👇
+Defend planks in the comments 👇
 
 #absworkout #coreworkout #cablecrunch #sixpack #gymtips
 
@@ -16,5 +16,5 @@ How long is your longest plank? 👇
 
 ## TikTok
 Your ab workout has 2 exercises too many. One is planks 💀
-Still planking? Tell me why.
+Defend them in the comments.
 #gymtok #abs #absworkout #planks #gymtips

@@ -7,7 +7,7 @@
       "date": "2026-11-30",
       "slug": "biceps-tier-list",
       "folder": "output/2026-11-30/mon-biceps-tier-list/",
-      "hash": "708936af25a25adb44ff692b2b6bb1e47aa429632da839faebcee4b51057883d",
+      "hash": "51b4a42996d358e2dcb2a9cf3114314f29c6d2431faa47b5a7a6f4959b6a4171",
       "slides": [
         {
           "n": 1,
@@ -72,14 +72,14 @@
       "finalSeconds": 14.6,
       "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/mon-biceps-tier-list/cover.jpg",
-      "reelHash": "708936af25a25adb44ff692b2b6bb1e47aa429632da839faebcee4b51057883d"
+      "reelHash": "51b4a42996d358e2dcb2a9cf3114314f29c6d2431faa47b5a7a6f4959b6a4171"
     },
     {
       "day": "TUE",
       "date": "2026-12-01",
       "slug": "push-day",
       "folder": "output/2026-11-30/tue-push-day/",
-      "hash": "686640a66053c6aa8f32583c1ef08e77b340c47a0e4c164f9ad87bf8df002cf1",
+      "hash": "38697deb934bf986b706bd45f27d79ed1c83a515bad779fd4d17339cb0a8509d",
       "slides": [
         {
           "n": 1,
@@ -132,19 +132,19 @@
         "No caption: add a \"=== TUE | push-day ===\" entry to weeks/2026-11-30.captions.md."
       ],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/tue-push-day/reel-animated.mp4",
-      "animatedSeconds": 24,
+      "animatedSeconds": 24.0,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/tue-push-day/reel-final.mp4",
       "finalSeconds": 21.5,
       "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/tue-push-day/cover.jpg",
-      "reelHash": "686640a66053c6aa8f32583c1ef08e77b340c47a0e4c164f9ad87bf8df002cf1"
+      "reelHash": "38697deb934bf986b706bd45f27d79ed1c83a515bad779fd4d17339cb0a8509d"
     },
     {
       "day": "WED",
       "date": "2026-12-02",
       "slug": "triceps-quiz",
       "folder": "output/2026-11-30/wed-triceps-quiz/",
-      "hash": "f305047430e589048fd739efbe8ee1b8788a78f2a4d5a85464619dda7c8f210a",
+      "hash": "17a5b7cfad5c50c83e1c031fb5d880bfc1a7ffd420608b1a94214d2fbebc23b0",
       "slides": [
         {
           "n": 1,
@@ -209,14 +209,14 @@
       "finalSeconds": 25.2,
       "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/wed-triceps-quiz/cover.jpg",
-      "reelHash": "f305047430e589048fd739efbe8ee1b8788a78f2a4d5a85464619dda7c8f210a"
+      "reelHash": "17a5b7cfad5c50c83e1c031fb5d880bfc1a7ffd420608b1a94214d2fbebc23b0"
     },
     {
       "day": "THU",
       "date": "2026-12-03",
       "slug": "preworkout-ranked",
       "folder": "output/2026-11-30/thu-preworkout-ranked/",
-      "hash": "e5e0f5686977827e4cfe3927bd5e697f08e25cb203a9cba172c5f55e2ca01807",
+      "hash": "57e1c4a3107249865869fda6b279e2abbfe22598e35ef3bd8daee50c501eadb4",
       "slides": [
         {
           "n": 1,
@@ -288,14 +288,14 @@
       "finalSeconds": 14.4,
       "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/thu-preworkout-ranked/cover.jpg",
-      "reelHash": "e5e0f5686977827e4cfe3927bd5e697f08e25cb203a9cba172c5f55e2ca01807"
+      "reelHash": "57e1c4a3107249865869fda6b279e2abbfe22598e35ef3bd8daee50c501eadb4"
     },
     {
       "day": "FRI",
       "date": "2026-12-04",
       "slug": "bigger-arms-8-weeks",
       "folder": "output/2026-11-30/fri-bigger-arms-8-weeks/",
-      "hash": "59e21fb55bcd922717e38ae1e5dfe188115472734e6f08d7af94db84bc6a5caf",
+      "hash": "7dd114f986f2281ea708f36823fadd08c765399261d8979748ce5ea69f0dea71",
       "slides": [
         {
           "n": 1,
@@ -353,7 +353,7 @@
       "finalSeconds": 22.6,
       "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-11-30/fri-bigger-arms-8-weeks/cover.jpg",
-      "reelHash": "59e21fb55bcd922717e38ae1e5dfe188115472734e6f08d7af94db84bc6a5caf"
+      "reelHash": "7dd114f986f2281ea708f36823fadd08c765399261d8979748ce5ea69f0dea71"
     }
   ],
   "skipped": []
