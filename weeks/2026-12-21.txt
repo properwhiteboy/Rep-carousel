@@ -4,7 +4,7 @@ title: Your biceps routine has 4 curls too many.
 accent: One is the barbell curl.
 sub: (only 2 survived)
 fit: hero
-image: barbell-curl
+image: rep-tossing-barbell
 ---
 [cut]
 verdict: deleted
@@ -51,7 +51,7 @@ title: You don't need bench press.
 accent: Copy this instead.
 sub: (12 sets. The reason is last.)
 fit: hero
-image: rep-hard-set
+image: rep-bench-taped-off
 ---
 [sheet]
 label: Screenshot this
@@ -124,7 +124,7 @@ title: Your triceps routine has 4 lifts too many.
 accent: Pushdowns go first.
 sub: (you'll miss one)
 fit: hero
-image: rope-pushdown
+image: rep-rope-in-trash
 ---
 [cut]
 verdict: deleted
@@ -171,7 +171,7 @@ title: Only one gym day this week?
 accent: Do these 10 sets.
 sub: (the last rule is the best one)
 fit: hero
-image: leg-press
+image: rep-christmas-plate
 ---
 [sheet]
 label: Screenshot this
@@ -204,7 +204,7 @@ title: Your workout has 4 overrated lifts.
 accent: Pull-ups went first.
 sub: (the other 3 are famous too)
 fit: hero
-image: pull-up
+image: rep-pulldown-side-eye
 ---
 [cut]
 verdict: deleted
@@ -251,7 +251,7 @@ title: Your 24-set shoulder day?
 accent: Overhead press is out.
 sub: (workout audit #2)
 fit: hero
-image: rep-one-finger-barbell
+image: rep-audit-barbell
 ---
 [sheet]
 label: Workout audit #2: a classic
