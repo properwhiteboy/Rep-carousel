@@ -36,7 +36,7 @@ headline: 4 sets. **That's it.**
 - Rest: 2-3 min
 - Every week: 2 times
 - Hit 10 on both sets: Add weight
-ask: Which curl do you **want back?**
+ask: Defend barbell curls. **I'll wait.**
 ---
 [cta]
 headline: Bench gets cut | **Tuesday.**
@@ -109,7 +109,7 @@ headline: 4 sets. **Twice a week.**
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
 - Hit 10 on both sets: Add weight
-ask: Still planking? **Tell me why.**
+ask: Defend planks. **One reason.**
 ---
 [cta]
 headline: Triceps get cut | **Thursday.**
@@ -121,8 +121,8 @@ image: rep-checking-watch
 === THU | triceps-two-exercises ===
 [cover]
 title: Your triceps routine has 4 lifts too many.
-accent: Pushdowns go first.
-sub: (you'll miss one)
+accent: You'll miss one.
+sub: (2 survived)
 fit: hero
 image: rope-pushdown
 ---
@@ -156,7 +156,7 @@ headline: 4 sets. **Hard ones.**
 - Rest: 2-3 min
 - Every week: 2 times
 - Hit 10 on both sets: Add weight
-ask: Pushdown fans. **Make your case.**
+ask: Defend pushdowns. **Go on.**
 ---
 [cta]
 headline: Christmas workout | **drops Friday.**
@@ -236,7 +236,7 @@ headline: Everything else **is extra**
 - Chest-supported row: KEPT
 - Lat pulldown: KEPT
 - Lateral raise: KEPT
-ask: Which one do you **want back?**
+ask: Defend pull-ups. **Go.**
 ---
 [cta]
 headline: Shoulder day audit | **drops Sunday.**
