@@ -121,8 +121,8 @@ image: rep-checking-watch
 === THU | triceps-two-exercises ===
 [cover]
 title: Your triceps routine has 4 lifts too many.
-accent: You'll miss one.
-sub: (2 survived)
+accent: Pushdowns go first.
+sub: (you'll miss one)
 fit: hero
 image: rope-pushdown
 ---
@@ -200,7 +200,7 @@ image: rep-two-fingers-box
 
 === SAT | only-six-exercises ===
 [cover]
-title: Your workout has 4 lifts too many.
+title: Your full body day has 4 lifts too many.
 accent: Pull-ups are one.
 sub: (the other 3 are famous too)
 fit: hero
