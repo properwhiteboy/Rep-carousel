@@ -200,8 +200,8 @@ image: rep-two-fingers-box
 
 === SAT | only-six-exercises ===
 [cover]
-title: Your full body day has 4 lifts too many.
-accent: Pull-ups are one.
+title: Your workout has 4 overrated lifts.
+accent: Pull-ups went first.
 sub: (the other 3 are famous too)
 fit: hero
 image: pull-up
