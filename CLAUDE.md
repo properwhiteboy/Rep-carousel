@@ -77,7 +77,7 @@ name, rating 0–5 halves ok, reason), `[tier]` (letter, verdict), `[tiergroup]`
 `- Name: reason`, 1–4), `[reference]` (headline, number, breakdown, labels 1–4), `[cta]` (headline, body,
 action), `[explainer]` (label, headline, body, corner),
 `[cut]` (verdict deleted|kept, headline, 1-2 items as `- Name: reason`), `[sheet]` (label, headline, 1-8 rows as `- Name: value`;
-value DELETED / KEPT draws a stamp; optional image). `[cover]` and `[cta]` take `fit: hero`.
+value DELETED / KEPT draws a stamp; optional image; optional `ask:` = comment question under the rows). `[cover]` and `[cta]` take `fit: hero`.
 Text rules in every field: ` | ` forces a line break; a number keeps the next word on its line
 (`NUMBER_TOKEN`); an emoji never starts a line (`EMOJI_ONLY`); typed U+00A0 keeps words together.
 The parser (`parse`) reports line numbers, unknown types, misspelled fields ("did you mean"), missing
@@ -130,6 +130,9 @@ required fields (`REQUIRED`), bad ratings, tier letters, `fit` and `corner` valu
   at most 400px tall, sub 46px. `[cta]` hero = centred headline, body 48px, action as an orange pill, big REP. In the Reel the hero
   hook shows everything from frame 0 (`hook_hero`), punch-in then slow zoom.
 - `[cut]` cards: image left (55% opacity when deleted) with a tilted stamp, name and reason right. Reel: stamps land one by one.
+  One item (Dec 20 2026): name and reason across the top of the card, the image fills the rest, the stamp lands on REP
+  (app `cut` n === 1, Reel `cut_one`).
+- `[sheet]` `ask:` (Dec 20 2026): the comment question in headline type under the rows; rows shrink to make room (app and Reel).
   `sfx()` places REP's scan / reject / approve sounds (synthesised in `sfx_sound`), mixed under the voice.
 - `voice: off` in a voice.md block = silent on purpose: sounds only, no warning.
 

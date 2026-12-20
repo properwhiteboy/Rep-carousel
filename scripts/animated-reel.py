@@ -480,6 +480,7 @@ class StoryReel(Reel):
         c = canvas(); self.dots(c, idx); kept = s.get('verdict', '').strip().lower() == 'kept'
         y = self.head_at(c, t, 300, s.get('headline', ''), 112, 2) + 22
         items = s['items'][:2]; n = max(1, len(items)); gap = 26; ch = int((1505 - y - gap * (n - 1)) / n); at = self.stamp_at(n, dur)
+        if len(items) == 1: return self.cut_one(c, t, s, items[0], y, ch, at[0], kept)
         for i, it in enumerate(items):
             name, _, reason = it.partition(':'); p = eo(prog(t, 0.1 + i * 0.12, 0.35))
             if p <= 0: continue
@@ -507,6 +508,31 @@ class StoryReel(Reel):
                 put(c, st, 305 + shake, cy + ch * 0.72, 1.7 - 0.7 * q, clamp(q * 2))
         return c
 
+    def cut_one(self, c, t, s, it, y, ch, at, kept):
+        """[cut] with one item: name and reason across the top of the card, REP fills the rest, the stamp lands on him."""
+        name, _, reason = it.partition(':'); p = eo(prog(t, 0.1, 0.35))
+        if p <= 0: return c
+        hit = t >= at; shake = int(9 * math.sin(t * 95) * (1 - prog(t, at, 0.25))) if hit else 0
+        card = Image.new('RGBA', (880, ch), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
+        cd.rounded_rectangle((0, 0, 879, ch - 1), 36, fill=(HL if kept else CARD) + (255,))
+        nf_s = 80
+        while nf_s > 52 and len(wrap(cd, clean(name).upper(), F(ANTON, nf_s), 800)) > 2: nf_s -= 4
+        ty = 36
+        for x in wrap(cd, clean(name).upper(), F(ANTON, nf_s), 800)[:2]: cd.text((40, ty - nf_s * 0.12), x, font=F(ANTON, nf_s), fill=CHAR); ty += nf_s * 1.16
+        if reason.strip():
+            ty += 8
+            for x in wrap(cd, clean(reason), F(INTER, 40), 800)[:2]: cd.text((40, ty), x, font=F(INTER, 40), fill=GRAY); ty += 40 * 1.26
+        im = IMG(s['images'][0]) if s['images'] else None; top = ty + 20; bh = ch - 36 - top; sy = top + bh * 0.6
+        if im is not None and bh > 80:
+            r = fit(im, 800, int(bh)); sy = top + (bh - r.height) / 2 + r.height * 0.6
+            put(card, r, 440, top + bh / 2, 1.0 if kept else 0.96 + 0.04 * (1 - prog(t, at, 0.2)), 0.55 if hit and not kept else 1.0)
+        if p < 1: card.putalpha(card.split()[3].point(lambda v: int(v * p)))
+        c.alpha_composite(card, (max(0, 80 + int((1 - p) * 500) + shake), int(y)))
+        if hit:
+            q = eo(prog(t, at, 0.16)); st = stamp_layer('KEPT' if kept else 'DELETED', 104, OR if kept else CHAR)
+            put(c, st, 520 + shake, y + sy, 1.7 - 0.7 * q, clamp(q * 2))
+        return c
+
     def sheet_scene(self, t, idx, s, dur):
         """[sheet]: the whole workout (or an audit with DELETED / KEPT rows) on one screen, row by row."""
         c = canvas(); self.dots(c, idx); y = 300
@@ -514,7 +540,9 @@ class StoryReel(Reel):
             l = tlayer(clean(s['label']).upper(), F(INTERB, 40), OR); put(c, l, 80 + l.width / 2, y + 16); y += 56
         y = self.head_at(c, t, y, s.get('headline', ''), 124, 2) + 24
         items = s['items'][:8]; n = max(1, len(items)); im = IMG(s['images'][0]) if s['images'] else None
-        rh = min(130, (1505 - y - (330 if im is not None else 0)) / n)
+        ask = self.head_lines(s['ask'], 76) if s.get('ask') else []
+        ah = 40 + sum(rich_layer(l, F(ANTON, 76)).height + 12 for l in ask) if ask else 0
+        rh = min(130, (1505 - y - ah - (330 if im is not None else 0)) / n)
         for i, it in enumerate(items):
             name, _, val = it.partition(':'); name, val = clean(name), clean(val).upper(); ry = y + i * rh; st = val in ('DELETED', 'KEPT')
             p = eo(prog(t, 0.1 + i * 0.1, 0.3)); land = self.row_at(i, n, dur) if st else 0.2 + i * 0.1
@@ -527,6 +555,13 @@ class StoryReel(Reel):
             if vl is not None and t >= land:
                 q = eo(prog(t, land, 0.15)); put(row, vl, 880 - 22 - vl.width / 2, rh / 2, (1.5 - 0.5 * q) if st else 1.0, clamp(q * 2) if st else 1.0)
             put(c, row, 520 - 50 * (1 - p), ry + rh / 2, 1.0, p)
+        if ask:
+            ay = y + n * rh + 40; a0 = 0.2 + n * 0.1 + 0.3
+            for k, ln in enumerate(ask):
+                l = rich_layer(ln, F(ANTON, 76)); p = eo(prog(t, a0 + k * 0.08, 0.3))
+                if p > 0: put(c, l, 80 + l.width / 2 - 40 * (1 - p), ay + l.height / 2, 1.0, p)
+                ay += l.height + 12
+            y += ah
         if im is not None:
             top = y + n * rh + 24; r = fit(im, 700, 1505 - top); glow(c, 520, int((top + 1505) / 2), 380, int((1505 - top) / 2), 1)
             put(c, r, 520, (top + 1505) / 2, 0.95 + 0.05 * clamp(t / 4))

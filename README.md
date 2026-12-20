@@ -168,7 +168,9 @@ items start at 52px instead of 40px. If at least one image is set, the grid is d
 
 `[cover]` and `[cta]` take `fit: hero`: REP fills at least half the slide with an orange glow behind him.
 
-`[cut]` stamps exercises DELETED or KEPT (1 or 2 per slide), `[sheet]` puts a whole workout or audit on one slide:
+`[cut]` stamps exercises DELETED or KEPT (1 or 2 per slide; with 1, the name and reason run across the top and the
+image fills the rest of the card with the stamp on it). `[sheet]` puts a whole workout or audit on one slide; the optional
+`ask:` line is the comment question, drawn in headline type under the rows:
 
 ```
 [cut]
@@ -182,6 +184,7 @@ label: Screenshot this
 headline: The whole **upper day**
 - Incline DB press: 2 x 6-10
 - Cable fly, 4 sets: KEPT
+ask: Which one do you **want back?**
 ```
 
 `[explainer]` takes an optional `corner`: `right` (default) or `left` puts a small REP image in that

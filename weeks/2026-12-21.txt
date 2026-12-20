@@ -36,11 +36,12 @@ headline: 4 sets. **That's it.**
 - Rest: 2-3 min
 - Every week: 2 times
 - Hit 10 on both sets: Add weight
+ask: Which curl do you **want back?**
 ---
 [cta]
-headline: Barbell curl fans. | **Make your case.**
-body: One curl. One reason.
-action: Comment it
+headline: Bench gets cut | **Tuesday.**
+body: A push day without it. 12 sets.
+action: Follow
 fit: hero
 image: rep-stop-hand
 
@@ -90,13 +91,8 @@ image: plank
 verdict: deleted
 headline: Holding still **isn't training**
 - Plank: Holding still won't grow your abs
-image: plank
----
-[cut]
-verdict: deleted
-headline: Fast twists. **No load.**
 - Russian twist: Swinging does the work, not your abs
-image: russian-twist
+image: plank, russian-twist
 ---
 [cut]
 verdict: kept
@@ -113,11 +109,12 @@ headline: 4 sets. **Twice a week.**
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
 - Hit 10 on both sets: Add weight
+ask: Still planking? **Tell me why.**
 ---
 [cta]
-headline: Still planking? | **Tell me why.**
-body: One reason. I'll read every one.
-action: Comment your case
+headline: Triceps get cut | **Thursday.**
+body: 4 lifts go. 2 stay.
+action: Follow
 fit: hero
 image: rep-checking-watch
 
@@ -159,11 +156,12 @@ headline: 4 sets. **Hard ones.**
 - Rest: 2-3 min
 - Every week: 2 times
 - Hit 10 on both sets: Add weight
+ask: Pushdown fans. **Make your case.**
 ---
 [cta]
-headline: Rope pushdown fans. | **Make your case.**
-body: One reason. Best one gets a reply.
-action: Comment it
+headline: Christmas workout | **drops Friday.**
+body: One gym day. 10 sets.
+action: Follow
 fit: hero
 image: rep-one-finger
 
@@ -238,11 +236,12 @@ headline: Everything else **is extra**
 - Chest-supported row: KEPT
 - Lat pulldown: KEPT
 - Lateral raise: KEPT
+ask: Which one do you **want back?**
 ---
 [cta]
-headline: Which one do you | **want back?**
-body: Pull-ups, dips, squats or deadlifts.
-action: Comment it
+headline: Shoulder day audit | **drops Sunday.**
+body: 24 sets. Overhead press is in it.
+action: Follow
 fit: hero
 image: rep-holding-paper
 
