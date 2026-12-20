@@ -10,8 +10,15 @@ Syntax: CLAUDE.md "Slide types and syntax" and README "Slide syntax". Week files
 
 ## Pick the format (Dec 17, 2026 to Jan 15, 2027: only these three)
 - **The Cut** (4 a week): one muscle, the usual exercises, REP deletes most of them. `[cover]` hero, 1-2 `[cut]` deleted, 1-2 `[cut]`
-  kept, one `[sheet]` with how to run it, `[cta]` hero. The most painful deletion goes on slide 2. Ask: an opinion on ONE exercise.
-  The number on the cover must equal the exercises deleted.
+  kept, one `[sheet]` with how to run it, `[cta]` hero. The number on the cover must equal the exercises deleted.
+  Cut standard (owner, Dec 20 2026):
+  1. Max 6 slides.
+  2. Slide 2 is a `[cut]` deleted with 2 exercises, one of them the lift named on the cover (the most painful deletion).
+  3. The comment question goes on the `[sheet]`, under the workout, as `ask:` (an opinion on ONE exercise:
+     `ask: Which curl do you **want back?**`). One line: it wraps badly at 2.
+  4. The `[cta]` teases the next post and asks for the follow: `headline: Triceps get cut | **Thursday.**`, a short body,
+     `action: Follow`. Keep each headline line short: the Reel's end scene breaks long lines badly ("Bench gets cut", not "Bench press gets cut").
+  5. A `[cut]` with 1 item fills its card with REP and the stamp lands on him (renderer). Prefer 2 items per `[cut]` anyway.
 - **The Sheet** (2 a week): one complete workout on one screenshot-worthy `[sheet]`, then a short rules `[sheet]`. Ask: save.
 - **The Audit** (1 a week, Sunday): REP stamps a whole workout line by line in a `[sheet]` (`- Barbell bench, 5 sets: DELETED`), one
   deadpan `[explainer]` line, then what's left. Use a follower's comment when there is one; otherwise a "classic" made-up
@@ -44,7 +51,7 @@ text, cut the line. `[cut]` reasons 8 words or fewer.
 - Concrete numbers, pounds not kg, no jargon a newcomer wouldn't get, no hedge words.
 - 4-7 slides. Slide 2 stands alone as a second cover.
 - End with ONE ask in `[cta]` `action:`: save, comment a keyword (SPLIT for program posts), or follow for the
-  next one. Two asks = none.
+  next one. Two asks = none. Exception, the Cut standard: the comment question sits on the `[sheet]` and the `[cta]` asks for the follow.
 
 ## Images
 - Only names that exist in `library/` (matched loosely: see CLAUDE.md "Weekly pipeline"). Check with

@@ -132,8 +132,8 @@ required fields (`REQUIRED`), bad ratings, tier letters, `fit` and `corner` valu
 - `[cut]` cards: image left (55% opacity when deleted) with a tilted stamp, name and reason right. Reel: stamps land one by one.
   One item (Dec 20 2026): name and reason across the top of the card, the image fills the rest, the stamp lands on REP
   (app `cut` n === 1, Reel `cut_one`).
-- `[sheet]` `ask:` (Dec 20 2026): the comment question in headline type under the rows; rows shrink to make room (app and Reel).
   `sfx()` places REP's scan / reject / approve sounds (synthesised in `sfx_sound`), mixed under the voice.
+- `[sheet]` `ask:` (Dec 20 2026): the comment question in headline type under the rows; rows shrink to make room (app and Reel).
 - `voice: off` in a voice.md block = silent on purpose: sounds only, no warning.
 
 ## App features to keep working
