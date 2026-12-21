@@ -1,4 +1,4 @@
-# TUE | push-day-sheet
+# FRI | push-day-sheet
 
 ## Instagram
 A push day with no flat bench. On purpose.

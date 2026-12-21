@@ -1,4 +1,4 @@
-# FRI | christmas-full-body
+# TUE | christmas-full-body
 
 ## Instagram
 Only one gym day this week? That's enough.
