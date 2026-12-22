@@ -846,7 +846,7 @@ Use lighter weights and slow down the lowering phase.`;
         y = drawLines(ctx, s.lines, W / 2, y, size, { font: HEAD, lh, color: s.color, boldColor: s.color, align: 'center', ascent: 0.86 });
       }
       if (hero) {
-        if (f.sub) y = richBlock(ctx, f.sub.trim().replace(/^\(|\)$/g, ''), W / 2, y + 14, BODY_O(46, 36, { font: (s) => BODY(s, true), lh: 1.2, maxLines: 1, align: 'center', name: 'Sub line' })).bottom;
+        if (f.sub) y = richBlock(ctx, f.sub.trim().replace(/^\(|\)$/g, ''), W / 2, y + 14, BODY_O(54, 38, { font: (s) => BODY(s, true), color: C.charcoal, lh: 1.2, maxLines: 1, align: 'center', name: 'Sub line' })).bottom;
         heroImage(ctx, R, Math.min(y + 24, H / 2), 'Cover image');
         return;
       }
@@ -1111,7 +1111,7 @@ Use lighter weights and slow down the lowering phase.`;
         ctx.fillStyle = kept ? '#FFECD6' : '#EEE4D4';
         rr(ctx, M, y, W - 2 * M, ch, 36); ctx.fill();
         const no = HEAD_O(84, 56, { maxW: tw, maxLines: 2, balance: false, name: 'Item 1 name' });
-        const ro = BODY_O(44, 36, { maxW: tw, lh: 1.24, maxLines: 2, name: 'Item 1 reason' });
+        const ro = BODY_O(44, 36, { font: (s) => `600 ${s}px Inter, system-ui, sans-serif`, color: C.charcoal, maxW: tw, lh: 1.24, maxLines: 2, name: 'Item 1 reason' });
         const nf = fitRich(ctx, it.name.toUpperCase(), no), rf = it.reason ? fitRich(ctx, it.reason, ro) : null;
         let ty = drawLines(ctx, nf.lines, M + pad, y + pad, nf.size, no);
         if (rf) ty = drawLines(ctx, rf.lines, M + pad, ty + 10, rf.size, ro);
@@ -1135,7 +1135,7 @@ Use lighter weights and slow down the lowering phase.`;
         ctx.restore();
         const tx = M + iw + 36, tw = W - M - 30 - tx;
         const no = HEAD_O(84, 48, { maxW: tw, maxLines: 3, balance: false, name: `Item ${i + 1} name` });
-        const ro = BODY_O(44, 38, { maxW: tw, lh: 1.24, maxLines: 4, name: `Item ${i + 1} reason` });
+        const ro = BODY_O(44, 36, { font: (s) => `600 ${s}px Inter, system-ui, sans-serif`, color: C.charcoal, maxW: tw, lh: 1.24, maxLines: 4, name: `Item ${i + 1} reason` });
         const nf = fitRich(ctx, it.name.toUpperCase(), no), rf = it.reason ? fitRich(ctx, it.reason, ro) : null;
         const th = nf.lines.length * nf.size * no.lh + (rf ? 14 + rf.lines.length * rf.size * ro.lh : 0);
         if (th > ch - 30) warn(`Item ${i + 1} is too tall for its card. Shorten the name or the reason.`);
@@ -1177,7 +1177,7 @@ Use lighter weights and slow down the lowering phase.`;
     cta(ctx, f, R) {
       if (f.fit === 'hero') {
         let y = richBlock(ctx, hint(R, f.headline, 'Headline'), W / 2, TOP - 10, HEAD_O(136, 80, { maxLines: 2, align: 'center', name: 'Headline' })).bottom + 16;
-        if (f.body) y = richBlock(ctx, f.body, W / 2, y, BODY_O(48, 40, { lh: 1.28, maxLines: 2, align: 'center', name: 'Body' })).bottom + 22;
+        if (f.body) y = richBlock(ctx, f.body, W / 2, y, BODY_O(56, 42, { font: (s) => BODY(s, true), color: C.charcoal, lh: 1.24, maxLines: 2, align: 'center', name: 'Body' })).bottom + 22;
         if (f.action) {
           const t = f.action.replace(/\*\*/g, '');
           let z = 56; for (; z > 36; z -= 2) { ctx.font = BODY(z, true); if (ctx.measureText(t).width <= W - 2 * M - 90) break; }
