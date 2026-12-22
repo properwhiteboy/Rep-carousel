@@ -53,5 +53,14 @@ tested exactly what the line says (same numbers, same muscle). When a lift is de
 never "bad" or "useless".
 
 Lead magnet: comment **SPLIT** for REP's Simple Split, a free 4-day upper/lower program
-(Upper A, Lower A, rest, Upper B, Lower B). Offer it on at most 1 post a week (a Sheet). Cuts and
-Audits ask for an opinion or a workout instead.
+(Upper A, Lower A, rest, Upper B, Lower B). Not used as a post's ask while the follow ending below is locked.
+
+## Locked ending (owner, Dec 22 2026)
+Every post, every format (Cut, Sheet, Audit), ends with the same single ask: follow, with a reason tied to the next post.
+- Pattern: "[Tomorrow or the day] [what the next post does to their workout]. Follow so you don't miss it."
+- Example: "Tomorrow your shoulder day loses one. Follow so you don't miss it."
+- The reason names the real next post on the calendar. Never promise a post that isn't planned; if the next one isn't
+  picked yet, ask the owner.
+- Never a save, comment, share or SPLIT ask, and no line pointing at a pinned sheet.
+- The caption's last line matches the last slide word for word.
+- Run it 2 weeks unchanged. Only the owner changes it, after checking the numbers. Until then this beats any other ask rule.

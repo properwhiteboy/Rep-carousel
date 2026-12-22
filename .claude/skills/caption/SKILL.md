@@ -10,8 +10,8 @@ Load rep-voice, rep-hooks and rep-caption-rules.
 
 1. Resolve the week and day (rep-weekly-workflow). Read that post's slides in `weeks/<monday>.txt` and
    its voice lines.
-2. Ask one tappable question only if the ask is unclear (save / comment SPLIT / follow for part 2);
-   otherwise use the post's `[cta]` action.
+2. The ask is the locked follow ending (rep-voice), word for word the post's `[cta]`. If the `[cta]` asks for anything
+   else, say so and offer the follow version. Ask one tappable question only if the next post isn't planned.
 3. Write the three sections. Run the caption self-check (125-character line 1, one ask, up to 5 hashtags,
    no links, no AI tells, no hedge words, pounds, normal capitals, nothing identifying).
 4. Write or replace the post's block in `weeks/<monday>.captions.md` (create the file with all three

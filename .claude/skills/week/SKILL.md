@@ -17,7 +17,7 @@ rep-weekly-workflow first and follow them.
    Ask as tappable questions, up to 4 per call (two calls for 7 days), 3 options per day, the
    recommended one first and labelled "(Recommended)". Keep the format mix rule.
 4. Per post, in day order: ask 2-4 tappable questions about the owner's take on each point (the main claim,
-   what goes on each point or tier, the surprise, the ending/ask). Options should be real, specific
+   what goes on each point or tier, the surprise; the ending is locked, see rep-voice). Options should be real, specific
    positions, including one spicier option. One AskUserQuestion call per post.
 5. Write `weeks/<monday>.txt` (all 7 posts), `weeks/<monday>.voice.md` (a voice entry for every post) and
    `weeks/<monday>.captions.md` (every post) using the owner's answers.
