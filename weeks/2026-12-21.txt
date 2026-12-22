@@ -109,11 +109,11 @@ headline: 4 sets. **Twice a week.**
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
 - Hit 10 on both sets: Add weight
-ask: Thursday I delete **the triceps exercise you do most.** Follow so you don't miss it.
+ask: I know which **triceps lifts waste your time.** Follow before your next arm day.
 ---
 [cta]
-headline: Thursday I delete **the triceps exercise you do most.**
-body: Follow so you don't miss it.
+headline: I know which **triceps lifts waste your time.**
+body: Follow before your next arm day.
 action: Follow
 fit: hero
 image: rep-checking-watch
@@ -156,11 +156,11 @@ headline: 4 sets. **Hard ones.**
 - Rest: 2-3 min
 - Every week: 2 times
 - Hit 10 on both sets: Add weight
-ask: Saturday I delete **the back exercise you brag about.** Follow so you don't miss it.
+ask: I know which **push day lifts waste your time.** Follow before your next push day.
 ---
 [cta]
-headline: Saturday I delete **the back exercise you brag about.**
-body: Follow so you don't miss it.
+headline: I know which **push day lifts waste your time.**
+body: Follow before | your next push day.
 action: Follow
 fit: hero
 image: rep-one-finger
@@ -182,7 +182,7 @@ headline: The whole **push day**
 - Lateral raise: 2 x 6-10
 - Machine dips: 2 x 6-10
 - Overhead extension: 2 x 6-10
-ask: Save this for **Monday.** You'll want it mid-workout.
+ask: I know which **back lifts waste your time.** Follow before your next back day.
 ---
 [sheet]
 label: The rules
@@ -194,9 +194,9 @@ headline: 12 sets. **All hard.**
 - Flat bench: DELETED
 ---
 [cta]
-headline: Save this for **Monday.**
-body: You'll want it mid-workout.
-action: Save
+headline: I know which **back lifts waste your time.**
+body: Follow before your next back day.
+action: Follow
 fit: hero
 image: rep-thumbs-up
 
@@ -238,11 +238,11 @@ headline: Everything else **is extra**
 - Chest-supported row: KEPT
 - Lat pulldown: KEPT
 - Lateral raise: KEPT
-ask: Sunday I delete **the shoulder press you do every week.** Follow so you don't miss it.
+ask: I know which **shoulder lifts waste your time.** Follow before your next shoulder day.
 ---
 [cta]
-headline: Sunday I delete **the shoulder press you do every week.**
-body: Follow so you don't miss it.
+headline: I know which **shoulder lifts waste your time.**
+body: Follow before | your next shoulder day.
 action: Follow
 fit: hero
 image: rep-holding-paper
@@ -279,11 +279,11 @@ headline: 4 sets. **Delts covered.**
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
 - Every week: 2 times
-ask: Comment **your workout.** Only one gets audited next Sunday.
+ask: I know which **lifts waste your time.** Follow before your next workout.
 ---
 [cta]
-headline: Comment **your workout.**
-body: Only one gets audited next Sunday.
-action: Comment
+headline: I know which **lifts waste your time.**
+body: Follow before your next workout.
+action: Follow
 fit: hero
 image: rep-clipboard

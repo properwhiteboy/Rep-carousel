@@ -47,6 +47,8 @@ description: REP's voice, brand, beliefs and how to talk to the owner of @repexp
 5. Run a program 8 weeks. No program hopping.
 6. Protein 0.8 g per lb of bodyweight, then prioritize carbs.
 7. Simple wins.
+8. "Stop looking for the next big workout or exercise." (owner's words, Dec 22 2026: what most lifters get wrong. Use it as the
+   reason behind a deletion or a line in a rules `[sheet]`, not on every post.)
 
 Evidence rule: rankings and deletions are REP's verdict, so say them as opinions he stands behind. Name a study only when it
 tested exactly what the line says (same numbers, same muscle). When a lift is deleted, the reason is "not needed for size here",
@@ -56,11 +58,16 @@ Lead magnet: comment **SPLIT** for REP's Simple Split, a free 4-day upper/lower 
 (Upper A, Lower A, rest, Upper B, Lower B). Not used as a post's ask while the follow ending below is locked.
 
 ## Locked ending (owner, Dec 22 2026)
-Every post, every format (Cut, Sheet, Audit), ends with the same single ask: follow, with a reason tied to the next post.
-- Pattern: "[Tomorrow or the day] [what the next post does to their workout]. Follow so you don't miss it."
-- Example: "Tomorrow your shoulder day loses one. Follow so you don't miss it."
-- The reason names the real next post on the calendar. Never promise a post that isn't planned; if the next one isn't
-  picked yet, ask the owner.
+Every post, every format (Cut, Sheet, Audit), ends with the same single ask: follow, because REP knows
+what to delete, tied to the next post's muscle or day.
+- Pattern: "I know which [next post's muscle or day] lifts waste your time. Follow before your next [that] day."
+- Example: "I know which triceps lifts waste your time. Follow before your next arm day."
+- No "tomorrow" and no dates: people see a post days after it goes up, and the ending has to still work.
+- The ending claims knowledge, so the slides prove it: every post has one specific "why" from the owner (which exercises to
+  delete, building a workout, form and feeling the muscle, when to add weight). Ask for it; never invent it. Prove it with the
+  reason only: no credentials, job or anything that identifies the owner.
+- The reason names the real next post on the calendar. If the next one isn't picked yet, use
+  "I know which lifts waste your time. Follow before your next workout."
 - Never a save, comment, share or SPLIT ask, and no line pointing at a pinned sheet.
 - The caption's last line matches the last slide word for word.
 - Run it 2 weeks unchanged. Only the owner changes it, after checking the numbers. Until then this beats any other ask rule.

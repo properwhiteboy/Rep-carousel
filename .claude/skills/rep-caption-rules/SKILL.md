@@ -20,10 +20,10 @@ description: Caption rules for @repexplains (IG caption, pinned comment, TikTok 
 
 ## 10/10 call to action (owner, Dec 21 2026)
 Every ask has all 5: (1) one action only, never "follow, comment and save" together; (2) a payoff, exactly what they
-get ("Thursday I delete the triceps exercise you do most", not "more tips"); (3) a when, a day or a date; (4) a sting,
-missing it feels like losing out ("Follow so you don't miss it."); (5) easy, one tap.
-Locked for every format (rep-voice "Locked ending"): follow, with a reason tied to the next post.
-"Tomorrow your shoulder day loses one. Follow so you don't miss it."
+get ("I know which triceps lifts waste your time", not "more tips"); (3) a when, their next workout, never a date; (4) a sting,
+missing it feels like losing out; (5) easy, one tap.
+Locked for every format (rep-voice "Locked ending"): follow, because REP knows what to delete.
+"I know which triceps lifts waste your time. Follow before your next arm day."
 No save, comment or SPLIT ask, and no line pointing at a pinned sheet.
 The same words sit on the last slide and under the workout on the `[sheet]` (rep-slides). Write it without `**`.
 
@@ -49,14 +49,14 @@ Same `=== DAY | slug ===` headers as the week file. Under each, three `##` secti
 Your second set isn't weak. Your rest is.
 ...
 #legday #gymtips #restbetweensets
-Tomorrow your shoulder day loses one. Follow so you don't miss it.
+I know which triceps lifts waste your time. Follow before your next arm day.
 
 ## Pinned comment
-Tomorrow your shoulder day loses one. Follow so you don't miss it.
+I know which triceps lifts waste your time. Follow before your next arm day.
 
 ## TikTok
 Your 90-second rest is too short. Set two proves it.
 #gymtok #legday #gymtips
-Tomorrow your shoulder day loses one. Follow so you don't miss it.
+I know which triceps lifts waste your time. Follow before your next arm day.
 ```
 CI copies each post's block into `output/<week>/<day>-<slug>/caption.md` for REP Master.

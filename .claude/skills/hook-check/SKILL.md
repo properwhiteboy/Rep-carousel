@@ -19,7 +19,7 @@ Load rep-voice, rep-hooks and rep-cover-rules first. This is a check: change not
 6. **Carousel:** look at slide-01 and slide-02 side by side. Slide 2 must show the cover's promised lift big, with its
    stamp, readable in 2 seconds. Every slide has one big line and no small gray text. The winner is on the
    second-to-last slide.
-7. **Call to action:** one action, a payoff for the viewer, a day, a reason not to miss it, one tap or one word.
+7. **Call to action:** one action, a payoff for the viewer, a "when" (their next workout, no dates), a reason not to miss it, one tap.
    It appears on the `[sheet]` slide and the last slide, and the caption's last line matches (rep-slides
    "10/10 call to action").
 
@@ -52,7 +52,7 @@ Load rep-voice, rep-hooks and rep-cover-rules first. This is a check: change not
      gray, the `[cta]` body all count as small gray text: name each one). The winner (what's kept, the workout, or the
      answer) is on the second-to-last slide. Formats without a lift on the cover (Sheet, Audit): slide 2 must deliver
      the cover's promise big instead; say what you judged.
-   - **Call to action:** check all 5 parts (one action, payoff, a day, a sting, one tap or one word) and that the exact
+   - **Call to action:** check all 5 parts (one action, payoff, a when, a sting, one tap) and that the exact
      same words are on the `[sheet]` `ask:`, the `[cta]` (headline + body) and the caption's last line (Instagram;
      also note the pinned comment and TikTok last line).
 5. Discard the local renders (`git checkout -- output && git clean -fdq output`).

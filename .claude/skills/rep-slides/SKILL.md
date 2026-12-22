@@ -16,8 +16,8 @@ Syntax: CLAUDE.md "Slide types and syntax" and README "Slide syntax". Week files
   2. Slide 2 is a `[cut]` deleted with 2 exercises, one of them the lift named on the cover (the most painful deletion).
   3. The `[sheet]` carries the post's ask under the workout as `ask:` (see "10/10 call to action" below; replaces the
      Dec 20 comment question).
-  4. The `[cta]` is the same ask: `headline: Tomorrow I delete **the triceps exercise you do most.**`,
-     `body: Follow so you don't miss it.`, `action: Follow`.
+  4. The `[cta]` is the same ask: `headline: I know which **triceps lifts waste your time.**`,
+     `body: Follow before your next arm day.`, `action: Follow`.
   5. A `[cut]` with 1 item fills its card with REP and the stamp lands on him (renderer). Prefer 2 items per `[cut]` anyway.
 - **The Sheet** (2 a week): one complete workout on one `[sheet]`, then a short rules `[sheet]`. Ask: follow (10/10 call to action).
 - **The Audit** (1 a week, Sunday): REP stamps a whole workout line by line in a `[sheet]` (`- Barbell bench, 5 sets: DELETED`), one
@@ -56,9 +56,9 @@ text, cut the line. `[cut]` reasons 8 words or fewer.
 Every ask has all 5:
 1. **One action.** Never "follow, comment and save" together. No second ask anywhere in the post (no "Screenshot this"
    label, no comment question on a Follow post).
-2. **A payoff:** exactly what they get. "Thursday I delete the triceps exercise you do most", not "more tips".
-3. **A when:** "Tomorrow" or a day.
-4. **A sting:** missing it feels like losing out. "Follow so you don't miss it."
+2. **A payoff:** exactly what they get. "I know which triceps lifts waste your time", not "more tips".
+3. **A when:** their next workout ("before your next arm day"), never a date or "tomorrow".
+4. **A sting:** missing it feels like losing out. They train it wrong again if they don't follow.
 5. **Easy:** one tap.
 
 Where it goes, word for word in all three places:
@@ -69,10 +69,8 @@ Where it goes, word for word in all three places:
 - The caption's last line (rep-caption-rules).
 - The voiceover says it once, as `end:`. The `[sheet]` voice line doesn't repeat it (twice in a row costs watch time).
 
-Locked for every format (rep-voice "Locked ending"): follow, with a reason tied to the next post. By what the next post is:
-- Cut next: "Tomorrow I delete [specific thing they do]. Follow so you don't miss it."
-- Sheet next: "Tomorrow you get [the whole day] on one slide. Follow so you don't miss it."
-- Audit next: "Tomorrow I audit [the workout]. Follow so you don't miss it."
+Locked for every format (rep-voice "Locked ending"): "I know which [next post's muscle or day] lifts waste your time. Follow
+before your next [that] day." Next post not picked: "I know which lifts waste your time. Follow before your next workout."
 
 Check every post against all 5 before shipping and list any that fail.
 
