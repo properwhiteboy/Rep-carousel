@@ -36,7 +36,11 @@ if none exists, the coming Monday. Say which week you picked.
 - Change one thing at a time. Cream background stays until the week of Jan 4, 2027, when a darker "inspection bay" look gets
   tested on Cuts only (6 posts).
 - No new tools or pipeline features until Jan 16, 2027 unless something is broken.
-- Vary hook formulas across the week (rep-hooks). At most one post per week ends with the SPLIT ask.
+- Vary hook formulas across the week (rep-hooks).
+- Every post ends with the locked follow ask (rep-voice "Locked ending"): no save, comment or SPLIT asks. Plan the posts in
+  order, because each ending names the next post. Sunday's names next Monday's, or uses the general line if that isn't picked.
+- Before `/ship`, read all 7 endings: each one is a follow, names the right next post, has no "tomorrow" or date, and matches the caption's
+  last line. Moving a post to another day means rewriting its ending and the one before it.
 - Don't repeat the same Cut within 4 weeks. An older tier list on that muscle doesn't count: the Cut is a new claim.
 - Only images that exist in `library/`. If a great post needs new images, list them and ask.
 
