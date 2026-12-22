@@ -7,7 +7,7 @@
       "date": "2026-12-14",
       "slug": "rest-too-short",
       "folder": "output/2026-12-14/mon-rest-too-short/",
-      "hash": "f3cf79eb5d9627c294af4ceaae0835c7099f2ff2a91b5a3e7becdbd4bcb8510a",
+      "hash": "2a7ca337f9aadfc3906d595686f11a18a1078e25237777ec162ef34bd12e40f0",
       "slides": [
         {
           "n": 1,
@@ -72,19 +72,19 @@
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-animated.mp4",
       "animatedSeconds": 30.0,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-voiced.mp4",
-      "voicedSeconds": 34.8,
+      "voicedSeconds": 34.7,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/reel-final.mp4",
       "finalSeconds": 31.1,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/mon-rest-too-short/cover.jpg",
-      "reelHash": "f3cf79eb5d9627c294af4ceaae0835c7099f2ff2a91b5a3e7becdbd4bcb8510a"
+      "reelHash": "2a7ca337f9aadfc3906d595686f11a18a1078e25237777ec162ef34bd12e40f0"
     },
     {
       "day": "TUE",
       "date": "2026-12-15",
       "slug": "pull-day",
       "folder": "output/2026-12-14/tue-pull-day/",
-      "hash": "0a0c2474f9135e0ecfce18a20027fddb2a3c6cea5a417ddca516f0574c9a111c",
+      "hash": "b56078a5db8b0b9f49521b66bce798927ad6283370802dc671b1492738d9b8eb",
       "slides": [
         {
           "n": 1,
@@ -147,14 +147,14 @@
       "finalSeconds": 30.8,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/tue-pull-day/cover.jpg",
-      "reelHash": "0a0c2474f9135e0ecfce18a20027fddb2a3c6cea5a417ddca516f0574c9a111c"
+      "reelHash": "b56078a5db8b0b9f49521b66bce798927ad6283370802dc671b1492738d9b8eb"
     },
     {
       "day": "WED",
       "date": "2026-12-16",
       "slug": "abs-ranked",
       "folder": "output/2026-12-14/wed-abs-ranked/",
-      "hash": "e70d3ea1db076e09b35736d304563cb85c7f32bf879e76ae57674e26aa34546b",
+      "hash": "568cc241a30ff28a8231fba40795cb32dc44a9571a723a23331209a23c147382",
       "slides": [
         {
           "n": 1,
@@ -219,19 +219,19 @@
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-animated.mp4",
       "animatedSeconds": 15.1,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-voiced.mp4",
-      "voicedSeconds": 21.8,
+      "voicedSeconds": 21.9,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/reel-final.mp4",
       "finalSeconds": 19.6,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/wed-abs-ranked/cover.jpg",
-      "reelHash": "e70d3ea1db076e09b35736d304563cb85c7f32bf879e76ae57674e26aa34546b"
+      "reelHash": "568cc241a30ff28a8231fba40795cb32dc44a9571a723a23331209a23c147382"
     },
     {
       "day": "THU",
       "date": "2026-12-17",
       "slug": "back-day-two-exercises",
       "folder": "output/2026-12-14/thu-back-day-two-exercises/",
-      "hash": "fb54112576e2cae8619b6e25006e4b2bbb36bf4ca5392ff9257ccc061d55341d",
+      "hash": "e7ee2244ccd55a8b6802ccff191a6945ff677883376f21c5c4d46d4be0254ee1",
       "slides": [
         {
           "n": 1,
@@ -294,14 +294,14 @@
       "finalSeconds": 23.7,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/thu-back-day-two-exercises/cover.jpg",
-      "reelHash": "fb54112576e2cae8619b6e25006e4b2bbb36bf4ca5392ff9257ccc061d55341d"
+      "reelHash": "e7ee2244ccd55a8b6802ccff191a6945ff677883376f21c5c4d46d4be0254ee1"
     },
     {
       "day": "FRI",
       "date": "2026-12-18",
       "slug": "leg-day-too-many",
       "folder": "output/2026-12-14/fri-leg-day-too-many/",
-      "hash": "6d9b8aba8494a640eef4e116c650e92e7580281cd9fd8f8784edc52006a799cc",
+      "hash": "3ece62e6de02ceab5a90e8d49fab0e4dbc1448a86f5b432c3a7aca5885f3f442",
       "slides": [
         {
           "n": 1,
@@ -371,14 +371,14 @@
       "finalSeconds": 27.4,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/fri-leg-day-too-many/cover.jpg",
-      "reelHash": "6d9b8aba8494a640eef4e116c650e92e7580281cd9fd8f8784edc52006a799cc"
+      "reelHash": "3ece62e6de02ceab5a90e8d49fab0e4dbc1448a86f5b432c3a7aca5885f3f442"
     },
     {
       "day": "SAT",
       "date": "2026-12-19",
       "slug": "upper-day-sheet",
       "folder": "output/2026-12-14/sat-upper-day-sheet/",
-      "hash": "9ece579df4bdf4c5010a9831459034225ce9b4db6ba768fc7e3c7ab927e00142",
+      "hash": "8e2cb15e2805b4f0dc2660286a0c563a59f9f3b1e2c2ed159fc43673277273b3",
       "slides": [
         {
           "n": 1,
@@ -427,14 +427,14 @@
       "finalSeconds": 18.8,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sat-upper-day-sheet/cover.jpg",
-      "reelHash": "9ece579df4bdf4c5010a9831459034225ce9b4db6ba768fc7e3c7ab927e00142"
+      "reelHash": "8e2cb15e2805b4f0dc2660286a0c563a59f9f3b1e2c2ed159fc43673277273b3"
     },
     {
       "day": "SUN",
       "date": "2026-12-20",
       "slug": "chest-day-audit",
       "folder": "output/2026-12-14/sun-chest-day-audit/",
-      "hash": "57173c395a8a6279bb177a80ca7d92f53ff16a2b1d17543f79a16dc8281ee1e6",
+      "hash": "83365e4cc88e91a861bddfa5862092ed29fa36d2405d34df9cd0c5abb39e4b66",
       "slides": [
         {
           "n": 1,
@@ -490,7 +490,7 @@
       "finalSeconds": 18.7,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-14/sun-chest-day-audit/cover.jpg",
-      "reelHash": "57173c395a8a6279bb177a80ca7d92f53ff16a2b1d17543f79a16dc8281ee1e6"
+      "reelHash": "83365e4cc88e91a861bddfa5862092ed29fa36d2405d34df9cd0c5abb39e4b66"
     }
   ],
   "skipped": []
