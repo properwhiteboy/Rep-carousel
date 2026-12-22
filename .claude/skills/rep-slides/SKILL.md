@@ -67,7 +67,7 @@ Where it goes, word for word in all three places:
 - The `[sheet]` with the workout, as `ask:` (both sentences), because most viewers never reach the end. A post with two
   sheets puts it under the workout (Sheet: the first sheet; Audit: "What's left"). Up to 3 lines; rows shrink to fit.
 - The caption's last line (rep-caption-rules).
-- The voiceover says it too: the `[sheet]` line ends with it and `end:` is the ask.
+- The voiceover says it once, as `end:`. The `[sheet]` voice line doesn't repeat it (twice in a row costs watch time).
 
 By format:
 - Cut: "[Day] I delete [specific thing they do]. Follow so you don't miss it." Point at the next post that deletes something.

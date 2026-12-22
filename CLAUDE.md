@@ -134,6 +134,8 @@ required fields (`REQUIRED`), bad ratings, tier letters, `fit` and `corner` valu
   (app `cut` n === 1, Reel `cut_one`).
   `sfx()` places REP's scan / reject / approve sounds (synthesised in `sfx_sound`), mixed under the voice.
 - `[sheet]` `ask:` (Dec 20 2026; 3 lines since Dec 21): the post's call to action in headline type under the rows; rows shrink to make room (app and Reel).
+- No small gray text (owner, Dec 22 2026, hook-check 6): `fit: hero` cover sub 54px bold, `[cut]` reasons 44px semibold and the hero
+  `[cta]` body 56px bold are all charcoal (app and Reel: hook sub, card reasons, end-scene body).
 - `voice: off` in a voice.md block = silent on purpose: sounds only, no warning.
 
 ## App features to keep working

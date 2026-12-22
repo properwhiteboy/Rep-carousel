@@ -55,6 +55,7 @@ def _font_path(name):
         return dst
 
 ANTON, INTER, INTERB = _font_path('anton-400'), _font_path('inter-400'), _font_path('inter-700')
+INTERS = _font_path('inter-600')  # cut reasons: charcoal semibold, never small gray (hook-check 6)
 _fc = {}
 def F(p, s):
     s = max(8, int(s))
@@ -218,7 +219,7 @@ class Reel:
         for ln in al:
             l = tlayer(ln, fit_font(ln, ANTON, asz, 870), OR); put(c, l, 520, y + l.height / 2, p); y += l.height + 14
         if sub:
-            l = tlayer(sub, fit_font(sub, INTERB, 46, 860), GRAY); put(c, l, 520, y + 14 + l.height / 2); y += l.height + 24
+            l = tlayer(sub, fit_font(sub, INTERB, 54, 860), CHAR); put(c, l, 520, y + 14 + l.height / 2); y += l.height + 24
         img = IMG(cv['images'][0]) if cv['images'] else None
         top, bottom = y + 16, 1512
         if img is not None:
@@ -493,14 +494,14 @@ class StoryReel(Reel):
                 put(card, r, 225, ch / 2, 1.0 if kept else 0.96 + 0.04 * (1 - prog(t, at[i], 0.2)), 0.55 if hit and not kept else 1.0)
             nf_s, rf_s = 78, 42
             while True:
-                nl, rl = wrap(cd, clean(name).upper(), F(ANTON, nf_s), 410), wrap(cd, clean(reason), F(INTER, rf_s), 410)
+                nl, rl = wrap(cd, clean(name).upper(), F(ANTON, nf_s), 410), wrap(cd, clean(reason), F(INTERS, rf_s), 410)
                 th = len(nl) * nf_s * 1.16 + (12 + len(rl) * rf_s * 1.26 if rl else 0)
                 if (th <= ch - 36 and all(cd.textlength(x, font=F(ANTON, nf_s)) <= 410 for x in nl)) or nf_s <= 44: break
                 nf_s -= 4; rf_s = max(34, rf_s - 1)
             ty = (ch - th) / 2
             for x in nl: cd.text((452, ty - nf_s * 0.12), x, font=F(ANTON, nf_s), fill=CHAR); ty += nf_s * 1.16
             ty += 12
-            for x in rl: cd.text((452, ty), x, font=F(INTER, rf_s), fill=GRAY); ty += rf_s * 1.26
+            for x in rl: cd.text((452, ty), x, font=F(INTERS, rf_s), fill=CHAR); ty += rf_s * 1.26
             if p < 1: card.putalpha(card.split()[3].point(lambda v: int(v * p)))
             cy = y + i * (ch + gap); c.alpha_composite(card, (max(0, 80 + int((1 - p) * 500) + shake), int(cy)))
             if hit:
@@ -521,7 +522,7 @@ class StoryReel(Reel):
         for x in wrap(cd, clean(name).upper(), F(ANTON, nf_s), 800)[:2]: cd.text((40, ty - nf_s * 0.12), x, font=F(ANTON, nf_s), fill=CHAR); ty += nf_s * 1.16
         if reason.strip():
             ty += 8
-            for x in wrap(cd, clean(reason), F(INTER, 40), 800)[:2]: cd.text((40, ty), x, font=F(INTER, 40), fill=GRAY); ty += 40 * 1.26
+            for x in wrap(cd, clean(reason), F(INTERS, 40), 800)[:2]: cd.text((40, ty), x, font=F(INTERS, 40), fill=CHAR); ty += 40 * 1.26
         im = IMG(s['images'][0]) if s['images'] else None; top = ty + 20; bh = ch - 36 - top; sy = top + bh * 0.6
         if im is not None and bh > 80:
             r = fit(im, 800, int(bh)); sy = top + (bh - r.height) / 2 + r.height * 0.6
@@ -629,7 +630,7 @@ class StoryReel(Reel):
         body = clean(s.get('body', ''))
         if body:
             d = ImageDraw.Draw(c); pb = eo(prog(t, 0.45, 0.4)); y += 20
-            for l in wrap(d, body, F(INTER, 40), 860)[:4]: put(c, tlayer(l, F(INTER, 40), GRAY), 520, y + 26, 1.0, pb); y += 54
+            for l in wrap_balanced(d, body, F(INTERB, 52), 860)[:4]: put(c, tlayer(l, F(INTERB, 52), CHAR), 520, y + 30, 1.0, pb); y += 66
         img = IMG(s['images'][0]) if s.get('images') else None
         top, bottom = y + 40, 1380
         if img is not None and bottom - top >= 200:

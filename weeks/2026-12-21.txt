@@ -128,7 +128,7 @@ image: rep-rope-in-trash
 ---
 [cut]
 verdict: deleted
-headline: The gym's favourite. **Deleted.**
+headline: The gym's favorite. **Deleted.**
 - Rope pushdown: Overhead work grows more triceps
 - Skull crusher: Elbows hurt before triceps give out
 image: rope-pushdown, skull-crusher
@@ -279,11 +279,11 @@ headline: 4 sets. **Delts covered.**
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
 - Every week: 2 times
-ask: Comment **your workout.** I'll audit one next Sunday.
+ask: Comment **your workout.** Only one gets audited next Sunday.
 ---
 [cta]
 headline: Comment **your workout.**
-body: I'll audit one next Sunday.
+body: Only one gets audited next Sunday.
 action: Comment
 fit: hero
 image: rep-clipboard
