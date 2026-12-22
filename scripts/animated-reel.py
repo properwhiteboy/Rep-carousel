@@ -619,10 +619,13 @@ class StoryReel(Reel):
 
     def end(self, t):
         base = canvas(); c = Image.new('RGBA', (W, H), (0, 0, 0, 0)); s = self.cta_slide
-        y = 360; toks = rich_tokens(s.get('headline', ''))
-        lines = self.head_lines(s.get('headline', ''), 116) if s.get('fit') == 'hero' else rich_wrap(rich_upper(toks), F(ANTON, 116), 880)
+        y = 360; toks = rich_tokens(s.get('headline', '')); hs = 116
+        while True:  # shrink a long headline (a 10/10 ask) until it fits 3 lines; 116 px when it already does
+            lines = self.head_lines(s.get('headline', ''), hs) if s.get('fit') == 'hero' else rich_wrap(rich_upper(toks), F(ANTON, hs), 880)
+            if len(lines) <= 3 or hs <= 80: break
+            hs -= 6
         for k, ln in enumerate(lines[:3]):
-            l = rich_layer(ln, F(ANTON, 116)); p = back(prog(t, k * 0.12, 0.35)); put(c, l, 520, y + l.height / 2, (0.7 + 0.3 * p) if p > 0 else 0, clamp(p * 1.6)); y += l.height + 10
+            l = rich_layer(ln, F(ANTON, hs)); p = back(prog(t, k * 0.12, 0.35)); put(c, l, 520, y + l.height / 2, (0.7 + 0.3 * p) if p > 0 else 0, clamp(p * 1.6)); y += l.height + 10
         body = clean(s.get('body', ''))
         if body:
             d = ImageDraw.Draw(c); pb = eo(prog(t, 0.45, 0.4)); y += 20

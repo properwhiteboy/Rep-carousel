@@ -14,15 +14,15 @@ Syntax: CLAUDE.md "Slide types and syntax" and README "Slide syntax". Week files
   Cut standard (owner, Dec 20 2026):
   1. Max 6 slides.
   2. Slide 2 is a `[cut]` deleted with 2 exercises, one of them the lift named on the cover (the most painful deletion).
-  3. The comment question goes on the `[sheet]`, under the workout, as `ask:` (an opinion on ONE exercise:
-     `ask: Which curl do you **want back?**`). One line: it wraps badly at 2.
-  4. The `[cta]` teases the next post and asks for the follow: `headline: Triceps get cut | **Thursday.**`, a short body,
-     `action: Follow`. Keep each headline line short: the Reel's end scene breaks long lines badly ("Bench gets cut", not "Bench press gets cut").
+  3. The `[sheet]` carries the post's ask under the workout as `ask:` (see "10/10 call to action" below; replaces the
+     Dec 20 comment question).
+  4. The `[cta]` is the same ask: `headline: Thursday I delete **the triceps exercise you do most.**`,
+     `body: Follow so you don't miss it.`, `action: Follow`.
   5. A `[cut]` with 1 item fills its card with REP and the stamp lands on him (renderer). Prefer 2 items per `[cut]` anyway.
-- **The Sheet** (2 a week): one complete workout on one screenshot-worthy `[sheet]`, then a short rules `[sheet]`. Ask: save.
+- **The Sheet** (2 a week): one complete workout on one `[sheet]`, then a short rules `[sheet]`. Ask: save (10/10 call to action).
 - **The Audit** (1 a week, Sunday): REP stamps a whole workout line by line in a `[sheet]` (`- Barbell bench, 5 sets: DELETED`), one
   deadpan `[explainer]` line, then what's left. Use a follower's comment when there is one; otherwise a "classic" made-up
-  workout, never passed off as a real person's. Number them (#1, #2 ...). Ask: comment your workout.
+  workout, never passed off as a real person's. Number them (#1, #2 ...). Ask: comment your workout (10/10 call to action).
 - Not in this period: supplement posts, brand intros, general motivation, quizzes, standalone rules posts. Fold a rule into
   the `[sheet]` of a Cut. Finished posts taken off the calendar wait in `parked/`.
 
@@ -50,8 +50,32 @@ text, cut the line. `[cut]` reasons 8 words or fewer.
 - Tier reasons about 8 words; with 3 items per tier shorter still. Don't repeat a word across items on one slide.
 - Concrete numbers, pounds not kg, no jargon a newcomer wouldn't get, no hedge words.
 - 4-7 slides. Slide 2 stands alone as a second cover.
-- End with ONE ask in `[cta]` `action:`: save, comment a keyword (SPLIT for program posts), or follow for the
-  next one. Two asks = none. Exception, the Cut standard: the comment question sits on the `[sheet]` and the `[cta]` asks for the follow.
+- End with ONE ask, written to the 10/10 call to action below. Two asks = none.
+
+## 10/10 call to action (owner, Dec 21 2026)
+Every ask has all 5:
+1. **One action.** Never "follow, comment and save" together. No second ask anywhere in the post (no "Screenshot this"
+   label, no comment question on a Follow post).
+2. **A payoff:** exactly what they get. "Thursday I delete the triceps exercise you do most", not "more tips".
+3. **A when:** a day or a date. "Thursday." "Starts Jan 4."
+4. **A sting:** missing it feels like losing out. "Follow so you don't miss it." "No check-in, no stamp."
+5. **Easy:** one tap or one word ("Comment SPLIT").
+
+Where it goes, word for word in all three places:
+- The `[cta]` (last slide): first sentence as `headline:` (payoff run in `**orange**`), second as `body:`, and a one-word
+  `action:` pill (Follow / Save / Comment / SPLIT).
+- The `[sheet]` with the workout, as `ask:` (both sentences), because most viewers never reach the end. A post with two
+  sheets puts it under the workout (Sheet: the first sheet; Audit: "What's left"). Up to 3 lines; rows shrink to fit.
+- The caption's last line (rep-caption-rules).
+- The voiceover says it too: the `[sheet]` line ends with it and `end:` is the ask.
+
+By format:
+- Cut: "[Day] I delete [specific thing they do]. Follow so you don't miss it." Point at the next post that deletes something.
+- Sheet: "Save this for [day]. You'll want it mid-workout."
+- Audit: "Comment your workout. I'll audit one next Sunday."
+- Challenge: "Comment SPLIT to join. Starts Jan 4."
+
+Check every post against all 5 before shipping and list any that fail.
 
 ## Images
 - Only names that exist in `library/` (matched loosely: see CLAUDE.md "Weekly pipeline"). Check with
@@ -60,6 +84,7 @@ text, cut the line. `[cut]` reasons 8 words or fewer.
 
 ## Self-check before showing copy
 Hedge words; anything not true or defensible; jargon; reasons too long for the slide; repeated words;
-kg; a cover that breaks rep-cover-rules; images that aren't in `library/`; more than one ask.
+kg; a cover that breaks rep-cover-rules; images that aren't in `library/`; more than one ask; an ask missing any of the 5
+(10/10 call to action) or not word for word on the `[sheet]`, the `[cta]` and the caption's last line.
 Then run a local render (`node scripts/render-week.js <monday>`) and read the warnings: any
 "shortened with …" warning means the copy is too long; fix the copy, don't accept the ellipsis.

@@ -11,25 +11,35 @@ description: Caption rules for @repexplains (IG caption, pinned comment, TikTok 
   For a Reel the video already hooked them: line 1 adds context or a twist, not the cover repeated word for word.
 - Body: 2-4 short paragraphs, blank lines between. Put search phrases ("leg day", "progressive overload",
   "rest between sets") in normal sentences.
-- ONE ask: comment a keyword (SPLIT for program posts), save, or follow for the next one.
-- Up to 5 specific hashtags on the last line. Never #fyp #viral #explorepage. No links.
+- ONE ask, and it is the caption's LAST line, word for word the post's ask (10/10 call to action below).
+  No other ask anywhere in the caption ("Save this", "Defend X in the comments", "Swipe for the rules" all go).
+- Up to 5 specific hashtags on their own line just ABOVE the ask. Never #fyp #viral #explorepage. No links.
 - No AI tells: no em dashes, no "it's not just X, it's Y", no "let's dive in", no rule-of-three rhythm,
   no stock words (crucial, unlock, elevate, game-changer). Pounds, never kg. No hedge words.
 - Anonymity: nothing that identifies the owner (rep-voice).
 
+## 10/10 call to action (owner, Dec 21 2026)
+Every ask has all 5: (1) one action only, never "follow, comment and save" together; (2) a payoff, exactly what they
+get ("Thursday I delete the triceps exercise you do most", not "more tips"); (3) a when, a day or a date; (4) a sting,
+missing it feels like losing out ("Follow so you don't miss it."); (5) easy, one tap or one word ("Comment SPLIT").
+By format:
+- Cut: "[Day] I delete [specific thing they do]. Follow so you don't miss it."
+- Sheet: "Save this for [day]. You'll want it mid-workout."
+- Audit: "Comment your workout. I'll audit one next Sunday."
+- Challenge: "Comment SPLIT to join. Starts Jan 4."
+The same words sit on the last slide and under the workout on the `[sheet]` (rep-slides). Write it without `**`.
+
 ## Pinned comment
-One easy question that invites a one-word or one-line answer, with a search word in it
-("What's your rest between leg press sets? 👇"). Not a second ask for the same thing.
+The post's ask again, word for word: a different question here would be a second action.
 
 ## TikTok caption
-Shorter: the hook line, one line of context, the ask, 3-5 hashtags. TikTok is a photo post of the
-reel-NN.jpg slides, so "swipe" works there.
+Shorter: the hook line, one line of context, 3-5 hashtags, then the ask as the last line, word for word.
 
 ## Receipt (print after writing)
 ```
 CAPTION READY  MON rest-too-short
 line 1: 98 of 125 characters
-ask: one (save)
+ask: one (save), last line of IG, pinned and TikTok, word for word
 hashtags: 4 IG / 4 TikTok
 ```
 
@@ -41,13 +51,14 @@ Same `=== DAY | slug ===` headers as the week file. Under each, three `##` secti
 Your second set isn't weak. Your rest is.
 ...
 #legday #gymtips #restbetweensets
+Save this for Thursday. You'll want it mid-workout.
 
 ## Pinned comment
-How long do you actually rest between sets? 👇
+Save this for Thursday. You'll want it mid-workout.
 
 ## TikTok
 Your 90-second rest is too short. Set two proves it.
-Save this for leg day.
 #gymtok #legday #gymtips
+Save this for Thursday. You'll want it mid-workout.
 ```
 CI copies each post's block into `output/<week>/<day>-<slug>/caption.md` for REP Master.
