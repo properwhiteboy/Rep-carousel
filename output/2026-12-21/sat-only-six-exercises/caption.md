@@ -8,12 +8,12 @@ Pull-ups and bodyweight dips are great lifts, but the weight is you, so it's har
 Leg press, seated leg curl, incline dumbbell press, chest-supported row, lat pulldown and lateral raise. That's the list. Everything else is extra.
 
 #workoutplan #gymtips #latpulldown #pullups #progressiveoverload
-Sunday I delete the shoulder press you do every week. Follow so you don't miss it.
+I know which shoulder lifts waste your time. Follow before your next shoulder day.
 
 ## Pinned comment
-Sunday I delete the shoulder press you do every week. Follow so you don't miss it.
+I know which shoulder lifts waste your time. Follow before your next shoulder day.
 
 ## TikTok
 Your workout has 4 overrated lifts. Pull-ups went first 💀
 #gymtok #gymtips #pullups #workoutplan #progressiveoverload
-Sunday I delete the shoulder press you do every week. Follow so you don't miss it.
+I know which shoulder lifts waste your time. Follow before your next shoulder day.

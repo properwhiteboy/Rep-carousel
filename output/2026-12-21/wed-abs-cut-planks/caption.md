@@ -8,12 +8,12 @@ Holding still for 2 minutes won't grow your abs. Russian twists are mostly swing
 Cable crunch and hanging leg raise. 2 hard sets each, 6-10 reps, twice a week. You still need low body fat to see them.
 
 #absworkout #coreworkout #cablecrunch #sixpack #gymtips
-Thursday I delete the triceps exercise you do most. Follow so you don't miss it.
+I know which triceps lifts waste your time. Follow before your next arm day.
 
 ## Pinned comment
-Thursday I delete the triceps exercise you do most. Follow so you don't miss it.
+I know which triceps lifts waste your time. Follow before your next arm day.
 
 ## TikTok
 Your ab workout has 2 exercises too many. One is planks 💀
 #gymtok #abs #absworkout #planks #gymtips
-Thursday I delete the triceps exercise you do most. Follow so you don't miss it.
+I know which triceps lifts waste your time. Follow before your next arm day.
