@@ -7,14 +7,14 @@ Leg press, seated leg curl, incline dumbbell press, lat pulldown and lateral rai
 
 One hard full body workout keeps what you built. Don't make up missed days. Next week, back to normal.
 
-Save this for Christmas week.
-
 #fullbodyworkout #christmasworkout #holidayworkout #workoutplan #gymtips
+Save this for Christmas Eve. You'll want it mid-workout.
 
 ## Pinned comment
-How many gym days are you getting this week? 👇
+Save this for Christmas Eve. You'll want it mid-workout.
 
 ## TikTok
 Only one gym day this week? Do these 10 sets.
-10 sets, then go eat. Save it.
+10 sets, then go eat.
 #gymtok #fullbodyworkout #christmas #workoutplan #gymtips
+Save this for Christmas Eve. You'll want it mid-workout.

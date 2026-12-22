@@ -7,14 +7,13 @@ Your back swings a barbell curl up long before your biceps quit. Drag curls, dum
 
 Preacher curl and Bayesian curl. 2 hard sets each, 6-10 reps, twice a week. Hit 10 reps on both sets, then add weight.
 
-Defend barbell curls in the comments 👇
-
 #bicepsworkout #armday #preachercurl #bicepcurls #gymtips
+Wednesday I delete the ab exercise you do most. Follow so you don't miss it.
 
 ## Pinned comment
-Barbell curl or preacher curl for bigger biceps? 👇
+Wednesday I delete the ab exercise you do most. Follow so you don't miss it.
 
 ## TikTok
 Your biceps routine has 4 curls too many. The barbell curl went first 💀
-Defend it in the comments.
 #gymtok #biceps #armday #bicepcurls #gymtips
+Wednesday I delete the ab exercise you do most. Follow so you don't miss it.

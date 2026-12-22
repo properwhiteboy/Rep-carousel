@@ -7,14 +7,13 @@ Overhead press, front raise, upright row and shrugs got deleted. Your front delt
 
 Arnold press and lateral raise. 2 hard sets each, 6-10 reps, twice a week. Hit 10 reps on both sets, then add weight.
 
-Want your workout audited? Comment it 👇
-
 #shoulderworkout #shoulderday #lateralraise #workoutplan #gymtips
+Comment your workout. I'll audit one next Sunday.
 
 ## Pinned comment
-How many sets is your shoulder day right now? 👇
+Comment your workout. I'll audit one next Sunday.
 
 ## TikTok
 Your 24-set shoulder day? The overhead press is out 💀
-Comment your workout. Audit #3 could be yours.
 #gymtok #shoulderday #shoulderworkout #gymtips #workoutplan
+Comment your workout. I'll audit one next Sunday.
