@@ -170,7 +170,7 @@ items start at 52px instead of 40px. If at least one image is set, the grid is d
 
 `[cut]` stamps exercises DELETED or KEPT (1 or 2 per slide; with 1, the name and reason run across the top and the
 image fills the rest of the card with the stamp on it). `[sheet]` puts a whole workout or audit on one slide; the optional
-`ask:` line is the comment question, drawn in headline type under the rows:
+`ask:` line is the post's call to action (up to 3 lines), drawn in headline type under the rows:
 
 ```
 [cut]

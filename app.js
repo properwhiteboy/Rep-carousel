@@ -1151,7 +1151,7 @@ Use lighter weights and slow down the lowering phase.`;
       y = richBlock(ctx, f.headline, M, y, HEAD_O(128, 72, { maxLines: 2, name: 'Headline' })).bottom + 26;
       const n = f.items.length, withImg = !!(R.slot('main') || {}).img;
       // ask: the comment question, under the rows
-      const ao = HEAD_O(76, 52, { maxLines: 2, name: 'Ask' }), af = f.ask ? fitRich(ctx, f.ask, ao) : null;
+      const ao = HEAD_O(76, 52, { maxLines: 3, name: 'Ask' }), af = f.ask ? fitRich(ctx, f.ask, ao) : null;
       const ah = af ? 40 + af.lines.length * af.size * ao.lh : 0;
       const room = BOTTOM - y - ah - (withImg ? 360 : 0), rh = Math.min(128, room / Math.max(1, n));
       if (rh < 74) warn('Too many rows for this sheet. Use fewer rows or drop the image.');
