@@ -1,6 +1,6 @@
 ---
 name: hook-check
-description: Check one @repexplains post's hook and Reel against the owner's 5 standards (direct language, third-grade words, names/numbers/emotion, best line in the first 10 seconds, payoff not given away too early) and report a verdict per check. Use when the owner asks if a hook or video "meets the standards" or to check a hook before shipping.
+description: Check one @repexplains post's hook, Reel, carousel and call to action against the owner's 7 checks (direct language, third-grade words, names/numbers/emotion, best line in the first 10 seconds, payoff not given away too early, carousel structure, 10/10 call to action) and report a verdict per check. Use when the owner asks if a hook or video "meets the standards" or to check a hook before shipping.
 argument-hint: <day MON-SUN> [monday]
 ---
 
@@ -15,6 +15,14 @@ Load rep-voice, rep-hooks and rep-cover-rules first. This is a check: change not
 4. The most interesting line or detail is not hidden outside the first ten seconds.
 5. The video doesn't give away the payoff too early.
 
+## Two more checks (owner, Dec 22 2026)
+6. **Carousel:** look at slide-01 and slide-02 side by side. Slide 2 must show the cover's promised lift big, with its
+   stamp, readable in 2 seconds. Every slide has one big line and no small gray text. The winner is on the
+   second-to-last slide.
+7. **Call to action:** one action, a payoff for the viewer, a day, a reason not to miss it, one tap or one word.
+   It appears on the `[sheet]` slide and the last slide, and the caption's last line matches (rep-slides
+   "10/10 call to action").
+
 "Make no mistakes": judge what the viewer actually sees and hears, not what the week file intends.
 
 ## How to check
@@ -24,7 +32,8 @@ Load rep-voice, rep-hooks and rep-cover-rules first. This is a check: change not
    `REP_FORCE=1 REP_ONLY=<DAY> REP_FAKE_TTS=1 python3 scripts/animated-reel.py <monday>`.
 3. Build a timeline from the posted file: one frame per second of `reel-final.mp4`
    (`ffmpeg -i reel-final.mp4 -vf "fps=1,scale=240:-1,tile=8x4" -frames:v 1 <scratchpad>/tile.png`) and look at it.
-   Write down which scene is on screen at each second. Also look at `slide-01.png` and `cover.jpg`.
+   Write down which scene is on screen at each second. Also look at `slide-01.png` and `cover.jpg`, and put
+   `slide-01.png` and `slide-02.png` side by side (one image) for check 6; look at every slide for it too.
    For a voiced post, the voice lines are part of the video: check their words too.
 4. Judge each standard:
    - **Direct:** the big text says exactly what's wrong or what they get, with no hedge words or vague words
@@ -38,6 +47,14 @@ Load rep-voice, rep-hooks and rep-cover-rules first. This is a check: change not
    - **Payoff too early:** name the open question that keeps people watching and when it's answered. It fails
      if every surprise is out early and the rest only repeats or lists (e.g. all deletions shown by 8 s of 27 s,
      then only kept lists). Spoiling the answer on the cover or in the sub counts as giving it away.
+   - **Carousel:** slide 2 shows the lift named on the cover (or promised by it) big, with its DELETED/KEPT stamp,
+     readable at a glance. Every slide has one big line (headline) and no small gray text (sub lines, `[cut]` reasons in
+     gray, the `[cta]` body all count as small gray text: name each one). The winner (what's kept, the workout, or the
+     answer) is on the second-to-last slide. Formats without a lift on the cover (Sheet, Audit): slide 2 must deliver
+     the cover's promise big instead; say what you judged.
+   - **Call to action:** check all 5 parts (one action, payoff, a day, a sting, one tap or one word) and that the exact
+     same words are on the `[sheet]` `ask:`, the `[cta]` (headline + body) and the caption's last line (Instagram;
+     also note the pinned comment and TikTok last line).
 5. Discard the local renders (`git checkout -- output && git clean -fdq output`).
 
 ## Report
