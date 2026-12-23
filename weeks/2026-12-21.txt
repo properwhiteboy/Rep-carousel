@@ -109,10 +109,10 @@ headline: 4 sets. **Twice a week.**
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
 - Hit 10 on both sets: Add weight
-ask: I know which **triceps lifts waste your time.** Follow before your next arm day.
+ask: Next: I delete 4 of your **triceps lifts.** Follow before your next arm day.
 ---
 [cta]
-headline: I know which **triceps lifts waste your time.**
+headline: Next: I delete 4 of your **triceps lifts.**
 body: Follow before your next arm day.
 action: Follow
 fit: hero
