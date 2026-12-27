@@ -1,0 +1,292 @@
+=== MON | quads-three-too-many ===
+[cover]
+title: Your quad workout has 3 exercises too many.
+accent: Lunges go first.
+sub: (the other 2 wobble too)
+fit: hero
+image: leg-extension
+---
+[cut]
+verdict: deleted
+headline: Popular. **Still deleted.**
+- Walking lunge: Your balance quits before your quads
+- Bulgarian split squat: Wobbling ends the set early
+image: walking-lunge, bulgarian-split-squat
+---
+[cut]
+verdict: deleted
+headline: One more **gone**
+- Goblet squat: Your arms quit before your legs
+image: goblet-squat
+---
+[cut]
+verdict: kept
+headline: These 2 **stay**
+- Leg press: Heavy and steady. Nothing to balance.
+- Leg extension: Quads only. Easy to add weight.
+image: leg-press, leg-extension
+---
+[sheet]
+label: How to run it
+headline: 4 sets. **Quads done.**
+- Leg press: 2 x 6-10
+- Leg extension: 2 x 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Every week: 2 times
+- Hit 10 on both sets: Add weight
+ask: Next: your whole **pull day on one slide.** Follow before your next pull day.
+---
+[cta]
+headline: Next: your whole **pull day on one slide.**
+body: Follow before your next pull day.
+action: Follow
+fit: hero
+image: rep-thumbs-up
+
+=== TUE | pull-day-ten-sets ===
+[cover]
+title: Your pull day needs 10 sets.
+accent: Not 25.
+sub: (set 11 isn't hard)
+fit: hero
+image: rep-pulldown-side-eye
+---
+[sheet]
+label: The rules
+headline: Set 11 isn't hard. **It's tired.**
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Run it: 2x a week
+- Hit 10 on both sets: Add weight
+- Deadlifts: DELETED
+---
+[sheet]
+label: The workout
+headline: The whole **pull day**
+- Lat pulldown: 2 x 6-10
+- Chest-supported row: 2 x 6-10
+- Reverse pec deck: 2 x 6-10
+- Preacher curl: 2 x 6-10
+- Bayesian curl: 2 x 6-10
+ask: Next: I delete **4 lifts from your January plan.** Follow before your next workout.
+---
+[cta]
+headline: Next: I delete **4 lifts from your January plan.**
+body: Follow before your next workout.
+action: Follow
+fit: hero
+image: rep-checking-watch
+
+=== WED | january-plan-four-too-many ===
+[cover]
+title: Your January plan has 4 extra lifts.
+accent: Bench goes first.
+sub: (all 4 are famous)
+fit: hero
+image: rep-bench-taped-off
+---
+[cut]
+verdict: deleted
+headline: Famous. **Still deleted.**
+- Bench press: Your shoulders quit before your chest
+- Back squat: Balance gives out before your legs
+image: barbell-bench-press, back-squat
+---
+[cut]
+verdict: deleted
+headline: Same problem. **Deleted.**
+- Deadlift: Your lower back quits before your glutes
+- Barbell row: Hard to hold your back still
+image: conventional-deadlift, barbell-bent-over-row
+---
+[cut]
+verdict: kept
+headline: They do the **same job better**
+- Incline DB press: Your chest gives out first. Good.
+- Leg press: Sit down, push hard, add 5 lb
+image: incline-db-press, leg-press
+---
+[sheet]
+label: How to run it
+headline: 6 lifts. **12 sets.**
+- Leg press: 2 x 6-10
+- Seated leg curl: 2 x 6-10
+- Incline DB press: 2 x 6-10
+- Chest-supported row: 2 x 6-10
+- Lat pulldown: 2 x 6-10
+- Lateral raise: 2 x 6-10
+ask: Next: I delete **3 of your rows.** Follow before your next back day.
+---
+[cta]
+headline: Next: I delete **3 of your rows.**
+body: Follow before your next back day.
+action: Follow
+fit: hero
+image: rep-one-finger
+
+=== THU | back-three-rows ===
+[cover]
+title: Your back day has 3 extra rows.
+accent: Dumbbell rows first.
+sub: (you'll miss one)
+fit: hero
+image: rep-back-double-biceps
+---
+[cut]
+verdict: deleted
+headline: Gym favorite. **Deleted.**
+- Dumbbell row: You twist to lift more. Back does less.
+- Seated cable row: Same pull as the row I kept
+image: single-arm-db-row, seated-cable-row
+---
+[cut]
+verdict: deleted
+headline: One more **gone**
+- Inverted row: Bodyweight. You can't add 5 lb.
+image: inverted-row
+---
+[cut]
+verdict: kept
+headline: These 2 **do the work**
+- Chest-supported row: The pad stops the twist. Your back pulls.
+- Lat pulldown: Full stretch, easy to add weight
+image: chest-supported-machine-row, lat-pulldown
+---
+[sheet]
+label: How to run it
+headline: 4 sets. **Back done.**
+- Chest-supported row: 2 x 6-10
+- Lat pulldown: 2 x 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Every week: 2 times
+- Hit 10 on both sets: Add weight
+ask: Next: your whole **leg day on one slide.** Follow before your next leg day.
+---
+[cta]
+headline: Next: your whole **leg day on one slide.**
+body: Follow before your next leg day.
+action: Follow
+fit: hero
+image: rep-side-pose
+
+=== FRI | leg-day-ten-sets ===
+[cover]
+title: Your leg day needs 10 sets.
+accent: Not 25.
+sub: (one famous lift is gone)
+fit: hero
+image: leg-press
+---
+[sheet]
+label: The rules
+headline: Set 20 isn't hard. **It's survival.**
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Run it: 2x a week
+- Hit 10 on both sets: Add weight
+- Squats: DELETED
+---
+[sheet]
+label: The workout
+headline: The whole **leg day**
+- Leg press: 2 x 6-10
+- Leg extension: 2 x 6-10
+- Hip thrust: 2 x 6-10
+- Seated leg curl: 2 x 6-10
+- Standing calf raise: 2 x 6-10
+ask: Next: I delete **4 of your chest lifts.** Follow before your next chest day.
+---
+[cta]
+headline: Next: I delete **4 of your chest lifts.**
+body: Follow before | your next chest day.
+action: Follow
+fit: hero
+image: rep-two-fingers-box
+
+=== SAT | chest-four-too-many ===
+[cover]
+title: Your chest day has 4 extra lifts.
+accent: Push-ups go first.
+sub: (one is everyone's favorite)
+fit: hero
+image: rep-add-plate
+---
+[cut]
+verdict: deleted
+headline: Gym classics. **Deleted.**
+- Push-up: Can't add 5 lb. So you add reps.
+- Dumbbell fly: Cable fly does the same job better
+image: push-up, db-fly
+---
+[cut]
+verdict: deleted
+headline: Famous presses. **Not needed.**
+- Barbell bench: Your shoulders take over the press
+- Decline bench: Same press, new angle.
+image: barbell-bench-press, decline-bench-press
+---
+[cut]
+verdict: kept
+headline: These 2 **stay**
+- Incline DB press: Your chest gives out first. Good.
+- Cable fly: Pulls hard the whole rep. Easy to load.
+image: incline-db-press, cable-fly
+---
+[sheet]
+label: How to run it
+headline: 4 sets. **Chest done.**
+- Incline DB press: 2 x 6-10
+- Cable fly: 2 x 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Every week: 2 times
+- Hit 10 on both sets: Add weight
+ask: Next: I audit a **6-day January plan.** Follow before your next workout.
+---
+[cta]
+headline: Next: I audit a **6-day January plan.**
+body: Follow before your next workout.
+action: Follow
+fit: hero
+image: rep-thumbs-up
+
+=== SUN | six-day-plan-audit ===
+[cover]
+title: Your 6-day January plan?
+accent: Arm day is out.
+sub: (workout audit #3)
+fit: hero
+image: rep-audit-barbell
+---
+[sheet]
+label: Workout audit #3: a classic
+headline: The 6-day **bro split**
+- Chest day: KEPT
+- Back day: KEPT
+- Leg day: KEPT
+- Shoulder day: KEPT
+- Arm day: DELETED
+- Abs day: DELETED
+---
+[explainer]
+headline: Chest and back day | **already worked your arms.**
+corner: center
+image: rep-holding-paper
+---
+[sheet]
+label: What's left
+headline: 4 days. **Same muscles, twice.**
+- Days 1 and 4: Chest, back, delts
+- Days 2 and 5: Legs
+- Day 3: Rest
+- Arms and abs: Inside those days
+ask: Next: I delete **3 of your calf lifts.** Follow before your next leg day.
+---
+[cta]
+headline: Next: I delete **3 of your calf lifts.**
+body: Follow before your next leg day.
+action: Follow
+fit: hero
+image: rep-clipboard
