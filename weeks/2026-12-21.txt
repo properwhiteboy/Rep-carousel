@@ -262,7 +262,7 @@ headline: The 24-set **shoulder day**
 - Arnold press, 4 sets: DELETED
 - Front raise, 4 sets: DELETED
 - Upright row, 4 sets: DELETED
-- Shrugs, 3 sets: DELETED
+- Machine shoulder press, 3 sets: KEPT
 - Lateral raise, 4 sets: KEPT
 ---
 [explainer]
