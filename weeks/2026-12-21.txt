@@ -251,7 +251,7 @@ image: rep-holding-paper
 [cover]
 title: Your 24-set shoulder day?
 accent: Overhead press is out.
-sub: (workout audit #2)
+sub: (only 2 lifts get KEPT)
 fit: hero
 image: rep-audit-barbell
 ---
@@ -266,8 +266,7 @@ headline: The 24-set **shoulder day**
 - Lateral raise, 4 sets: KEPT
 ---
 [explainer]
-label: Audit note
-headline: 2 presses and a front raise. | **Your front delts are fine.**
+headline: One press is enough. | **Front raise? Extra.**
 corner: center
 image: rep-holding-paper
 ---
