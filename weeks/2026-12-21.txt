@@ -251,7 +251,7 @@ image: rep-holding-paper
 [cover]
 title: Your 24-set shoulder day?
 accent: Overhead press is out.
-sub: (only 1 lift gets KEPT)
+sub: (only 4 sets survive)
 fit: hero
 image: rep-audit-barbell
 ---
@@ -266,13 +266,13 @@ headline: The 24-set **shoulder day**
 - Lateral raise, 4 sets: KEPT
 ---
 [explainer]
-headline: One machine press is enough. | **Front raise? Extra.**
+headline: Balance quits first. | **The machine press stays.**
 corner: center
 image: rep-holding-paper
 ---
 [sheet]
 label: What's left
-headline: 4 sets. **Delts covered.**
+headline: 4 sets. **That's the shoulder day.**
 - Machine shoulder press: 2 x 6-10
 - Lateral raise: 2 x 6-10
 - Reps left in the tank: 0-1
