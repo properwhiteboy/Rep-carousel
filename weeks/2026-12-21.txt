@@ -251,7 +251,7 @@ image: rep-holding-paper
 [cover]
 title: Your 24-set shoulder day?
 accent: Overhead press is out.
-sub: (workout audit #2)
+sub: (only 2 lifts survive)
 fit: hero
 image: rep-audit-barbell
 ---
@@ -259,31 +259,30 @@ image: rep-audit-barbell
 label: Workout audit #2: a classic
 headline: The 24-set **shoulder day**
 - Overhead press, 5 sets: DELETED
-- Arnold press, 4 sets: KEPT
+- Arnold press, 4 sets: DELETED
 - Front raise, 4 sets: DELETED
 - Upright row, 4 sets: DELETED
-- Shrugs, 3 sets: DELETED
+- Machine shoulder press, 3 sets: KEPT
 - Lateral raise, 4 sets: KEPT
 ---
 [explainer]
-label: Audit note
-headline: 2 presses and a front raise. | **Your front delts are fine.**
+headline: Balance quits first. | **The machine press stays.**
 corner: center
 image: rep-holding-paper
 ---
 [sheet]
 label: What's left
-headline: 4 sets. **Delts covered.**
-- Arnold press: 2 x 6-10
+headline: 4 sets. **That's the shoulder day.**
+- Machine shoulder press: 2 x 6-10
 - Lateral raise: 2 x 6-10
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
 - Every week: 2 times
-ask: I know which **lifts waste your time.** Follow before your next workout.
+ask: Next: I delete **3 of your quad lifts.** Follow before your next leg day.
 ---
 [cta]
-headline: I know which **lifts waste your time.**
-body: Follow before your next workout.
+headline: Next: I delete **3 of your quad lifts.**
+body: Follow before your next leg day.
 action: Follow
 fit: hero
 image: rep-clipboard

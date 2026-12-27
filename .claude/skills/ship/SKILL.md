@@ -13,6 +13,7 @@ The owner typing /ship is the approval to open the PR and merge it into `main` (
    stop on any error or missing image; show warnings and ask one tappable question (ship anyway / fix first)
    if there are any. Discard the local renders. Make sure no `output/` file and nothing private is staged
    (rep-voice privacy rules): `git status --short` must only show `weeks/` (plus any repo change the owner asked for).
+   Then run `/check <monday>`; if the latest run has any FAIL, CONFLICT or open ASK row, stop and don't merge.
 2. Commit and push the working branch (`git push -u origin <branch>`, retry network errors up to 4 times).
 3. Open a PR into `main` with `gh api repos/properwhiteboy/Rep-carousel/pulls -f title=... -f head=<branch> -f base=main -f body=...`
    (body: the 7 posts with day, format and cover sentence, and how it was checked; end with the PR footer
@@ -27,5 +28,7 @@ The owner typing /ship is the approval to open the PR and merge it into `main` (
 6. Report one line per post: day, slug, ready files (reel-final.mp4, cover.jpg, N TikTok JPGs, caption)
    and every warning from the manifest (no voiceover, no caption, shortened text, skipped posts and why).
    Link REP Master for the week: `https://properwhiteboy.github.io/Rep-carousel/master/#/week/<monday>`.
+   Then run `/check <monday> --after-ship` (real-voice Reels 25 s or less, zero warnings, live site has the new version).
+   The week is only shipped when that passes.
 7. If the branch's PR is merged, the next work restarts the branch from the latest `main` (see the session's
    git rules).

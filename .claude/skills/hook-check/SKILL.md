@@ -8,7 +8,7 @@ argument-hint: <day MON-SUN> [monday]
 
 Load rep-voice, rep-hooks and rep-cover-rules first. This is a check: change nothing unless the owner picks a fix.
 
-## The owner's 5 standards (Dec 18, 2026, their words)
+## The owner's first 5 standards (Dec 18, 2026, their words; 7 checks in all with the two below)
 1. The hook has specific, clear, direct language.
 2. The video is understandable with third-grade vocabulary.
 3. The hook uses names, numbers or emotional language the ideal audience relates to.
@@ -50,8 +50,9 @@ Load rep-voice, rep-hooks and rep-cover-rules first. This is a check: change not
    - **Carousel:** slide 2 shows the lift named on the cover (or promised by it) big, with its DELETED/KEPT stamp,
      readable at a glance. Every slide has one big line (headline) and no small gray text (sub lines, `[cut]` reasons in
      gray, the `[cta]` body all count as small gray text: name each one). The winner (what's kept, the workout, or the
-     answer) is on the second-to-last slide. Formats without a lift on the cover (Sheet, Audit): slide 2 must deliver
-     the cover's promise big instead; say what you judged.
+     answer) is on the second-to-last slide. Formats without a lift on the cover: an Audit's slide 2 delivers the cover's
+     promise big (the stamped workout); a Sheet's slide 2 is the rules sheet with the why and a stamp, and the workout is
+     second-to-last (owner, Dec 27 2026). Say what you judged.
    - **Call to action:** check all 5 parts (one action, payoff, a when, a sting, one tap) and that the exact
      same words are on the `[sheet]` `ask:`, the `[cta]` (headline + body) and the caption's last line (Instagram;
      also note the pinned comment and TikTok last line).

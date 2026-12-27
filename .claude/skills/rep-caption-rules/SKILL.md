@@ -20,10 +20,11 @@ description: Caption rules for @repexplains (IG caption, pinned comment, TikTok 
 
 ## 10/10 call to action (owner, Dec 21 2026)
 Every ask has all 5: (1) one action only, never "follow, comment and save" together; (2) a payoff, exactly what they
-get ("I know which triceps lifts waste your time", not "more tips"); (3) a when, their next workout, never a date; (4) a sting,
+get next ("Next: I delete 4 of your triceps lifts", not "more tips"); (3) a when, their next workout, never a date; (4) a sting,
 missing it feels like losing out; (5) easy, one tap.
-Locked for every format (rep-voice "Locked ending"): follow, because REP knows what to delete.
-"I know which triceps lifts waste your time. Follow before your next arm day."
+Locked for every format (rep-voice "Locked ending"): follow, teasing the real next post with its number and muscle.
+"Next: I delete 4 of your triceps lifts. Follow before your next arm day." For a Sheet or Audit next, say what it is:
+"Next: your whole pull day on one slide. Follow before your next pull day."
 No save, comment or SPLIT ask, and no line pointing at a pinned sheet.
 The same words sit on the last slide and under the workout on the `[sheet]` (rep-slides). Write it without `**`.
 
@@ -49,14 +50,14 @@ Same `=== DAY | slug ===` headers as the week file. Under each, three `##` secti
 Your second set isn't weak. Your rest is.
 ...
 #legday #gymtips #restbetweensets
-I know which triceps lifts waste your time. Follow before your next arm day.
+Next: I delete 4 of your triceps lifts. Follow before your next arm day.
 
 ## Pinned comment
-I know which triceps lifts waste your time. Follow before your next arm day.
+Next: I delete 4 of your triceps lifts. Follow before your next arm day.
 
 ## TikTok
 Your 90-second rest is too short. Set two proves it.
 #gymtok #legday #gymtips
-I know which triceps lifts waste your time. Follow before your next arm day.
+Next: I delete 4 of your triceps lifts. Follow before your next arm day.
 ```
 CI copies each post's block into `output/<week>/<day>-<slug>/caption.md` for REP Master.

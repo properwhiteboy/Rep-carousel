@@ -16,10 +16,12 @@ Syntax: CLAUDE.md "Slide types and syntax" and README "Slide syntax". Week files
   2. Slide 2 is a `[cut]` deleted with 2 exercises, one of them the lift named on the cover (the most painful deletion).
   3. The `[sheet]` carries the post's ask under the workout as `ask:` (see "10/10 call to action" below; replaces the
      Dec 20 comment question).
-  4. The `[cta]` is the same ask: `headline: I know which **triceps lifts waste your time.**`,
+  4. The `[cta]` is the same ask, teasing the next post: `headline: Next: I delete 4 of your **triceps lifts.**`,
      `body: Follow before your next arm day.`, `action: Follow`.
   5. A `[cut]` with 1 item fills its card with REP and the stamp lands on him (renderer). Prefer 2 items per `[cut]` anyway.
-- **The Sheet** (2 a week): one complete workout on one `[sheet]`, then a short rules `[sheet]`. Ask: follow (10/10 call to action).
+- **The Sheet** (2 a week): `[cover]`, a short rules `[sheet]` (slide 2: the why behind the cover's number, with one stamped row),
+  then the complete workout on one `[sheet]` second-to-last, then `[cta]` (owner, Dec 27 2026: the workout comes last so people
+  keep scrolling). Ask: follow (10/10 call to action).
 - **The Audit** (1 a week, Sunday): REP stamps a whole workout line by line in a `[sheet]` (`- Barbell bench, 5 sets: DELETED`), one
   deadpan `[explainer]` line, then what's left. Use a follower's comment when there is one; otherwise a "classic" made-up
   workout, never passed off as a real person's. Number them (#1, #2 ...). Ask: follow (10/10 call to action).
@@ -56,7 +58,7 @@ text, cut the line. `[cut]` reasons 8 words or fewer.
 Every ask has all 5:
 1. **One action.** Never "follow, comment and save" together. No second ask anywhere in the post (no "Screenshot this"
    label, no comment question on a Follow post).
-2. **A payoff:** exactly what they get. "I know which triceps lifts waste your time", not "more tips".
+2. **A payoff:** exactly what they get next. "Next: I delete 4 of your triceps lifts", not "more tips".
 3. **A when:** their next workout ("before your next arm day"), never a date or "tomorrow".
 4. **A sting:** missing it feels like losing out. They train it wrong again if they don't follow.
 5. **Easy:** one tap.
@@ -65,12 +67,13 @@ Where it goes, word for word in all three places:
 - The `[cta]` (last slide): first sentence as `headline:` (payoff run in `**orange**`), second as `body:`, and a one-word
   `action: Follow` pill.
 - The `[sheet]` with the workout, as `ask:` (both sentences), because most viewers never reach the end. A post with two
-  sheets puts it under the workout (Sheet: the first sheet; Audit: "What's left"). Up to 3 lines; rows shrink to fit.
+  sheets puts it under the workout (Sheet: the workout sheet, second-to-last; Audit: "What's left"). Up to 3 lines; rows shrink to fit.
 - The caption's last line (rep-caption-rules).
 - The voiceover says it once, as `end:`. The `[sheet]` voice line doesn't repeat it (twice in a row costs watch time).
 
-Locked for every format (rep-voice "Locked ending"): "I know which [next post's muscle or day] lifts waste your time. Follow
-before your next [that] day." Next post not picked: "I know which lifts waste your time. Follow before your next workout."
+Locked for every format (rep-voice "Locked ending"): tease the real next post. Cut next: "Next: I delete [N] of your [muscle]
+lifts. Follow before your next [muscle] day." Sheet or Audit next: say what it is ("Next: your whole pull day on one slide.
+Follow before your next pull day."). [N] and the muscle match the next post's cover. Pick the next post before writing it.
 
 Check every post against all 5 before shipping and list any that fail.
 
@@ -82,6 +85,7 @@ Check every post against all 5 before shipping and list any that fail.
 ## Self-check before showing copy
 Hedge words; anything not true or defensible; jargon; reasons too long for the slide; repeated words;
 kg; a cover that breaks rep-cover-rules; images that aren't in `library/`; more than one ask; an ask missing any of the 5
-(10/10 call to action) or not word for word on the `[sheet]`, the `[cta]` and the caption's last line.
+(10/10 call to action) or not word for word on the `[sheet]`, the `[cta]` and the caption's last line; an ending whose number or
+muscle doesn't match the next post's cover.
 Then run a local render (`node scripts/render-week.js <monday>`) and read the warnings: any
 "shortened with …" warning means the copy is too long; fix the copy, don't accept the ellipsis.

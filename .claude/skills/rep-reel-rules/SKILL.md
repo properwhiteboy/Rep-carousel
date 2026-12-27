@@ -14,7 +14,8 @@ description: Rules for @repexplains animated Reels and voiceover scripts (weeks/
   voiced vs silent test ended; post what works). `voice: off` as the only line of a voice.md block still marks a silent post
   (no warning), but only when the owner asks for one.
 - Sounds: posts with `[cut]` or `[sheet]` get REP's scan / reject / approve sounds automatically, under the voice.
-- Length target 18-25 s. Something changes on screen about every second.
+- Length 18-25 s, and `reel-final.mp4` with the real voice is 25 s max (owner, Dec 26 2026; `/check --after-ship` reads
+  `finalSeconds` from CI). Short voice lines keep it there. Something changes on screen about every second.
 - Animated Reels are for Instagram. TikTok gets the photo slides; don't repost the Reel there.
 
 ## weeks/<monday>.voice.md

@@ -6,12 +6,12 @@ description: Rules for the [cover] slide and the Reel cover image (cover.jpg) of
 # Cover rules
 
 ## The [cover] slide
-- `title:` + `accent:`. The orange accent FINISHES the title's sentence:
-  `title: Your 90-second rest is` / `accent: too short`. Read together they are one sentence.
+- `title:` + `accent:`. The orange accent finishes the title's sentence (`title: Your 90-second rest is` / `accent: too short`)
+  or is a second short sentence (`title: Your 24-set shoulder day?` / `accent: Overhead press is out.`; owner, Dec 27 2026).
 - The hook rules apply (rep-hooks): about the viewer, no hedge words, no "ranked", about 8 words total.
 - Always `fit: hero` (since Dec 17, 2026): REP fills at least half the slide with the orange glow, the title sits above him, and
   the Reel shows all of it moving from the first frame. Keep title + accent to 3 lines in total.
-- Pick an image where REP is mid-exercise or the target muscle is lit up (`rep-back-double-biceps`). Standing poses are for the CTA.
+- Pick an image where REP is mid-exercise or the target muscle is lit up (`rep-back-double-biceps`). Standing poses are for the CTA, except Audits: their cover is REP's stamp pose (`rep-audit-barbell`; owner, Dec 27 2026).
 - `sub:` is a small tease in parentheses that adds a reason to keep swiping: `(set two is the proof)`,
   `(planks aren't even close)`. Never the hook itself.
 - `image:` one REP or exercise image that matches the hook.

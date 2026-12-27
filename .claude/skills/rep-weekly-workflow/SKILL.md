@@ -25,8 +25,10 @@ if none exists, the coming Monday. Say which week you picked.
 1. Day 1, plan: `/week <monday>`. Plan 7 posts, ask the owner's takes (2-4 tappable questions per post),
    write the week, voice and captions files, render locally, fix every warning, show the covers.
 2. `/fix <day> <what>` for any change; `/caption <day>` to redo a caption.
-3. `/ship <monday>`: PR, merge, CI renders everything in one run, list what's ready.
-4. Day 2 (or any day): the owner opens REP Master (`/master/`) on their phone, sets the times in Schedule (calendar
+3. `/check <monday>`: an independent subagent checks every post against every skill plus numbers, endings, contradictions,
+   images and privacy. `/week` can't call the week done, and `/ship` can't merge, until every check passes.
+4. `/ship <monday>`: PR, merge, CI renders everything in one run, list what's ready, then `/check <monday> --after-ship`.
+5. Day 2 (or any day): the owner opens REP Master (`/master/`) on their phone, sets the times in Schedule (calendar
    reminders), taps a day, saves the files, and posts by
    hand at the scheduled time (adding trending audio and Instagram's AI label for voiced Reels).
 
@@ -38,8 +40,12 @@ if none exists, the coming Monday. Say which week you picked.
 - No new tools or pipeline features until Jan 16, 2027 unless something is broken.
 - Vary hook formulas across the week (rep-hooks).
 - Every post ends with the locked follow ask (rep-voice "Locked ending"): no save, comment or SPLIT asks. Plan the posts in
-  order, because each ending names the next post. Sunday's names next Monday's, or uses the general line if that isn't picked.
-- Before `/ship`, read all 7 endings: each one is a follow, names the right next post, has no "tomorrow" or date, and matches the caption's
+  order, because each ending teases the next post: "Next: I delete 4 of your triceps lifts. Follow before your next arm day."
+  The number and muscle match the next post's cover; a Sheet or Audit is named for what it is ("Next: your whole pull day on
+  one slide."). Sunday's teases next Monday's, so pick next Monday before shipping Sunday, and fix the previous week's Sunday
+  ending if it was written before Monday was picked.
+- Before `/ship`, read all 7 endings (plus the previous Sunday's): each one is a follow, teases the right next post with the
+  right number and muscle, has no "tomorrow", day name or date, and matches the `[sheet]` ask, voice `end:` and every caption's
   last line. Moving a post to another day means rewriting its ending and the one before it.
 - Don't repeat the same Cut within 4 weeks. An older tier list on that muscle doesn't count: the Cut is a new claim.
 - Only images that exist in `library/`. If a great post needs new images, list them and ask.
