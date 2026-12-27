@@ -273,17 +273,17 @@ image: rep-holding-paper
 ---
 [sheet]
 label: What's left
-headline: 4 sets. **Delts covered.**
+headline: 4 sets. **Delts covered.**
 - Arnold press: 2 x 6-10
 - Lateral raise: 2 x 6-10
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
 - Every week: 2 times
-ask: I know which **lifts waste your time.** Follow before your next workout.
+ask: Next: I delete **3 of your quad lifts.** Follow before your next leg day.
 ---
 [cta]
-headline: I know which **lifts waste your time.**
-body: Follow before your next workout.
+headline: Next: I delete **3 of your quad lifts.**
+body: Follow before your next leg day.
 action: Follow
 fit: hero
 image: rep-clipboard

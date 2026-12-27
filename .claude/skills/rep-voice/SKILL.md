@@ -57,17 +57,20 @@ never "bad" or "useless".
 Lead magnet: comment **SPLIT** for REP's Simple Split, a free 4-day upper/lower program
 (Upper A, Lower A, rest, Upper B, Lower B). Not used as a post's ask while the follow ending below is locked.
 
-## Locked ending (owner, Dec 22 2026)
-Every post, every format (Cut, Sheet, Audit), ends with the same single ask: follow, because REP knows
-what to delete, tied to the next post's muscle or day.
-- Pattern: "I know which [next post's muscle or day] lifts waste your time. Follow before your next [that] day."
-- Example: "I know which triceps lifts waste your time. Follow before your next arm day."
-- No "tomorrow" and no dates: people see a post days after it goes up, and the ending has to still work.
-- The ending claims knowledge, so the slides prove it: every post has one specific "why" from the owner (which exercises to
+## Locked ending (owner, Dec 26 2026; replaces the Dec 22 "I know which ... lifts" line)
+Every post, every format (Cut, Sheet, Audit), ends with one ask, follow, and that ask clearly teases the real next post.
+- Next post is a Cut: "Next: I delete [N] of your [muscle] lifts. Follow before your next [muscle or day] day."
+  Example: "Next: I delete 4 of your triceps lifts. Follow before your next arm day."
+  [N] and [muscle] are the next post's cover number and muscle, exactly ("3 rows too many" -> "Next: I delete 3 of your rows.").
+- Next post is a Sheet or an Audit: say what it is. "Next: your whole pull day on one slide. Follow before your next pull day."
+  "Next: I audit a 6-day January plan. Follow before your next workout."
+- Still one ask: follow. No "tomorrow", no day names and no dates: people see a post days after it goes up.
+- The ending makes a promise, so the slides earn it: every post has one specific "why" from the owner (which exercises to
   delete, building a workout, form and feeling the muscle, when to add weight). Ask for it; never invent it. Prove it with the
   reason only: no credentials, job or anything that identifies the owner.
-- The reason names the real next post on the calendar. If the next one isn't picked yet, use
-  "I know which lifts waste your time. Follow before your next workout."
+- Sunday's ending teases next Monday's post. If the next post isn't picked yet, don't ship the ending: pick it first.
+- Moving or changing a post means rewriting its own ending and the ending of the post before it.
 - Never a save, comment, share or SPLIT ask, and no line pointing at a pinned sheet.
-- The caption's last line matches the last slide word for word.
-- Run it 2 weeks unchanged. Only the owner changes it, after checking the numbers. Until then this beats any other ask rule.
+- The same words everywhere: `[sheet]` `ask:`, `[cta]` headline + body, the voice `end:`, and the last line of the
+  Instagram caption, pinned comment and TikTok caption.
+- Only the owner changes this rule. Until then it beats any other ask rule. `/check` fails any post that breaks it.
