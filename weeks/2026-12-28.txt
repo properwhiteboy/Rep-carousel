@@ -4,7 +4,7 @@ title: Your quad workout has 3 exercises too many.
 accent: Lunges go first.
 sub: (the other 2 wobble too)
 fit: hero
-image: leg-extension
+image: rep-kicks-dumbbells
 ---
 [cut]
 verdict: deleted
@@ -50,7 +50,7 @@ title: Your pull day needs 10 sets.
 accent: Not 25.
 sub: (set 11 isn't hard)
 fit: hero
-image: rep-pulldown-side-eye
+image: rep-sits-on-deadlift
 ---
 [sheet]
 label: The rules
@@ -84,7 +84,7 @@ title: Your January plan has 4 extra lifts.
 accent: Bench goes first.
 sub: (all 4 are famous)
 fit: hero
-image: rep-bench-taped-off
+image: rep-drags-bench
 ---
 [cut]
 verdict: deleted
@@ -131,7 +131,7 @@ title: Your back day has 3 extra rows.
 accent: Dumbbell rows first.
 sub: (you'll miss one)
 fit: hero
-image: rep-back-double-biceps
+image: rep-drops-dumbbell-row
 ---
 [cut]
 verdict: deleted
@@ -177,7 +177,7 @@ title: Your leg day needs 10 sets.
 accent: Not 25.
 sub: (one famous lift is gone)
 fit: hero
-image: leg-press
+image: rep-walks-past-squat-rack
 ---
 [sheet]
 label: The rules
@@ -211,7 +211,7 @@ title: Your chest day has 4 extra lifts.
 accent: Push-ups go first.
 sub: (one is everyone's favorite)
 fit: hero
-image: rep-add-plate
+image: rep-plate-off-push-up
 ---
 [cut]
 verdict: deleted
