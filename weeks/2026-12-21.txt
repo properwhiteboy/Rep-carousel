@@ -251,7 +251,7 @@ image: rep-holding-paper
 [cover]
 title: Your 24-set shoulder day?
 accent: Overhead press is out.
-sub: (only 4 sets survive)
+sub: (only 2 lifts survive)
 fit: hero
 image: rep-audit-barbell
 ---
