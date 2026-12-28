@@ -136,8 +136,8 @@ image: rep-drops-dumbbell-row
 [cut]
 verdict: deleted
 headline: Gym favorite. **Deleted.**
-- Dumbbell row: You twist to lift more. Back does less.
-- Seated cable row: Same pull as the row I kept
+- Dumbbell row: One row is enough. The pad row wins.
+- Seated cable row: Same pull. Different handle.
 image: single-arm-db-row, seated-cable-row
 ---
 [cut]
@@ -149,7 +149,7 @@ image: inverted-row
 [cut]
 verdict: kept
 headline: These 2 **do the work**
-- Chest-supported row: The pad stops the twist. Your back pulls.
+- Chest-supported row: The pad holds you still. Your back pulls.
 - Lat pulldown: Full stretch, easy to add weight
 image: chest-supported-machine-row, lat-pulldown
 ---
@@ -256,7 +256,7 @@ image: rep-thumbs-up
 [cover]
 title: Your 6-day January plan?
 accent: Arm day is out.
-sub: (workout audit #3)
+sub: (only 4 days survive)
 fit: hero
 image: rep-audit-barbell
 ---
