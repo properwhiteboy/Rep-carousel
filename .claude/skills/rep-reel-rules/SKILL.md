@@ -15,7 +15,8 @@ description: Rules for @repexplains animated Reels and voiceover scripts (weeks/
   (no warning), but only when the owner asks for one.
 - Sounds: posts with `[cut]` or `[sheet]` get REP's scan / reject / approve sounds automatically, under the voice.
 - Length 18-25 s, and `reel-final.mp4` with the real voice is 25 s max (owner, Dec 26 2026; `/check --after-ship` reads
-  `finalSeconds` from CI). Short voice lines keep it there. Something changes on screen about every second.
+  `finalSeconds` from CI). Short voice lines keep it there. Sheets (4 slides) may run shorter than 18 s: they're quick on
+  purpose (owner, Dec 28 2026); the 25 s cap still applies. Something changes on screen about every second.
 - Animated Reels are for Instagram. TikTok gets the photo slides; don't repost the Reel there.
 
 ## weeks/<monday>.voice.md
