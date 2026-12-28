@@ -95,7 +95,7 @@ image: barbell-bench-press, back-squat
 ---
 [cut]
 verdict: deleted
-headline: Same problem. **Deleted.**
+headline: Same problem. **Both deleted.**
 - Deadlift: Your lower back quits before your glutes
 - Barbell row: Hard to keep your body still
 image: conventional-deadlift, barbell-bent-over-row
@@ -215,7 +215,7 @@ image: rep-plate-off-push-up
 ---
 [cut]
 verdict: deleted
-headline: Gym classics. **Deleted.**
+headline: Gym classics. **Both deleted.**
 - Push-up: Hard to add 5 lb. You add reps.
 - Dumbbell fly: Cable fly does the same job better
 image: push-up, db-fly
