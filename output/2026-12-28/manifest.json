@@ -1,0 +1,462 @@
+{
+  "week": "2026-12-28",
+  "baseUrl": "https://properwhiteboy.github.io/Rep-carousel/",
+  "posts": [
+    {
+      "day": "MON",
+      "date": "2026-12-28",
+      "slug": "quads-three-too-many",
+      "folder": "output/2026-12-28/mon-quads-three-too-many/",
+      "hash": "7f209e89cfc2149323b77264ee2d18e331668085b7ade4c47d2679c61cf43ca9",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-06.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/video.mp4",
+      "videoSeconds": 16.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/caption.md",
+      "captions": {
+        "instagram": "Lunges are out. Before you type, try one set without wobbling.\n\nWalking lunges and Bulgarian split squats test your balance first. Your balance quits before your quads do, so the set ends early. Goblet squats quit when your arms do.\n\nLeg press and leg extension. 2 hard sets each, 6-10 reps, twice a week. Hit 10 reps on both sets, then add weight.\n\n#quadworkout #legday #legpress #legextension #gymtips\nNext: your whole pull day on one slide. Follow before your next pull day.",
+        "pinned": "Next: your whole pull day on one slide. Follow before your next pull day.",
+        "tiktok": "Your quad workout has 3 exercises too many. Lunges go first 💀\nLeg press and leg extension stay.\n#gymtok #legday #quads #legworkout #gymtips\nNext: your whole pull day on one slide. Follow before your next pull day."
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-animated.mp4",
+      "animatedSeconds": 22.0,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-voiced.mp4",
+      "voicedSeconds": 26.9,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/reel-final.mp4",
+      "finalSeconds": 24.1,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/mon-quads-three-too-many/cover.jpg",
+      "reelHash": "7f209e89cfc2149323b77264ee2d18e331668085b7ade4c47d2679c61cf43ca9"
+    },
+    {
+      "day": "TUE",
+      "date": "2026-12-29",
+      "slug": "pull-day-ten-sets",
+      "folder": "output/2026-12-28/tue-pull-day-ten-sets/",
+      "hash": "0c0e44d5d963b85a4dcb18d1f7f095aa2a078f17bbb703277d03ed0771456482",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/reel-04.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/video.mp4",
+      "videoSeconds": 10.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/caption.md",
+      "captions": {
+        "instagram": "25 sets of pulling feels like work. Most of it isn't hard.\n\nSet 11 isn't hard. It's tired. Two sets with 0-1 reps left in the tank beat five you coast through.\n\nLat pulldown, chest-supported row, reverse pec deck, preacher curl, Bayesian curl. 2 hard sets each, 6-10 reps, rest 2-3 minutes, twice a week. Deadlifts aren't in it.\n\n#pullday #backworkout #latpulldown #workoutplan #gymtips\nNext: I delete 4 lifts from your January plan. Follow before your next workout.",
+        "pinned": "Next: I delete 4 lifts from your January plan. Follow before your next workout.",
+        "tiktok": "Your pull day needs 10 sets. Not 25.\n5 lifts, 2 hard sets each.\n#gymtok #pullday #backworkout #workoutplan #gymtips\nNext: I delete 4 lifts from your January plan. Follow before your next workout."
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/reel-animated.mp4",
+      "animatedSeconds": 15.2,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/reel-voiced.mp4",
+      "voicedSeconds": 18.9,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/reel-final.mp4",
+      "finalSeconds": 16.9,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/tue-pull-day-ten-sets/cover.jpg",
+      "reelHash": "0c0e44d5d963b85a4dcb18d1f7f095aa2a078f17bbb703277d03ed0771456482"
+    },
+    {
+      "day": "WED",
+      "date": "2026-12-30",
+      "slug": "january-plan-four-too-many",
+      "folder": "output/2026-12-28/wed-january-plan-four-too-many/",
+      "hash": "57a606d8d669b5a3eb3f7618897d0a845dac8b773a8eec86a9bcccbfaba1a1db",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-06.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/video.mp4",
+      "videoSeconds": 16.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/caption.md",
+      "captions": {
+        "instagram": "Bench press is out of your January plan. So are 3 other famous lifts.\n\nBench, squats, deadlifts and barbell rows all have the same problem. Something else quits before the muscle does: your shoulders, your lower back or your balance.\n\nSix lifts, 12 sets: leg press, seated leg curl, incline dumbbell press, chest-supported row, lat pulldown, lateral raise. 2 hard sets each, twice a week, for 8 weeks.\n\n#workoutplan #newyearworkout #benchpress #gymtips #fullbodyworkout\nNext: I delete 3 of your rows. Follow before your next back day.",
+        "pinned": "Next: I delete 3 of your rows. Follow before your next back day.",
+        "tiktok": "Your January plan has 4 extra lifts. Bench goes first 👀\n6 lifts, 12 sets. That's January.\n#gymtok #workoutplan #newyear #benchpress #gymtips\nNext: I delete 3 of your rows. Follow before your next back day."
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-animated.mp4",
+      "animatedSeconds": 22.2,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-voiced.mp4",
+      "voicedSeconds": 25.9,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-final.mp4",
+      "finalSeconds": 23.2,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/cover.jpg",
+      "reelHash": "57a606d8d669b5a3eb3f7618897d0a845dac8b773a8eec86a9bcccbfaba1a1db"
+    },
+    {
+      "day": "THU",
+      "date": "2026-12-31",
+      "slug": "back-three-rows",
+      "folder": "output/2026-12-28/thu-back-three-rows/",
+      "hash": "b7d53ddab0cd51662f25d73e850a65bebcaff922022cc108ae95c192707c057c",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-06.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/video.mp4",
+      "videoSeconds": 16.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/caption.md",
+      "captions": {
+        "instagram": "Dumbbell rows are out. You only need one row, and it's not this one.\n\nOne row is enough, and the chest-supported row wins: the pad holds you still, so your back does the pulling. Seated cable rows do the same pull. Inverted rows are hard to add weight to.\n\nChest-supported row and lat pulldown. 2 hard sets each, 6-10 reps, twice a week. Hit 10 reps on both sets, then add weight.\n\n#backworkout #backday #dumbbellrow #latpulldown #gymtips\nNext: your whole leg day on one slide. Follow before your next leg day.",
+        "pinned": "Next: your whole leg day on one slide. Follow before your next leg day.",
+        "tiktok": "Your back day has 3 extra rows. Dumbbell rows go first 💀\nChest-supported row and lat pulldown stay.\n#gymtok #backday #backworkout #rows #gymtips\nNext: your whole leg day on one slide. Follow before your next leg day."
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-animated.mp4",
+      "animatedSeconds": 22.0,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-voiced.mp4",
+      "voicedSeconds": 26.2,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-final.mp4",
+      "finalSeconds": 23.5,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/cover.jpg",
+      "reelHash": "b7d53ddab0cd51662f25d73e850a65bebcaff922022cc108ae95c192707c057c"
+    },
+    {
+      "day": "FRI",
+      "date": "2027-01-01",
+      "slug": "leg-day-ten-sets",
+      "folder": "output/2026-12-28/fri-leg-day-ten-sets/",
+      "hash": "cc4d0f5ec8d721fe9112afe7ea27a3d651449cc8fb9548a15b9c9b1777f4125b",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-04.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/video.mp4",
+      "videoSeconds": 10.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/caption.md",
+      "captions": {
+        "instagram": "A 25-set leg day isn't hard. It's survival.\n\nBy set 20 you're just getting through it. Two hard sets with 0-1 reps left in the tank do the job.\n\nLeg press, leg extension, hip thrust, seated leg curl, standing calf raise. 2 hard sets each, 6-10 reps, rest 2-3 minutes, twice a week. No squats.\n\n#legday #legworkout #legpress #workoutplan #gymtips\nNext: I delete 4 of your chest lifts. Follow before your next chest day.",
+        "pinned": "Next: I delete 4 of your chest lifts. Follow before your next chest day.",
+        "tiktok": "Your leg day needs 10 sets. Not 25. One famous lift didn't make it.\n5 lifts, 2 hard sets each.\n#gymtok #legday #legworkout #workoutplan #gymtips\nNext: I delete 4 of your chest lifts. Follow before your next chest day."
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-animated.mp4",
+      "animatedSeconds": 15.2,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-voiced.mp4",
+      "voicedSeconds": 18.2,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-final.mp4",
+      "finalSeconds": 16.3,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/cover.jpg",
+      "reelHash": "cc4d0f5ec8d721fe9112afe7ea27a3d651449cc8fb9548a15b9c9b1777f4125b"
+    },
+    {
+      "day": "SAT",
+      "date": "2027-01-02",
+      "slug": "chest-four-too-many",
+      "folder": "output/2026-12-28/sat-chest-four-too-many/",
+      "hash": "3e7baf0fdb285ff6122f56da43b24e48b4960bcaca70bbc3477b8ff8fa309c42",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-06.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/video.mp4",
+      "videoSeconds": 16.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/caption.md",
+      "captions": {
+        "instagram": "Push-ups are out. It's hard to add 5 lb to one.\n\nSo you add reps until it's cardio. The cable fly does the dumbbell fly's job better. Barbell bench: your shoulders take over. Decline bench is the same lift at a new angle.\n\nIncline dumbbell press and cable fly. 2 hard sets each, 6-10 reps, twice a week. Hit 10 reps on both sets, then add weight.\n\n#chestworkout #chestday #pushups #benchpress #gymtips\nNext: I audit a 6-day January plan. Follow before your next workout.",
+        "pinned": "Next: I audit a 6-day January plan. Follow before your next workout.",
+        "tiktok": "Your chest day has 4 extra lifts. Push-ups go first 💀\nIncline dumbbell press and cable fly stay.\n#gymtok #chestday #chestworkout #pushups #gymtips\nNext: I audit a 6-day January plan. Follow before your next workout."
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-animated.mp4",
+      "animatedSeconds": 22.2,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-voiced.mp4",
+      "voicedSeconds": 26.3,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-final.mp4",
+      "finalSeconds": 23.5,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/cover.jpg",
+      "reelHash": "3e7baf0fdb285ff6122f56da43b24e48b4960bcaca70bbc3477b8ff8fa309c42"
+    },
+    {
+      "day": "SUN",
+      "date": "2027-01-03",
+      "slug": "six-day-plan-audit",
+      "folder": "output/2026-12-28/sun-six-day-plan-audit/",
+      "hash": "7d44d14f2ed230eb80bdb628778d65a48d0d6ce83a1006169364f0e0f58a8a14",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-05.jpg"
+        }
+      ],
+      "video": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/video.mp4",
+      "videoSeconds": 13.5,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/caption.md",
+      "captions": {
+        "instagram": "Workout audit #3: the classic 6-day bro split. Arm day didn't survive.\n\nYour arms already worked on back day and chest day. They don't need their own day. Abs day went too: they fit on the days you already train.\n\nWhat's left: 4 days. Upper, lower, rest, upper, lower. Each muscle twice a week, 2 hard sets per exercise.\n\n#workoutsplit #brosplit #upperlower #workoutplan #gymtips\nNext: I delete 3 of your calf lifts. Follow before your next leg day.",
+        "pinned": "Next: I delete 3 of your calf lifts. Follow before your next leg day.",
+        "tiktok": "Your 6-day January plan? Arm day is out.\n4 days left. Nothing missing.\n#gymtok #workoutsplit #upperlower #workoutplan #gymtips\nNext: I delete 3 of your calf lifts. Follow before your next leg day."
+      },
+      "reelWarnings": [],
+      "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-animated.mp4",
+      "animatedSeconds": 18.2,
+      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-voiced.mp4",
+      "voicedSeconds": 21.1,
+      "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-final.mp4",
+      "finalSeconds": 18.9,
+      "finalVoiced": true,
+      "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/cover.jpg",
+      "reelHash": "7d44d14f2ed230eb80bdb628778d65a48d0d6ce83a1006169364f0e0f58a8a14"
+    }
+  ],
+  "skipped": []
+}
