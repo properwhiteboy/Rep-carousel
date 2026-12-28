@@ -37,3 +37,5 @@ Writing the lines:
 ## Visual rules (checked by CI and by eye)
 - 1080x1920, 30 fps, no audio except the voiceover.
 - Everything inside the Reel safe zone: x 80-960, y 220-1520 (nothing in the top 220, bottom 400, right 120).
+- In the Reel a one-word sentence gets its own line ("POPULAR.", "DELETED."): that's the style, not a stranded word (owner,
+  Dec 28 2026). A lone last word inside one sentence is still a fail.

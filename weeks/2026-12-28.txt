@@ -90,7 +90,7 @@ image: rep-drags-bench
 verdict: deleted
 headline: Famous. **Still deleted.**
 - Bench press: Your shoulders quit before your chest
-- Back squat: Balance gives out before your legs
+- Back squat: Balance gives out. Legs still fresh.
 image: barbell-bench-press, back-squat
 ---
 [cut]
@@ -246,7 +246,7 @@ headline: 4 sets. **Chest done.**
 ask: Next: I audit a 6-day **January plan.** Follow before your next workout.
 ---
 [cta]
-headline: Next: I audit a 6-day | **January plan.**
+headline: Next: I audit | **a 6-day January plan.**
 body: Follow before your next workout.
 action: Follow
 fit: hero
