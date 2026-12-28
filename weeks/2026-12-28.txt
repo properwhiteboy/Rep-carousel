@@ -2,7 +2,7 @@
 [cover]
 title: Your quad workout has 3 exercises too many.
 accent: Lunges go first.
-sub: (the other 2 wobble too)
+sub: (split squats wobble too)
 fit: hero
 image: rep-kicks-dumbbells
 ---
@@ -35,10 +35,10 @@ headline: 4 sets. **Quads done.**
 - Rest: 2-3 min
 - Every week: 2 times
 - Hit 10 on both sets: Add weight
-ask: Next: your whole **pull day on one slide.** Follow before your next pull day.
+ask: Next: your whole pull day **on one slide.** Follow before your next pull day.
 ---
 [cta]
-headline: Next: your whole **pull day on one slide.**
+headline: Next: your whole pull day | **on one slide.**
 body: Follow before your next pull day.
 action: Follow
 fit: hero
@@ -162,10 +162,10 @@ headline: 4 sets. **Back done.**
 - Rest: 2-3 min
 - Every week: 2 times
 - Hit 10 on both sets: Add weight
-ask: Next: your whole **leg day on one slide.** Follow before your next leg day.
+ask: Next: your whole leg day **on one slide.** Follow before your next leg day.
 ---
 [cta]
-headline: Next: your whole **leg day on one slide.**
+headline: Next: your whole leg day | **on one slide.**
 body: Follow before your next leg day.
 action: Follow
 fit: hero
@@ -243,10 +243,10 @@ headline: 4 sets. **Chest done.**
 - Rest: 2-3 min
 - Every week: 2 times
 - Hit 10 on both sets: Add weight
-ask: Next: I audit a **6-day January plan.** Follow before your next workout.
+ask: Next: I audit a 6-day **January plan.** Follow before your next workout.
 ---
 [cta]
-headline: Next: I audit a **6-day January plan.**
+headline: Next: I audit a 6-day | **January plan.**
 body: Follow before your next workout.
 action: Follow
 fit: hero
