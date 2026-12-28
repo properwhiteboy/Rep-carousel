@@ -97,7 +97,7 @@ image: barbell-bench-press, back-squat
 verdict: deleted
 headline: Same problem. **Deleted.**
 - Deadlift: Your lower back quits before your glutes
-- Barbell row: Hard to hold your back still
+- Barbell row: Hard to keep your body still
 image: conventional-deadlift, barbell-bent-over-row
 ---
 [cut]
@@ -143,7 +143,7 @@ image: single-arm-db-row, seated-cable-row
 [cut]
 verdict: deleted
 headline: One more **gone**
-- Inverted row: Bodyweight. You can't add 5 lb.
+- Inverted row: Bodyweight. Hard to add 5 lb.
 image: inverted-row
 ---
 [cut]
@@ -216,7 +216,7 @@ image: rep-plate-off-push-up
 [cut]
 verdict: deleted
 headline: Gym classics. **Deleted.**
-- Push-up: Can't add 5 lb. So you add reps.
+- Push-up: Hard to add 5 lb. So you add reps.
 - Dumbbell fly: Cable fly does the same job better
 image: push-up, db-fly
 ---
@@ -224,7 +224,7 @@ image: push-up, db-fly
 verdict: deleted
 headline: Famous presses. **Not needed.**
 - Barbell bench: Your shoulders take over the press
-- Decline bench: Same press, new angle.
+- Decline bench: Same lift, new angle.
 image: barbell-bench-press, decline-bench-press
 ---
 [cut]
