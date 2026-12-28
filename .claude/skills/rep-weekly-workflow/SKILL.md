@@ -47,7 +47,8 @@ if none exists, the coming Monday. Say which week you picked.
 - Before `/ship`, read all 7 endings (plus the previous Sunday's): each one is a follow, teases the right next post with the
   right number and muscle, has no "tomorrow", day name or date, and matches the `[sheet]` ask, voice `end:` and every caption's
   last line. Moving a post to another day means rewriting its ending and the one before it.
-- Don't repeat the same Cut within 4 weeks. An older tier list on that muscle doesn't count: the Cut is a new claim.
+- Don't repeat the same Cut within 4 weeks. Same Cut = the same lifts deleted; keeping the same lifts with new deletions is a new
+  Cut (owner, Dec 28 2026). An older tier list on that muscle doesn't count: the Cut is a new claim.
 - Only images that exist in `library/`. If a great post needs new images, list them and ask.
 
 ## Local render (checking, not committing)

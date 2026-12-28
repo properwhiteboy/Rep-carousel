@@ -40,6 +40,7 @@ Load rep-voice, rep-hooks and rep-cover-rules first. This is a check: change not
      ("things", "stuff", "some exercises").
    - **Third grade:** flag each word on screen or in the voice a kid wouldn't know ("limit", "stable", "slack",
      "optimal"). Common gym words the audience knows (quads, glutes, hamstrings, sets, reps) are fine; say so.
+     "Audit" is allowed: it is the Audit format's name (owner, Dec 28 2026).
    - **Names, numbers, emotion:** a number, a named exercise or muscle, "your", or a feeling (mad, wrong, wasted).
      It must be in the BIG text: the small sub doesn't count (rep-hooks).
    - **First 10 seconds:** name the post's most interesting line or detail (usually the most painful deletion
