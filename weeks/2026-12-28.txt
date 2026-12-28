@@ -116,12 +116,12 @@ headline: 6 lifts. **12 sets.**
 - Chest-supported row: 2 x 6-10
 - Lat pulldown: 2 x 6-10
 - Lateral raise: 2 x 6-10
-ask: Next: I delete **3 of your rows.** Follow before your next back day.
+ask: Finish 8 weeks. **Get my next program free.** Challenge starts Jan 4. Follow and comment "IN."
 ---
 [cta]
-headline: Next: I delete **3 of your rows.**
-body: Follow before your next back day.
-action: Follow
+headline: Finish 8 weeks. | **Get my next program free.**
+body: Challenge starts Jan 4. | Follow and comment "IN."
+action: Follow + comment "IN"
 fit: hero
 image: rep-one-finger
 
@@ -196,12 +196,12 @@ headline: The whole **leg day**
 - Hip thrust: 2 x 6-10
 - Seated leg curl: 2 x 6-10
 - Standing calf raise: 2 x 6-10
-ask: Next: I delete **4 of your chest lifts.** Follow before your next chest day.
+ask: Finish 8 weeks. **Get my next program free.** Challenge starts Jan 4. Follow and comment "IN."
 ---
 [cta]
-headline: Next: I delete **4 of your chest lifts.**
-body: Follow before | your next chest day.
-action: Follow
+headline: Finish 8 weeks. | **Get my next program free.**
+body: Challenge starts Jan 4. | Follow and comment "IN."
+action: Follow + comment "IN"
 fit: hero
 image: rep-two-fingers-box
 
@@ -282,11 +282,11 @@ headline: 4 days. **Same muscles, twice.**
 - Days 2 and 5: Legs
 - Day 3: Rest
 - Arms and abs: Inside those days
-ask: Next: I delete **3 of your calf lifts.** Follow before your next leg day.
+ask: Next: day 1 of the challenge. **Finish 8 weeks, get a free program.** Follow and comment "IN."
 ---
 [cta]
-headline: Next: I delete **3 of your calf lifts.**
-body: Follow before your next leg day.
-action: Follow
+headline: Next: **day 1 of the challenge.**
+body: Finish 8 weeks, get a free program. | Follow and comment "IN."
+action: Follow + comment "IN"
 fit: hero
 image: rep-clipboard
