@@ -390,6 +390,17 @@ def rich_wrap(toks, font, maxw):
     if cur: lines.append(cur)
     return lines
 
+def rich_wrap_balanced(toks, font, maxw):
+    """rich_wrap with the same number of lines but evenly long (like wrap_balanced), so no lone last word."""
+    lines = rich_wrap(toks, font, maxw)
+    if len(lines) < 2: return lines
+    lo, hi = 1, int(maxw)
+    while lo < hi:
+        mid = (lo + hi) // 2
+        if len(rich_wrap(toks, font, mid)) <= len(lines): hi = mid
+        else: lo = mid + 1
+    return rich_wrap(toks, font, lo)
+
 def rich_layer(line, font, base=CHAR, accent=OR):
     d = ImageDraw.Draw(Image.new('RGBA', (8, 8))); full = ' '.join(word_text(w) for w in line)
     bb = d.textbbox((0, 0), full, font=font); im = Image.new('RGBA', (bb[2] - bb[0] + 8, bb[3] - bb[1] + 8), (0, 0, 0, 0))
@@ -453,8 +464,8 @@ class StoryReel(Reel):
         """Wrapped headline lines; " | " is a real break, and a headline that needs 2 lines breaks before its orange
         run when both halves fit, so no line ends up with one stranded word."""
         f = F(ANTON, size)
-        if ' | ' in text: return [l for part in text.split(' | ') for l in rich_wrap(rich_upper(rich_tokens(part)), f, 880)]
-        lines = rich_wrap(rich_upper(rich_tokens(text)), f, 880); m = re.match(r'^(.+?)\s+(\*\*.+)$', text)
+        if ' | ' in text: return [l for part in text.split(' | ') for l in rich_wrap_balanced(rich_upper(rich_tokens(part)), f, 880)]
+        lines = rich_wrap_balanced(rich_upper(rich_tokens(text)), f, 880); m = re.match(r'^(.+?)\s+(\*\*.+)$', text)
         if len(lines) == 2 and m:
             two = [rich_wrap(rich_upper(rich_tokens(x)), f, 880) for x in m.groups()]
             if all(len(x) == 1 for x in two): return two[0] + two[1]

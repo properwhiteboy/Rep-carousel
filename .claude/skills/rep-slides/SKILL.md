@@ -9,7 +9,7 @@ Syntax: CLAUDE.md "Slide types and syntax" and README "Slide syntax". Week files
 `=== MON | kebab-slug ===` headers and `image: <library-name>` lines.
 
 ## Pick the format (Dec 17, 2026 to Jan 15, 2027: only these three)
-- **The Cut** (4 a week): one muscle, the usual exercises, REP deletes most of them. `[cover]` hero, 1-2 `[cut]` deleted, 1-2 `[cut]`
+- **The Cut** (4 a week): one muscle (or one whole plan, e.g. "Your January plan has 4 extra lifts"; owner, Dec 28 2026), the usual exercises, REP deletes most of them. `[cover]` hero, 1-2 `[cut]` deleted, 1-2 `[cut]`
   kept, one `[sheet]` with how to run it, `[cta]` hero. The number on the cover must equal the exercises deleted.
   Cut standard (owner, Dec 20 2026):
   1. Max 6 slides.

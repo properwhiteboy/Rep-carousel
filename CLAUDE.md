@@ -205,6 +205,8 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   section.
 - Hook scene title and accent use balanced wrapping (`wrap_balanced`, like the app's `wrapBalanced`): title at most 2
   lines (100px, shrinking to 72), accent at most 3 (170px, down to 110). Before Dec 13 2026 words past 2 title lines were dropped.
+  Story Reel headlines and asks (`head_lines`, end scene included) are balanced too (`rich_wrap_balanced`, owner, Dec 28 2026):
+  no lone last word.
 - Incremental renders: `render-week.js` stores a per-post `hash` (post text, its voice.md block, the library files it
   names, `app.js`, `index.html`, both render scripts, `fonts/`, the Pages URL) and keeps a post's files and manifest entry
   when the hash matches; `animated-reel.py` skips posts whose `reelHash` equals `hash` (and that have reel-final.mp4 and
