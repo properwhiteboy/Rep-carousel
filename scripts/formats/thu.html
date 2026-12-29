@@ -1,0 +1,34 @@
+<!DOCTYPE html><meta charset=utf-8><link rel=stylesheet href=base.css><body>
+<div class=s id=q><div class=h id=t1 style="top:226px;white-space:nowrap;font-size:122px;color:#FFF6EA"></div><div class=h id=t2 style="top:378px;font-size:72px;color:#FFD3A6;font-weight:700"></div><div id=board class=f></div>
+<svg id=tm class=abs style="left:390px;top:827px" width=260 height=260><circle cx=130 cy=130 r=122 fill=#191715 /><circle cx=130 cy=130 r=100 fill=none stroke=#ffffff22 stroke-width=20 /><circle id=tc cx=130 cy=130 r=100 fill=none stroke=#F58A2E stroke-width=20 stroke-linecap=round pathLength=1 stroke-dasharray="1 2" transform="rotate(-90 130 130)"/></svg><div id=tn class="abs lt" style="left:390px;top:827px;width:260px;line-height:254px;text-align:center;font-size:140px;font-weight:800"></div></div>
+<div class=s id=win><div class=h id=w1 style="top:1212px;font-size:130px;color:#FFF6EA"></div><div class=h id=w2 style="top:1356px;font-size:58px;color:#fff;font-weight:600;line-height:1.2"></div></div>
+<script src=base.js></script><script>
+const X=[['dr','Dumbbell row','A'],['sc','Seated cable row','B'],['cs','Chest-supported row','C'],['ir','Inverted row','D']];
+const POS=[[92,536],[532,536],[92,962],[532,962]],W=416,HH=402;
+const CUT=[4.55,7.75,1e9,5.3];
+const half=(x,c)=>`<div class=f style="clip-path:polygon(${c?'-20% 66%,120% 34%,120% 130%,-20% 130%':'-20% -20%,120% -20%,120% 34%,-20% 66%'})"><div class=card style="inset:0;border-radius:72px;box-shadow:none"><img src=${x[0]}.png style="left:34px;top:54px;width:348px;height:244px"><div class=abs style="${'BD'.includes(x[2])?'right':'left'}:26px;top:24px;width:66px;height:66px;border-radius:50%;background:#2b2927;color:#fff;font-size:40px;line-height:66px;text-align:center;letter-spacing:0">${x[2]}</div><div class=abs style="left:0;right:0;bottom:28px;text-align:center;font-size:40px;letter-spacing:-.035em">${x[1]}</div></div></div>`;
+$('board').innerHTML=X.map((x,i)=>`<div class=abs id=c${i} style="width:${W}px;height:${HH}px">${half(x,0)+half(x,1)}${LINE('l'+i,195,900,-242)}<div class=pill id=p${i} style="left:58px;top:158px;width:300px;height:84px;line-height:82px;font-size:48px;background:#1c1a18;color:#FFF6EA;box-shadow:0 14px 30px #0007,inset 0 0 0 3px #ffffff2e">DELETED</div></div>`).join('');
+words('t1',`4|rows.|${OR}1</span>|stays.`);words('w1','C|stays.');words('w2','The|pad|holds|you|still.|/|Your|back|does|the|pulling.');
+endInit({img:'side',fs:102,y2:462,h1:`Next: your whole leg|/|day ${OR}on one slide.</span>`,sub:'Follow before your|/|next leg day.',pill:'Follow @repexplains',done:'Following ✓',tap:2.4});
+const TIT=[[-9,'Pick yours. 3 seconds.'],[4.45,'Dumbbell row: one row is enough.'],[5.22,'Inverted row: hard to add 5 lb.'],[6.15,'B or C?'],[7.72,'Seated cable row: same pull.']];
+window.DUR=13.2;const E=10.75;
+window.render=t=>{const w=t>=8.35;bg(t,0,1,P(t,E-.08,.22));if(w){st('bo',{opacity:P(t,8.35,.3)*(1)});st('bd',{opacity:1-P(t,8.35,.3)})}
+ st('q',{display:t<E+.1?'block':'none'});st('win',{display:t>=8.3&&t<E+.1?'block':'none'});
+ rise('t1',t,-.42,.05);const cur=TIT.filter(x=>t>=x[0]).at(-1);if($('t2').textContent!=cur[1])$('t2').textContent=cur[1];const k=eo(P(t,Math.max(cur[0],-.4),.4));st('t2',{fontSize:cur[1].length>24?'58px':'72px',whiteSpace:'nowrap',opacity:k*(1-P(t,8.1,.2)),transform:`translateY(${(1-k)*40}px) scale(${1+.06*Math.exp(-Math.max(0,t-cur[0])*8)*(cur[0]>0)})`});
+ st('t1',{opacity:1-P(t,8.1,.2)});
+ // timer
+ const a=1.2,c=t-a,n=3-Math.floor(cl(c,0,2.999));const ts=.66*sp(t,.75,.6,17)*(1-ei(P(t,4.2,.22)));st('tm',{transform:`scale(${ts*(1+.10*Math.exp(-(cl(c,0,3)%1)*9)*(c>0&&c<3))})`});st('tc',{strokeDashoffset:cl(c/3)});$('tn').textContent=n;st('tn',{transform:`scale(${ts*(1+.35*Math.exp(-(cl(c,0,3)%1)*11)*(c>0&&c<3))})`});
+ let sh=0;X.forEach((x,i)=>{const e=$('c'+i),s=sp(t,-.28+i*.07,.72,13),h=t-CUT[i],o=h>0?eo(cl(h/.4)):0;let [X0,Y0]=POS[i],sc=1,rot=Math.sin(t*1.7+i*2)*.9,op=cl(s*2);if(h>0&&h<.5)sh=Math.max(sh,Math.exp(-h*13));
+  if(i==1||i==2){const m=io(P(t,5.95,.55));const TY=i==1?560:1020;X0+=(312-X0)*m;Y0+=((i==1?548:1010)-Y0)*m;sc=1+.0*m;
+   // suspense spotlight
+   if(t>6.5&&t<7.75){const ph=(t-6.5),fr=Math.floor(3*ph+4.6*ph*ph*.5),onB=fr%2==(i==1?0:1);sc*=onB?1.09:.93;op=onB?1:.45}
+   if(i==2&&t>7.75){const g=io(P(t,8.05,.5));X0+=(312-X0);sc=1.0+g*.85;Y0=1010+(500-1010)*0+g*(610-1010);}}
+  if(i==0||i==3){const q=ei(P(t,5.95,.35));if(q>0){Y0+=q*(i==0?-1200:1200);X0+=q*(i==0?-300:300);rot+=q*30*(i==0?-1:1)}}
+  if(i==1){const q=ei(P(t,8.1,.32));Y0-=q*1400;rot-=q*20}
+  st(e,{left:X0+'px',top:Y0+'px',zIndex:i==2?5:1,opacity:op,transform:`translateY(${(1-s)*300}px) scale(${(.6+.4*s)*sc}) rotate(${i==2&&t>8.3?Math.sin(t*2)*1:rot}deg)`});
+  const A=e.children[0],B=e.children[1];A.style.transform=`translate(${-14*o}px,${-22*o}px) rotate(${-4*o}deg)`;B.style.transform=`translate(${14*o}px,${22*o}px) rotate(${3*o}deg)`;A.style.clipPath=h>-.02?A.dataset.c||(A.dataset.c=A.style.clipPath):(A.dataset.c=A.dataset.c||A.style.clipPath,'none');B.style.visibility=h>-.02?'visible':'hidden';A.style.filter=B.style.filter=o?`grayscale(${.9*o}) brightness(${1-.3*o})`:'';
+  cutLine('l'+i,h);const ps=sp(t,CUT[i]+.03,.6,22);st('p'+i,{transform:`scale(${ps})`,opacity:cl(ps*3)})});
+ st('board',{transform:`translate(${Math.sin(t*90)*10*sh}px,${Math.cos(t*76)*12*sh}px)`});
+ if(t>=8.3){rise('w1',t,8.5);rise('w2',t,8.85,.045)}
+ st('q',{opacity:1-P(t,E-.12,.18)});st('win',{opacity:1-P(t,E-.12,.18)});endCard(t,E)};
+</script>
