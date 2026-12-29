@@ -12,7 +12,9 @@ function build(s,c){const n=s.lifts.length,L=n-1,S=[-.35],G=[.65],gap=mix(.6,.5,
  const reads=s.lifts.map((l,i)=>({what:l.kept?'kept':'deleted',lift:l.name,text:l.reason,from:i?S[i]:0,to:i<L?G[i]-.12:Z+.46}));
  reads.unshift({what:'hook',text:plain(s.hook),from:0,to:Z+.46});
  reads.push({what:'line',text:plain(s.nope),from:Z+.5,to:Z+.95},{what:'line',text:plain(s.stays),from:Z+1,to:M0},{what:'line',text:plain(s.matches),from:M0+.3,to:E-.1},{what:'line',text:plain(s.tagline),from:M0+.95,to:E-.1});
- return {S,G,Z,M0,E,L,len,tap:len-1.75,holds:h,sounds:snd,reads,cuts:[...G.slice(0,L).map(g=>g+.05),M0+.06],cover:.45}}
+ const say=s.lifts.map((l,i)=>{const h=i?'':plain(s.hook)+'. ';return {u:i?S[i]+.04:0,until:i<L?G[i]+.2:Z+.48,text:h+l.name+'. '+l.reason,alt:i<L?h+l.reason:''}});
+ say.push({u:Z+.5,until:Z+.96,text:s.nope},{u:Z+1,until:M0-.05,text:s.stays},{u:M0+.25,until:E,text:plain(s.matches)+'. '+plain(s.tagline)});
+ return {say,S,G,Z,M0,E,L,len,tap:len-1.75,holds:h,sounds:snd,reads,cuts:[...G.slice(0,L).map(g=>g+.05),M0+.06],cover:.45}}
 
 function setup(s){const X=s.lifts,n=X.length,kept=X.filter(l=>l.kept),K=kept.length;
  const big='position:absolute;padding:0 44px;height:128px;line-height:122px;font-size:78px;border-radius:36px;';

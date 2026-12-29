@@ -10,7 +10,9 @@ function build(s,c){const X=s.lifts,K=X.findIndex(l=>l.kept),R=s.rival,first=X.m
  const snd=[...TIMER_SOUNDS],cuts=[];[...first,R].forEach(i=>{snd.push(['slice',cut[i]-.07,.8],['hit',cut[i],.95]);cuts.push(cut[i])});
  snd.push(['whoosh',D,.35],['hit',D+.5,.4],['riser',D+.55,.35,1.2],['whoosh',F+.35,.4],['hit',W+.02,.75],['ding',F+.75,.5],['tick',F+1.15,.4,1500]);
  for(let k=0,seen=0;k<1.25;k+=1/240){const f=Math.floor(3*k+2.3*k*k);if(f!=seen){seen=f;snd.push(['tick',D+.55+k,.7,1100+90*f])}}
- const len=mix(4.2,4.05,c);return {K,R,first,cut,D,F,W,E,len,tap:len-1.7,holds:h,lines,sounds:snd,reads,cuts:[...cuts,W+.02],cover:.72}}
+ const len=mix(4.2,4.05,c);
+ const talk=i=>({text:X[i].name+'. '+X[i].reason,alt:X[i].reason}),said=[{u:0,until:4.4,text:plain(s.hook)+' '+plain(s.ask)},...first.map((i,j)=>({u:cut[i],until:j<first.length-1?cut[i]+gap-.08:D+.1,...talk(i)})),{u:D+.2,until:F-.08,text:s.duel},{u:F,until:F+.6,...talk(R)},{u:F+.72,until:E,text:win}];
+ return {say:said,K,R,first,cut,D,F,W,E,len,tap:len-1.7,holds:h,lines,sounds:snd,reads,cuts:[...cuts,W+.02],cover:.72}}
 
 function setup(s){const n=s.lifts.length,B=window.B=BOARD(n);
  $('grain').insertAdjacentHTML('beforebegin',`<div class=s id=q><div class=h id=t1 style="top:226px;white-space:nowrap;color:#FFF6EA"></div><div class=h id=t2 style="top:384px;color:#FFD3A6;font-weight:700"></div><div id=board class=f></div>${TIMER(B.mid)}</div>

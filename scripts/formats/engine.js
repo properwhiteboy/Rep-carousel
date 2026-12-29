@@ -89,12 +89,24 @@ const frame=(T,u,dur,E)=>{const s=T-dur;if(s<-LOOP){render(u);endCard(u,E);st('e
 let DUR,NF;
 window.show=T=>{const u=U(T);frame(T,u,DUR,PLAN.E)};
 window.still_=T=>PLAN.holds.some(([u,l,x])=>{const u0=U(T-1/60),u1=U(T+1/30);return x>.1&&u0>=u&&u1<=u+l});   // inside a hold: nothing to blur
+// Voice (reel-voice: on). A plan's `say` lists what REP says: {u, until, text, alt, lvl}. SPEC.say has the seconds each text takes.
+// A line that needs longer than its window stretches the still moment inside it, so nothing is rushed and no two lines overlap.
+// Too long in total? First the lines with lvl 1 use their shorter `alt` (the lift's name is on screen), then lvl 2 (the ending).
+const GAP=.12,lineOf=(x,lvl)=>plain(lvl>=(x.lvl||1)&&x.alt!=null?x.alt:x.text);
+const endLine=()=>{const h=plain(SPEC.end.headline),b=plain(SPEC.end.body),dot=s=>/[.!?]"?$/.test(s)?s:s+'.';return {u:PLAN.E+.2,text:dot(h)+' '+dot(b),alt:dot(h),lvl:2}};
+function voice(lvl){const L=PLAN.say.concat([endLine()]).map(x=>({...x,text:lineOf(x,lvl)})).filter(x=>x.text),out=[];
+ for(const x of L){const from=Math.max(.15,M(x.u)+.03,out.length?out.at(-1).to+GAP:0),d=SPEC.say[x.text],end=x.until==null,lim=end?total(PLAN)-LOOP:M(x.until),short=from+d+GAP-lim;
+  if(short>0){const top=end?PLAN.E+PLAN.tap-.6:x.until,h=end?null:PLAN.holds.filter(h=>h[0]>=x.u-.05&&h[0]+h[1]<=top).at(-1);
+   if(h)h[2]+=short;else{PLAN.holds.push([top-.1,.06,short]);PLAN.holds.sort((a,b)=>a[0]-b[0])}}
+  out.push({text:x.text,from:+from.toFixed(3),to:+(from+d).toFixed(3)})}
+ return out}
 window.boot=async()=>{await document.fonts.load('800 60px T');await Promise.all([...document.images].map(i=>i.decode()));
- let c=0;for(;;c+=.1){PLAN=build(SPEC,Math.min(1,c));if(total(PLAN)<=MAX||c>=1)break}
+ let c,lvl=0,say=[];fit:for(;;lvl++){for(c=0;;c+=.1){PLAN=build(SPEC,Math.min(1,c));if(SPEC.say)say=voice(lvl);if(total(PLAN)<=MAX)break fit;if(c>=1)break}if(!SPEC.say||lvl==2)break}
+ const lines=SPEC.voice?[...new Set([0,1,2].flatMap(v=>PLAN.say.concat([endLine()]).map(x=>lineOf(x,v))))].filter(Boolean):[];
  showAll(()=>{setup(SPEC);endInit()});await Promise.all([...document.images].map(i=>i.decode()));
  NF=Math.round(total(PLAN)*30);DUR=NF/30;
  const t=u=>+M(u).toFixed(3);
- return {frames:NF,seconds:DUR,squeeze:+Math.min(1,c).toFixed(1),warnings:WARN,cover:t(PLAN.cover),loop:LOOP,
+ return {frames:NF,seconds:DUR,squeeze:+Math.min(1,c).toFixed(1),warnings:WARN,cover:t(PLAN.cover),loop:LOOP,lines,voice:say,
   sounds:PLAN.sounds.concat(endSounds(PLAN.E,PLAN.tap)).map(([k,u,g,a])=>[k,t(u),g,a??null]),
   cuts:PLAN.cuts.concat([PLAN.E+.02]).map(t),reads:PLAN.reads.map(r=>({...r,from:t(r.from),to:t(r.to)})),
   end:{from:t(PLAN.E),to:+(DUR-LOOP).toFixed(3),text:SPEC.end.text}}};

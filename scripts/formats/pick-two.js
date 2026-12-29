@@ -6,7 +6,9 @@ function build(s,c){const X=s.lifts,dead=X.map((_,i)=>i).filter(i=>!X[i].kept),g
  snd.push(['whoosh',EX-.05,.45],['hit',EX+.14,.7],['ding',EX+.3,.4]);for(let i=0;i<n;i++)snd.push(['pop',EX+.43+i*.1,.3,320+70*i]);
  reads.unshift({what:'hook',text:plain(s.hook),from:0,to:EX},{what:'line',text:plain(s.ask),from:0,to:4.4});
  reads.push({what:'line',text:plain(s.left)+' '+plain(s.tagline),from:EX+.8,to:E-.1},...s.rows.map((r,i)=>({what:'row',text:r.name+' '+r.value,from:EX+.75+i*.1,to:E-.1})));
- const len=mix(4.65,4.2,c);return {cut,EX,E,len,tap:len-1.75,holds:h,lines,sounds:snd,reads,cuts:[...dead.map(i=>cut[i]),EX+.14],cover:.72}}
+ const len=mix(4.65,4.2,c);
+ const say=[{u:0,until:4.4,text:plain(s.hook)+' '+plain(s.ask)},...dead.map((i,j)=>({u:cut[i],until:j<dead.length-1?cut[i]+gap-.08:EX,text:X[i].name+'. '+X[i].reason,alt:X[i].reason})),{u:EX+.25,until:E,text:plain(s.left)+'. '+plain(s.tagline)}];
+ return {say,cut,EX,E,len,tap:len-1.75,holds:h,lines,sounds:snd,reads,cuts:[...dead.map(i=>cut[i]),EX+.14],cover:.72}}
 
 function setup(s){const B=window.B=BOARD(s.lifts.length),n=s.rows.length,pitch=Math.min(n<4?250:182,940/n),h=pitch-20;
  $('grain').insertAdjacentHTML('beforebegin',`<div class=s id=q><div class=h id=t1 style="top:226px;white-space:nowrap;color:#FFF6EA"></div><div class=h id=t2 style="color:#FFD3A6;font-weight:700"></div><div id=board class=f></div>${TIMER(B.mid)}</div>

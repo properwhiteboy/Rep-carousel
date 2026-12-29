@@ -47,6 +47,7 @@ ending from its [cta]. The entry adds the format and the words only the Reel has
     >> me: that's it??                              the last two texts: me, REP
 
 Optional in any entry:
+    reel-voice: on                                  default = off. REP says the words on screen; scenes stretch to fit him
     pill: Follow @repexplains                       default = the [cta] action
     end-image: rep-thumbs-up                        default = the [cta] image
     order: Bench press, Back squat, ...             all lifts in this order
@@ -58,6 +59,7 @@ Writes the post's reel-final.mp4 and cover.jpg plus reel-plan.json (what reel-re
 old Reel. Env: REP_ONLY=WED,THU, REP_FORCE=1. Needs Pillow, numpy, playwright (node) and ffmpeg.
 """
 import hashlib, importlib.util, json, os, re, shutil, subprocess, sys, tempfile
+import numpy as np
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -71,10 +73,12 @@ NEEDS = {'swipe': ['hook', 'nope', 'stays', 'matches', 'tagline', 'done'],
          'pick-two': ['hook', 'ask', 'left', 'tagline', 'done'],
          'notifications': ['hook', 'count', 'rep', 'plan', 'tagline', 'done'],
          'chat': ['grid', 'left', 'stay', 'ring', 'ring-done', 'done']}
-OPTIONAL = {'format', 'pill', 'end-image', 'order', 'options', 'pictures'}
+OPTIONAL = {'format', 'reel-voice', 'pill', 'end-image', 'order', 'options', 'pictures'}
 AVATAR = 'rep-one-finger'   # REP's face in the chat and notification formats
 CODE = ['build.py', 'sound.py', 'film.js', 'engine.js', 'page.html', 'base.css', 'it.woff2', 'grain.png']
 MAX_SECONDS = 25
+
+VOICE = [old.VOICE_MIX, old.VOICE_SPEED, old.VOICE_PITCH, old.SPEED]   # REP's voice, as heard in the old Reels (which play 1.12x faster)
 
 class Problem(Exception): pass
 sha = lambda b: hashlib.sha256(b if isinstance(b, bytes) else b.encode()).hexdigest()
@@ -137,6 +141,8 @@ def make_spec(post, entry):
                     'image': k.get('end-image') or (cta['images'] + [''])[0]}}
     if not spec['end']['pill']: raise Problem('the end button has no words: add "pill:" or an action in the [cta].')
     SHAPE[fmt](spec, k, entry, slides)
+    if k.get('reel-voice', 'off').lower() not in ('on', 'off'): raise Problem('reel-voice is on or off.')
+    if k.get('reel-voice', '').lower() == 'on': spec['voice'] = VOICE
     if re.search(r'\bcuts?\b', ' '.join(words_in(spec)), re.I): raise Problem('the word "Cut" can\'t be on screen.')
     for im in pictures(spec):
         if old.IMG(im) is None: raise Problem(f'no picture called "{im}" in library/.')
@@ -254,14 +260,35 @@ def page(spec, tmp):
     with open(os.path.join(tmp, 'spec.js'), 'w', encoding='utf-8') as f: f.write('window.SPEC=' + json.dumps(spec, ensure_ascii=False))
 
 
+def sayable(t):
+    """Screen words -> words Kokoro reads right."""
+    for a, b in [(r'\blbs?\b\.?(?=\s+[A-Z])', 'pounds.'), (r'\blbs?\b', 'pounds'), (r'\bDB\b', 'dumbbell'), (r'\bRDLs?\b', 'R D L'), (r'\bJan (\d+)\b', lambda m: 'January ' + nth(m.group(1))),
+                 (r'(?i)\bcomment "(\w+)([.!?]?)"', lambda m: f'comment the word {m.group(1).lower()}{m.group(2)}'), (r'(\d)\s*[x×]\b', r'\1 times'), (r'\?\?+', '?'), (r'[✓"]', '')]: t = re.sub(a, b, t)
+    t = t.strip()
+    return t if re.search(r'[.!?]$', t) else t + ('?' if re.match(r'(?i)(how|what|which|why|who|when|where)\b', t) else '.')
+def nth(n): n = int(n); return f"{n}{'th' if 10 <= n % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(n % 10, 'th')}"
+
+def speak(lines):
+    """{text: 48 kHz samples}: REP's voice at the pace people know it, silence trimmed, every line equally loud."""
+    out = {}
+    for t, a in zip(lines, old.speak({f'{os.getpid()}-{i}': sayable(t) for i, t in enumerate(lines)}).values()):
+        a = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(old.SR), '-ac', '1', '-i', '-', '-af', f'atempo={old.SPEED}', '-ar', str(sound.SR), '-f', 'f32le', '-'], input=a.astype('<f4').tobytes(), stdout=subprocess.PIPE, check=True).stdout
+        a = np.frombuffer(a, '<f4').astype(float); loud = np.flatnonzero(np.abs(a) > .015*np.abs(a).max()); a = a[max(0, loud[0] - 960):loud[-1] + 2400]
+        a[:240] *= np.linspace(0, 1, 240); a[-960:] *= np.linspace(1, 0, 960); a *= .2/np.sqrt(np.mean(a[np.abs(a) > .02*np.abs(a).max()]**2)); out[t] = np.tanh(a*1.1)/1.1
+    return out
+
+
 def make(spec, out, stills=None):
     """reel-final.mp4, cover.jpg and reel-plan.json into out/. stills: only PNGs at these times (previews). Returns the plan."""
     os.makedirs(out, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='reel-') as tmp:
-        page(spec, tmp); plan = json.loads(node(tmp, 'plan'))
+        page(spec, tmp); plan = json.loads(node(tmp, 'plan')); said = {}
+        if spec.get('voice'):   # the page lists the lines, Kokoro says them, their lengths go back into the page and it plans again
+            said = speak(plan['lines']); page(dict(spec, say={t: round(len(a)/sound.SR, 3) for t, a in said.items()}), tmp); plan = json.loads(node(tmp, 'plan'))
+        plan.pop('lines', None)
         plan['spec'] = spec
         if stills: node(tmp, 'still', stills, os.path.join(out, 'still-')); return plan
-        node(tmp, 'still', 'cover', os.path.join(tmp, 'c-')); sound.make(plan, os.path.join(tmp, 'a.wav')); node(tmp, 'film', os.path.join(tmp, 'v.mp4'))
+        node(tmp, 'still', 'cover', os.path.join(tmp, 'c-')); sound.make(plan, os.path.join(tmp, 'a.wav'), [(v['from'], said[v['text']]) for v in plan['voice']]); node(tmp, 'film', os.path.join(tmp, 'v.mp4'))
         mp4 = os.path.join(out, 'reel-final.mp4')
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(tmp, 'v.mp4'), '-i', os.path.join(tmp, 'a.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
                         '-c:a', 'aac', '-b:a', '192k', '-ac', '2', '-movflags', '+faststart', mp4 + '.tmp.mp4'], check=True)
@@ -298,10 +325,11 @@ def main(weeks):
                 if (only and key[0] not in only) or (done and not force): m['reelWarnings'] += m.get('formatWarnings', []); continue
                 plan = make(spec, pdir); url = lambda f: f'{base}output/{week}/{folder}/{f}'
                 warn = ['Reel: ' + w for w in plan['warnings']]
-                if plan['seconds'] > MAX_SECONDS: warn.append(f"Reel: {plan['seconds']:.1f} s is over {MAX_SECONDS} s. Use shorter reasons or fewer lifts.")
-                m.update(finalVideo=url('reel-final.mp4'), finalSeconds=round(plan['seconds'], 1), finalVoiced=False, cover=url('cover.jpg'), reelFormat=spec['format'], formatHash=h, formatWarnings=warn)
+                if plan['seconds'] > MAX_SECONDS: warn.append(f"Reel: {plan['seconds']:.1f} s is over {MAX_SECONDS} s. " + ('Turn reel-voice off, or use shorter reasons.' if plan['voice'] else 'Use shorter reasons or fewer lifts.'))
+                m.update(finalVideo=url('reel-final.mp4'), finalSeconds=round(plan['seconds'], 1), finalVoiced=bool(plan['voice']), cover=url('cover.jpg'), reelFormat=spec['format'], formatHash=h, formatWarnings=warn)
                 m['reelWarnings'] += warn; print(f"{tag}: {spec['format']} Reel {plan['seconds']:.1f}s" + ''.join(f'\n  {w}' for w in warn))
             except Problem as e: m['reelWarnings'].append(f'Reel: {e}'); print(f'ERROR {tag}: {e}'); bad += 1
+            except Exception as e: m['reelWarnings'].append('Reel: could not be made, see the Actions log.'); print(f'ERROR {tag}: {type(e).__name__}: {e}'); bad += 1
         for d, s in entries: print(f'ERROR {week}: reels.md has {d} | {s}, but the week file has no such post.'); bad += 1
         if json.dumps(manifest) != before:
             with open(mf, 'w') as f: f.write(json.dumps(manifest, indent=2, ensure_ascii=False) + '\n')
@@ -316,5 +344,6 @@ if __name__ == '__main__':
         post = next(p for p in old.split_week(open(txt, encoding='utf-8').read()) if p['day'] == day.upper())
         try: plan = make(make_spec(post, reel_entries(reels)[(post['day'], post['slug'])]), out, os.environ.get('REP_STILLS'))
         except Problem as e: sys.exit(f'ERROR {day}: {e}')
+        if os.environ.get('REP_SAY'): print(*(f"  {v['from']:6.2f}-{v['to']:5.2f} {v['text']}" for v in plan['voice']), sep='\n')
         print(f"{plan['spec']['format']} {plan['seconds']:.1f}s, {len(plan['spec']['lifts'])} lifts, squeeze {plan['squeeze']}", *plan['warnings'], sep='\n  ')
     else: sys.exit(1 if main([re.sub(r'\.(txt|reels\.md)$', '', os.path.basename(x)) for x in a]) else 0)

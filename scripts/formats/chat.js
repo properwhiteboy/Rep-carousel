@@ -11,7 +11,10 @@ function build(s,c){const X=s.lifts,dead=X.filter(l=>!l.kept),kept=X.filter(l=>l
  for(let i=0;i<s.sets;i++)snd.push(['pop',R0+.1+i*.68/s.sets,.4,420+440*i/s.sets]);snd.push(['hit',R0+1,.6],['ding',R0+1.03,.5],['whoosh',C0-.05,.4],['hit',C0+.05,.4],['pop',C0+.72,.5,620],['pop',C0+1.5,.5,420],['whoosh',E-.35,.35]);cuts.push(C0+.05);
  h.push([Z0-.12,.08,.25],[K0+1.2,.15,.3*kept.length],[C0+1.72,.08,.55],[R0+.82,.06,.25],[R0+1.42,.06,.45]);h.sort((a,b)=>a[0]-b[0]);
  reads.push({what:'line',text:plain(s.stay)+' '+kept.map(l=>l.name).join(' '),from:K0+.5,to:R0-.2},{what:'line',text:plain(s.ring),from:R0+.3,to:R0+.95},{what:'line',text:plain(s['ring-done']),from:R0+1.15,to:C0},...s.close.map((x,i)=>({what:'message',text:x.text,from:C0+[.8,1.55][i],to:E-.2})));
- const len=mix(4.05,3.95,c);return {m,Z0,G0,D0,DD,nd,K0,R0,C0,E,len,tap:len-1.65,holds:h,sounds:snd,reads,cuts,cover:m[3]+.55}}
+ const len=mix(4.05,3.95,c);
+ const say=[{u:m[1],until:m[2]+.3,text:s.open[1].text},{u:m[3],until:m[4]+.25,text:s.open[3].text},...dead.map((l,i)=>({u:D0+i*DD+.04,until:D0+(i+1)*DD-.12,text:l.name+'. '+l.reason,alt:l.reason})),
+  {u:K0+.15,until:R0-.1,text:plain(s.stay)+'. '+kept.map(l=>l.name).join('. ')+'.',alt:plain(s.stay)+'.'},{u:R0+.08,until:R0+.95,text:plain(s.ring)+'.'},{u:R0+1,until:C0,text:plain(s['ring-done'])+'.'},{u:C0+1.5,until:E,text:s.close[1].text}];   // REP says REP's texts, yours stay silent
+ return {say,m,Z0,G0,D0,DD,nd,K0,R0,C0,E,len,tap:len-1.65,holds:h,sounds:snd,reads,cuts,cover:m[3]+.55}}
 
 const SEV=i=>250+i*142;
 function setup(s){const X=s.lifts,n=X.length,dead=X.filter(l=>!l.kept),kept=X.filter(l=>l.kept),K=kept.length,M=[...s.open,...s.close];
