@@ -133,7 +133,7 @@
       "date": "2026-12-30",
       "slug": "january-plan-four-too-many",
       "folder": "output/2026-12-28/wed-january-plan-four-too-many/",
-      "hash": "a4b13ea2413b3348f9d1d11af656194d86366cf9c748c5dfd8e0b232a4543df7",
+      "hash": "db9199e19161cc4bc7c2d21324fb82221be5d5071d5ebabc0582d848485718b5",
       "slides": [
         {
           "n": 1,
@@ -191,12 +191,12 @@
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-animated.mp4",
       "animatedSeconds": 22.2,
       "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-voiced.mp4",
-      "voicedSeconds": 28.6,
+      "voicedSeconds": 28.0,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-final.mp4",
-      "finalSeconds": 25.6,
+      "finalSeconds": 25.0,
       "finalVoiced": true,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/cover.jpg",
-      "reelHash": "a4b13ea2413b3348f9d1d11af656194d86366cf9c748c5dfd8e0b232a4543df7"
+      "reelHash": "db9199e19161cc4bc7c2d21324fb82221be5d5071d5ebabc0582d848485718b5"
     },
     {
       "day": "THU",
