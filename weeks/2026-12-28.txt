@@ -262,11 +262,11 @@ image: rep-audit-barbell
 ---
 [sheet]
 label: Workout audit #3: a classic
-headline: The 6-day **bro split**
-- Chest day: KEPT
-- Back day: KEPT
-- Leg day: KEPT
-- Shoulder day: KEPT
+headline: The bro split, **rebuilt.**
+- Upper A: KEPT
+- Lower A: KEPT
+- Upper B: KEPT
+- Lower B: KEPT
 - Arm day: DELETED
 - Abs day: DELETED
 ---
