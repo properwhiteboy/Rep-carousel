@@ -34,6 +34,29 @@ const bg=(t,o,d,l)=>{document.body.style.setProperty('--x',50+28*Math.sin(t*.9)+
 const LINE=(id,y,w=1640,x=-300)=>`<div class=abs id=${id} style="left:${x}px;top:${y}px;width:${w}px;height:12px;border-radius:9px;background:linear-gradient(90deg,transparent,#FFB56B 20%,#fff 50%,#FFB56B 80%,transparent);box-shadow:0 0 40px #FF9A3D"></div>`;
 const cutLine=(id,h,ang=-17)=>{const lp=cl((h+.07)/.16);st(id,{opacity:lp>0?1-P(h,.06,.2):0,transform:`rotate(${ang}deg) scaleX(${eo(lp)})`})};
 
+// ---------- one line under the hook that changes (reasons, questions): one line if it fits, else its `short` text, else two balanced lines ----------
+const lineInit=(id,list,max,h)=>list.forEach(x=>{const e=$(id);e.innerHTML=esc(plain(x.text));st(e,{whiteSpace:'nowrap',width:'1040px',left:0});let z=max;e.style.fontSize=z+'px';while(z>48&&inkW(e)>SAFE_W)e.style.fontSize=--z+'px';
+ if(inkW(e)>SAFE_W&&x.short){PLAN.reads.forEach(r=>{if(r.text==x.text)r.text=x.short});x.text=x.short;x.short=0;return lineInit(id,[x],max,h)}
+ if(inkW(e)>SAFE_W){x.wrap=1;st(e,{whiteSpace:'normal',width:SAFE_W+'px',left:(1040-SAFE_W)/2+'px',textWrap:'balance'});z=58;e.style.fontSize=z+'px';while(z>42&&e.scrollHeight>h)e.style.fontSize=--z+'px';if(e.scrollHeight>h+2)WARN.push(`Text too long for the frame: "${x.text}"`)}x.size=z});
+const lineShow=(id,list,t,out)=>{const x=list.filter(x=>t>=x.u).at(-1)||list[0],e=$(id);if(e.X!==x){e.X=x;e.innerHTML=esc(plain(x.text))}const k=eo(P(t,Math.max(x.u,-.6),.4));st(e,{fontSize:x.size+'px',whiteSpace:x.wrap?'normal':'nowrap',width:(x.wrap?SAFE_W:1040)+'px',left:(x.wrap?(1040-SAFE_W)/2:0)+'px',textWrap:'balance',opacity:k*(1-P(t,out,.2)),transform:`translateY(${(1-k)*40}px) scale(${1+.05*Math.exp(-Math.max(0,t-x.u)*8)*(x.u>0)})`})};
+
+// ---------- tiles that get sliced (pick-one, pick-two) ----------
+const BOARD=n=>{const r=Math.ceil(n/2),[h,gap,top]=r<=2?[402,24,536]:r==3?[290,20,492]:[216,16,496];return {w:416,h,top,ang:r<=2?-17:r==3?-13:-10,mid:top+(r*h+(r-1)*gap)/2,
+ at:i=>[n%2&&i==n-1?520:300+(i%2)*440,top+(i>>1)*(h+gap)+h/2]}};
+const clip2=c=>`polygon(${c?'-20% 66%,120% 34%,120% 130%,-20% 130%':'-20% -20%,120% -20%,120% 34%,-20% 66%'})`;
+const tiles=(id,X,B,letters)=>{const {w,h}=B,big=h>350,small=h<250,half=(x,i,c)=>`<div class=f style="clip-path:${clip2(c)}"><div class=card style="inset:0;border-radius:${small?52:big?72:64}px;box-shadow:none"><img src="${x.img}" style="left:${big?34:52}px;top:${big?54:small?14:20}px;width:${big?348:312}px;height:${big?244:small?132:190}px">${letters?`<div class=abs style="${i%2?'right':'left'}:${big?26:20}px;top:${big?24:18}px;width:${big?66:54}px;height:${big?66:54}px;border-radius:50%;background:#2b2927;color:#fff;font-size:${big?40:33}px;line-height:${big?66:54}px;text-align:center;letter-spacing:0">${x.letter}</div>`:''}<div class="abs tl${i}" id=tl${i}${c} style="left:0;right:0;bottom:${big?28:small?12:18}px;text-align:center;letter-spacing:-.035em;white-space:nowrap">${esc(x.name)}</div></div></div>`;
+ $(id).innerHTML=X.map((x,i)=>`<div class=abs id=c${i} style="left:0;top:0;width:${w}px;height:${h}px">${half(x,i,0)+half(x,i,1)}${LINE('l'+i,h/2-6,900,-242)}<div class=pill id=p${i} style="left:58px;top:${h/2-42}px;width:300px;height:84px;line-height:82px;font-size:48px;background:#1c1a18;color:#FFF6EA;box-shadow:0 14px 30px #0007,inset 0 0 0 3px #ffffff2e">${esc(SPEC.stamps.deleted)}</div></div>`).join('');
+ X.forEach((_,i)=>[0,1].forEach(c=>fit(`tl${i}${c}`,big?40:44,28,w-44)))};
+// h = seconds since this tile was sliced (negative = still whole)
+const slice=(i,h,ang,cx,cy,w,hh,opacity,tf)=>{const e=$('c'+i),o=h>0?eo(cl(h/.4)):0,v=o*Math.min(1,hh/330),A=e.children[0],B=e.children[1];st(e,{left:cx-w/2+'px',top:cy-hh/2+'px',opacity,transform:tf});
+ A.style.clipPath=h>-.02?clip2(0):'none';B.style.visibility=h>-.02?'visible':'hidden';A.style.transform=`translate(${-14*o}px,${-20*v}px) rotate(${-4*v}deg)`;B.style.transform=`translate(${14*o}px,${20*v}px) rotate(${3*v}deg)`;A.style.filter=B.style.filter=o?`grayscale(${.9*o}) brightness(${1-.3*o})`:'';
+ cutLine('l'+i,h,ang);const ps=sp(h,.03,.6,22);st('p'+i,{transform:`scale(${ps})`,opacity:cl(ps*3)});return h>0&&h<.5?Math.exp(-h*13):0};
+const shake=(id,t,sh)=>st(id,{transform:`translate(${Math.sin(t*90)*10*sh}px,${Math.cos(t*76)*12*sh}px)`});
+// the 3-second countdown, u 1.2 to 4.2
+const TIMER=y=>`<svg id=tm class=abs style="left:390px;top:${y-130}px" width=260 height=260><circle cx=130 cy=130 r=122 fill=#191715 /><circle cx=130 cy=130 r=100 fill=none stroke=#ffffff22 stroke-width=20 /><circle id=tc cx=130 cy=130 r=100 fill=none stroke=#F58A2E stroke-width=20 stroke-linecap=round pathLength=1 stroke-dasharray="1 2" transform="rotate(-90 130 130)"/></svg><div id=tn class="abs lt" style="left:390px;top:${y-130}px;width:260px;line-height:254px;text-align:center;font-size:140px;font-weight:800"></div>`;
+const timer=t=>{const c=t-1.2,n=3-Math.floor(cl(c,0,2.999)),ts=.64*sp(t,.75,.6,17)*(1-ei(P(t,4.2,.22))),b=Math.exp(-(cl(c,0,3)%1)*10)*(c>0&&c<3);st('tm',{transform:`scale(${ts*(1+.1*b)})`});st('tc',{strokeDashoffset:cl(c/3)});$('tn').textContent=n;st('tn',{transform:`scale(${ts*(1+.35*b)})`})};
+const TIMER_SOUNDS=[0,1,2].flatMap(i=>[['tick',1.2+i,.9,900],['tick',1.7+i,.45,700]]).concat([['ding',4.2,.3]]);
+
 // ---------- end card: the post's locked ending ([cta] headline + body), word for word ----------
 function endInit(){const o=SPEC.end;document.body.insertAdjacentHTML('beforeend',`<div class=s id=end style="z-index:20"><div id=disc class=abs style="left:190px;top:740px;width:660px;height:660px;border-radius:50%;background:linear-gradient(170deg,#FFC58C,#F2A65A 55%,#E8781E);box-shadow:0 60px 120px #e8781e55"></div>
 <div id=sh class=abs style="left:300px;top:1330px;width:440px;height:60px;border-radius:50%;background:radial-gradient(closest-side,#5a260088,transparent)"></div>
@@ -71,7 +94,7 @@ window.boot=async()=>{await document.fonts.load('800 60px T');await Promise.all(
  showAll(()=>{setup(SPEC);endInit()});await Promise.all([...document.images].map(i=>i.decode()));
  NF=Math.round(total(PLAN)*30);DUR=NF/30;
  const t=u=>+M(u).toFixed(3);
- return {frames:NF,seconds:DUR,squeeze:+Math.min(1,c).toFixed(1),warnings:WARN,cover:PLAN.cover,loop:LOOP,
+ return {frames:NF,seconds:DUR,squeeze:+Math.min(1,c).toFixed(1),warnings:WARN,cover:t(PLAN.cover),loop:LOOP,
   sounds:PLAN.sounds.concat(endSounds(PLAN.E,PLAN.tap)).map(([k,u,g,a])=>[k,t(u),g,a??null]),
   cuts:PLAN.cuts.concat([PLAN.E+.02]).map(t),reads:PLAN.reads.map(r=>({...r,from:t(r.from),to:t(r.to)})),
   end:{from:t(PLAN.E),to:+(DUR-LOOP).toFixed(3),text:SPEC.end.text}}};

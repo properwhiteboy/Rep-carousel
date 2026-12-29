@@ -1,0 +1,106 @@
+=== MON | four ===
+[cover]
+title: Test.
+accent: Test.
+---
+[cut]
+verdict: deleted
+headline: x
+- Dumbbell kickback: No weight at the stretch. Skip it.
+image: db-kickback
+---
+[cut]
+verdict: deleted
+headline: x
+- Seated DB overhead extension: Your elbows quit before your triceps
+image: seated-db-overhead-extension
+---
+[cut]
+verdict: deleted
+headline: x
+- Drag curl: Same curl with a harder name
+image: drag-curl
+---
+[cut]
+verdict: kept
+headline: x
+- Bayesian curl: Pulls hard at the full stretch
+image: bayesian-curl
+---
+[sheet]
+label: x
+headline: x
+- Bayesian curl: 2 x 6-10
+---
+[cta]
+headline: Next: your whole pull day | **on one slide.**
+body: Follow before your next pull day.
+action: Follow
+image: rep-side-pose
+
+=== TUE | eight ===
+[cover]
+title: Test.
+accent: Test.
+---
+[cut]
+verdict: deleted
+headline: x
+- Dumbbell kickback: No weight at the stretch. Skip it.
+image: db-kickback
+---
+[cut]
+verdict: deleted
+headline: x
+- Seated DB overhead extension: Your elbows quit before your triceps
+image: seated-db-overhead-extension
+---
+[cut]
+verdict: deleted
+headline: x
+- Drag curl: Same curl with a harder name
+image: drag-curl
+---
+[cut]
+verdict: deleted
+headline: x
+- Spider curl: Your arms get tired holding on
+image: spider-curl
+---
+[cut]
+verdict: deleted
+headline: x
+- Reverse curl: Your grip quits first
+image: reverse-curl
+---
+[cut]
+verdict: kept
+headline: x
+- Bayesian curl: Pulls hard at the full stretch
+image: bayesian-curl
+---
+[cut]
+verdict: kept
+headline: x
+- Rope pushdown: Your elbows stay still. Triceps work.
+image: rope-pushdown
+---
+[cut]
+verdict: kept
+headline: x
+- Preacher curl: The pad stops you from cheating
+image: preacher-curl
+---
+[sheet]
+label: x
+headline: x
+- Bayesian curl: 2 x 6-10
+- Rope pushdown: 2 x 6-10
+- Preacher curl: 2 x 6-10
+---
+[cta]
+headline: Next: your whole pull day | **on one slide.**
+body: Follow before your next pull day.
+action: Follow
+image: rep-side-pose
+

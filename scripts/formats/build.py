@@ -5,21 +5,54 @@
     python3 scripts/formats/build.py --try <txt> <reels.md> <DAY> <out dir>      one post from any files (tests, previews)
 
 weeks/<monday>.reels.md uses the week file's "=== DAY | slug ===" headers. A post without an entry keeps its old Reel.
-Lifts, reasons, pictures and stamps come from the post's [cut] slides, the ending from its [cta]. The entry adds the format and
-the words only the Reel has:
+Lifts, reasons, pictures and stamps come from the post's [cut] slides (an audit: the DELETED / KEPT rows of its [sheet]), the
+ending from its [cta]. The entry adds the format and the words only the Reel has. " | " = line break, **bold** = orange.
 
     === WED | january-plan-four-too-many ===
-    format: swipe
-    hook: REP is swiping | on your workout          " | " = line break, **bold** = orange
+    format: swipe                                   3 to 8 lifts, 1 to 4 kept
+    hook: REP is swiping | on your workout
     nope: Leg press? | Nope.                        the fake-out on the last card, then
     stays: Wait. | That stays.
     matches: 2 **matches**
     tagline: 4 famous lifts. All deleted.
-    done: You're IN ✓                               the button after the tap
-    pill: Follow @repexplains                       optional, default = the [cta] action
-    end-image: rep-thumbs-up                        optional, default = the [cta] image
-    order: Bench press, Back squat, ...             optional
-    - Deadlift: Your lower back | quits first.      optional shorter reason for a lift in the post
+    done: You're IN ✓                               every format: the button after the tap
+
+    format: pick-one                                3 to 8 lifts, exactly 1 kept
+    hook: 4 rows. **1** stays.
+    ask: Pick yours. 3 seconds.
+    duel: B or C?                                   letters follow the order of the lifts; one is the kept lift
+    stays: C stays.
+
+    format: pick-two                                4 to 8 lifts or days, exactly 2 deleted
+    hook / ask                                      as in pick-one
+    left: 4 days
+    tagline: Same muscles, twice.
+    + Day 1: Chest, back, delts                     2 to 7 rows, default = the post's last [sheet]
+
+    format: notifications                           a [sheet] with 3 to 8 "- Lift: 2 x 6-10" rows
+    hook: Your legs on a 25-set leg day
+    count: Set 25 | 10 sets                         the second number must equal the sheet's sets
+    rep: you needed 10.
+    plan: 5 lifts. 10 sets.
+    tagline: 2 hard sets each. Leg day done.
+    > Quads: great set. love this                   6 to 12 messages
+
+    format: chat                                    3 to 8 lifts, 1 to 4 kept, and a [sheet] with their sets
+    grid: 6 **lifts**
+    left: left
+    stay: 2 stay
+    ring: **4** sets                                must equal the sheet's sets
+    ring-done: Chest **done**
+    > me: chest day took 2 hours                    me, REP, me, REP, me
+    >> me: that's it??                              the last two texts: me, REP
+
+Optional in any entry:
+    pill: Follow @repexplains                       default = the [cta] action
+    end-image: rep-thumbs-up                        default = the [cta] image
+    order: Bench press, Back squat, ...             all lifts in this order
+    options: Dumbbell row, Inverted row, ...        only these lifts
+    pictures: leg-press, crunch, ...                pictures for [sheet] rows, in order
+    - Deadlift: Your lower back | quits first.      a shorter reason for a lift in the post
 
 Writes the post's reel-final.mp4 and cover.jpg plus reel-plan.json (what reel-review checks), and the same manifest fields as the
 old Reel. Env: REP_ONLY=WED,THU, REP_FORCE=1. Needs Pillow, numpy, playwright (node) and ffmpeg.
@@ -33,8 +66,13 @@ import sound
 _s = importlib.util.spec_from_file_location('old_reel', os.path.join(ROOT, 'scripts', 'animated-reel.py'))
 old = importlib.util.module_from_spec(_s); _s.loader.exec_module(old)
 
-NEEDS = {'swipe': ['hook', 'nope', 'stays', 'matches', 'tagline', 'done']}
-OPTIONAL = {'format', 'pill', 'end-image', 'order'}
+NEEDS = {'swipe': ['hook', 'nope', 'stays', 'matches', 'tagline', 'done'],
+         'pick-one': ['hook', 'ask', 'duel', 'stays', 'done'],
+         'pick-two': ['hook', 'ask', 'left', 'tagline', 'done'],
+         'notifications': ['hook', 'count', 'rep', 'plan', 'tagline', 'done'],
+         'chat': ['grid', 'left', 'stay', 'ring', 'ring-done', 'done']}
+OPTIONAL = {'format', 'pill', 'end-image', 'order', 'options', 'pictures'}
+AVATAR = 'rep-one-finger'   # REP's face in the chat and notification formats
 CODE = ['build.py', 'sound.py', 'film.js', 'engine.js', 'page.html', 'base.css', 'it.woff2', 'grain.png']
 MAX_SECONDS = 25
 
@@ -49,12 +87,15 @@ def reel_entries(path):
     if not os.path.exists(path): return out
     for n, line in enumerate(open(path, encoding='utf-8').read().replace('\r\n', '\n').split('\n'), 1):
         h = re.match(r'^\s*={3,}\s*([A-Za-z]{3})[A-Za-z]*\s*\|\s*([a-z0-9-]+)\s*={3,}\s*$', line)
-        if h: cur = out.setdefault((h.group(1).upper(), h.group(2)), {'keys': {}, 'reasons': {}}); continue
+        if h: cur = out.setdefault((h.group(1).upper(), h.group(2)), {'keys': {}, 'reasons': {}, 'open': [], 'close': [], 'rows': []}); continue
         if cur is None or not line.strip(): continue
+        t, w = re.match(r'^\s*(>>?)\s*([^:>]+?)\s*:\s*(.+?)\s*$', line), re.match(r'^\s*\+\s+(.+?)\s*:\s*(.+?)\s*$', line)
+        if t: cur['open' if t.group(1) == '>' else 'close'].append({'who': t.group(2), 'text': t.group(3)}); continue
+        if w: cur['rows'].append({'name': w.group(1), 'value': w.group(2)}); continue
         r, k = re.match(r'^\s*-\s+(.+?)\s*:\s*(.+?)\s*$', line), re.match(r'^\s*([a-z][a-z0-9-]*)\s*:\s*(.+?)\s*$', line)
         if r: cur['reasons'][r.group(1)] = r.group(2)
         elif k: cur['keys'][k.group(1)] = k.group(2)
-        else: raise Problem(f'{os.path.basename(path)} line {n}: "{line.strip()}" is not "key: words" or "- Lift: reason".')
+        else: raise Problem(f'{os.path.basename(path)} line {n}: "{line.strip()}" is not "key: words", "- Lift: reason", "> Who: text" or "+ Day 1: Legs".')
     return out
 
 
@@ -76,44 +117,115 @@ def make_spec(post, entry):
     if miss: raise Problem(f'a {fmt} Reel also needs: {", ".join(miss)}.')
     odd = [x for x in k if x not in OPTIONAL and x not in NEEDS[fmt]]
     if odd: raise Problem(f'unknown line for a {fmt} Reel: {", ".join(odd)}.')
-    lifts = []
-    for s in slides:
-        if s['type'] != 'cut': continue
-        for i, it in enumerate(s['items']):
-            name, _, reason = it.partition(':')
-            lifts.append({'name': flat(name), 'reason': flat(reason), 'kept': s.get('verdict', '').lower() == 'kept', 'image': (s['images'] + [''] * 9)[i]})
+    lifts = post_lifts(slides, k.get('pictures'))
     names = {l['name'].lower(): l for l in lifts}
     for name, reason in entry['reasons'].items():
         if name.lower() not in names: raise Problem(f'"{name}" is not a lift in this post ({", ".join(l["name"] for l in lifts)}).')
         names[name.lower()]['reason'] = reason
+    for x in ('order', 'options'):
+        if not k.get(x): continue
+        want = [y.strip().lower() for y in k[x].split(',')]; odd = [y for y in want if y not in names]
+        if odd or len(set(want)) != len(want) or (x == 'order' and len(want) != len(lifts)): raise Problem(f'{x} must name lifts from the post, once each: {", ".join(l["name"] for l in lifts)}.')
+        lifts = [names[y] for y in want]
     for l in lifts:
-        if not l['reason']: raise Problem(f'"{l["name"]}" has no reason.')
-        if l['reason'][-1] not in '.!?': l['reason'] += '.'
+        if not l['reason'] and (not l['kept'] or fmt in ('swipe', 'pick-one')): raise Problem(f'"{l["name"]}" has no reason. Add "- {l["name"]}: why" to its reels.md entry.')
+        if l['reason'] and l['reason'][-1] not in '.!?': l['reason'] += '.'
     cta = next((s for s in slides if s['type'] == 'cta'), None)
     if not cta or not cta.get('headline') or not cta.get('body'): raise Problem('the post has no [cta] headline and body, so there is no ending.')
-    if not any(l['kept'] for l in lifts) or all(l['kept'] for l in lifts): raise Problem(f'a {fmt} Reel needs at least 1 deleted and 1 kept lift.')
-    if fmt == 'swipe':
-        if not 3 <= len(lifts) <= 8: raise Problem(f'a swipe Reel takes 3 to 8 lifts, this post has {len(lifts)}.')
-        if sum(l['kept'] for l in lifts) > 4: raise Problem('a swipe Reel takes at most 4 kept lifts.')
-        lifts = swipe_order(lifts)
-    if k.get('order'):
-        want = [x.strip().lower() for x in k['order'].split(',')]
-        if sorted(want) != sorted(names): raise Problem('order must name every lift in the post once.')
-        lifts = [names[x] for x in want]
-        if fmt == 'swipe' and not lifts[-1]['kept']: raise Problem('the last card in a swipe Reel is the fake-out, so it has to be a kept lift.')
     spec = {'format': fmt, **{x: k[x] for x in NEEDS[fmt] if x != 'done'}, 'stamps': {'deleted': 'DELETED', 'kept': 'KEPT'}, 'lifts': lifts,
             'end': {'headline': cta['headline'], 'body': cta['body'], 'pill': k.get('pill') or cta.get('action', ''), 'done': k['done'],
                     'image': k.get('end-image') or (cta['images'] + [''])[0]}}
     if not spec['end']['pill']: raise Problem('the end button has no words: add "pill:" or an action in the [cta].')
-    said = ' '.join(re.findall(r'"(?:[^"\\]|\\.)*"', json.dumps([v for x, v in spec.items() if x != 'format'], ensure_ascii=False)))
-    if re.search(r'\bcuts?\b', re.sub(r'"image": "[^"]*"', '', said), re.I): raise Problem('the word "Cut" can\'t be on screen.')
-    for im in [l['image'] for l in lifts] + [spec['end']['image']]:
+    SHAPE[fmt](spec, k, entry, slides)
+    if re.search(r'\bcuts?\b', ' '.join(words_in(spec)), re.I): raise Problem('the word "Cut" can\'t be on screen.')
+    for im in pictures(spec):
         if old.IMG(im) is None: raise Problem(f'no picture called "{im}" in library/.')
     return spec
 
 
+def walk(x):
+    if isinstance(x, dict):
+        yield x
+        for v in x.values(): yield from walk(v)
+    elif isinstance(x, list):
+        for v in x: yield from walk(v)
+pictures = lambda spec: [d['image'] for d in walk(spec) if 'image' in d]
+words_in = lambda spec: [v for d in walk(spec) for k, v in d.items() if isinstance(v, str) and k not in ('image', 'format')]
+sheet_sets = lambda s: [(flat(n), int(m.group(1)), m.group(1)) for it in s['items'] for n, _, v in [it.partition(':')] for m in [re.match(r'^\s*(\d+)\s*[x×]\s*\d', v)] if m]
+
+
+def post_lifts(slides, pics):
+    """[cut] items, or the DELETED / KEPT rows of a [sheet] (an audit; it has no pictures, so "pictures:" names them)."""
+    out, pics = [], [x.strip() for x in (pics or '').split(',') if x.strip()]
+    for s in slides:
+        if s['type'] != 'cut': continue
+        for i, it in enumerate(s['items']):
+            name, _, reason = it.partition(':')
+            out.append({'name': flat(name), 'reason': flat(reason), 'kept': s.get('verdict', '').lower() == 'kept', 'image': (s['images'] + [''] * 9)[i]})
+    if out: return out
+    for s in slides:
+        rows = [it.partition(':') for it in s['items'] if re.search(r':\s*(DELETED|KEPT)\s*$', it)] if s['type'] == 'sheet' else []
+        if len(rows) >= 3:
+            return [{'name': flat(n), 'reason': '', 'kept': v.strip() == 'KEPT', 'image': pics[i] if i < len(pics) else slug(n)} for i, (n, _, v) in enumerate(rows)]
+    return []
+slug = lambda n: re.sub(r'[^a-z0-9]+', '-', flat(n).lower()).strip('-')
+
+def both(lifts, lo, hi, fmt):
+    if not lo <= len(lifts) <= hi: raise Problem(f'a {fmt} Reel takes {lo} to {hi} lifts, this one has {len(lifts)}.')
+    d = sum(not l['kept'] for l in lifts)
+    if not d or d == len(lifts): raise Problem(f'a {fmt} Reel needs at least 1 deleted and 1 kept lift.')
+    return d
+
+def shape_swipe(spec, k, entry, slides):
+    n = len(spec['lifts']) - both(spec['lifts'], 3, 8, 'swipe')
+    if n > 4: raise Problem('a swipe Reel takes at most 4 kept lifts.')
+    if not k.get('order'): spec['lifts'] = swipe_order(spec['lifts'])
+    if not spec['lifts'][-1]['kept']: raise Problem('the last card in a swipe Reel is the fake-out, so it has to be a kept lift.')
+
+def shape_pick_one(spec, k, entry, slides):
+    L = spec['lifts']; d = both(L, 3, 8, 'pick-one')
+    if len(L) - d != 1: raise Problem(f'a pick-one Reel keeps exactly 1 lift, this one keeps {len(L) - d}. Use "options:" to list the ones in the Reel.')
+    for i, l in enumerate(L): l['letter'] = 'ABCDEFGH'[i]
+    kept = next(l['letter'] for l in L if l['kept']); two = re.findall(r'\b[A-H]\b', flat(k['duel']))
+    if len(two) != 2 or kept not in two or two[0] == two[1] or any(x > L[-1]['letter'] for x in two): raise Problem(f'duel must name two options by letter, one of them {kept} (the one that stays).')
+    if re.findall(r'\b[A-H]\b', flat(k['stays'])) != [kept]: raise Problem(f'stays must name {kept}, the lift the post keeps.')
+    spec['rival'] = next(i for i, l in enumerate(L) if l['letter'] in two and not l['kept'])
+
+def shape_pick_two(spec, k, entry, slides):
+    d = both(spec['lifts'], 4, 8, 'pick-two')
+    if d != 2: raise Problem(f'a pick-two Reel deletes exactly 2, this post deletes {d}.')
+    rows = entry['rows'] or [{'name': flat(n), 'value': flat(v)} for n, _, v in (it.partition(':') for it in [s for s in slides if s['type'] == 'sheet'][-1]['items'])]
+    if not 2 <= len(rows) <= 7: raise Problem('the plan that is left takes 2 to 7 rows ("+ Day 1: Legs" lines).')
+    spec['rows'] = [dict(r, rest=r['value'].lower() == 'rest') for r in rows]
+
+def shape_notifications(spec, k, entry, slides):
+    sheet = next((s for s in reversed(slides) if s['type'] == 'sheet' and len(sheet_sets(s)) >= 3), None)
+    if not sheet: raise Problem('a notifications Reel needs a [sheet] with "- Lift: 2 x 6-10" rows.')
+    rows = sheet_sets(sheet); pics = [x.strip() for x in k.get('pictures', '').split(',') if x.strip()]
+    if len(rows) > 8: raise Problem(f'a notifications Reel takes 3 to 8 lifts, this one has {len(rows)}.')
+    m = re.match(r'^(\D+?)\s*(\d+)\s*\|\s*(\d+)\s*(\D+)$', k['count'])
+    if not m: raise Problem('count looks like "Set 25 | 10 sets".')
+    if int(m.group(3)) != sum(r[1] for r in rows): raise Problem(f'count says {m.group(3)}, but the sheet adds up to {sum(r[1] for r in rows)} sets.')
+    if not 6 <= len(entry['open']) <= 12: raise Problem('a notifications Reel needs 6 to 12 "> Quads: ..." messages.')
+    spec.update(count={'before': m.group(1), 'many': int(m.group(2)), 'few': int(m.group(3)), 'after': m.group(4).strip()}, messages=entry['open'], avatar={'image': AVATAR}, lifts=[],
+                rows=[{'name': n, 'value': v + '×', 'image': pics[i] if i < len(pics) else slug(n)} for i, (n, _, v) in enumerate(rows)])
+
+def shape_chat(spec, k, entry, slides):
+    d = both(spec['lifts'], 3, 8, 'chat'); spec['lifts'].sort(key=lambda l: l['kept'])
+    if len(spec['lifts']) - d > 4: raise Problem('a chat Reel takes at most 4 kept lifts.')
+    who = lambda ms: [m['who'].lower() for m in ms]
+    if who(entry['open']) != ['me', 'rep', 'me', 'rep', 'me'] or who(entry['close']) != ['me', 'rep']: raise Problem('a chat Reel needs 5 opening texts ("> me:", "> REP:", me, REP, me) and 2 closing ones (">> me:", ">> REP:").')
+    for x in ('open', 'close'): spec[x] = [{'text': m['text'], 'me': m['who'].lower() == 'me'} for m in entry[x]]
+    sets = sum(r[1] for s in slides if s['type'] == 'sheet' for r in sheet_sets(s)); said = re.findall(r'\d+', flat(k['ring']))
+    if said != [str(sets)]: raise Problem(f'ring must say {sets}, the sets on the post\'s sheet.')
+    if not 1 <= sets <= 16: raise Problem('the ring takes 1 to 16 sets.')
+    spec.update(sets=sets, avatar={'image': AVATAR})
+
+SHAPE = {'swipe': shape_swipe, 'pick-one': shape_pick_one, 'pick-two': shape_pick_two, 'notifications': shape_notifications, 'chat': shape_chat}
+
+
 def spec_hash(spec, extra=''):
-    pics = [l['image'] for l in spec['lifts']] + [spec['end']['image']]
+    pics = pictures(spec)
     code = [sha(open(os.path.join(HERE, f), 'rb').read()) for f in CODE + [spec['format'] + '.js']]
     return sha(json.dumps([spec, code, [sha(open(old.LIBRARY[old.lib_key(p)], 'rb').read()) for p in pics], extra], sort_keys=True))
 
@@ -137,8 +249,8 @@ def page(spec, tmp):
             im.thumbnail((1000, 1200)); seen[key] = (f'p{len(seen)}.png', im.width / im.height); im.save(os.path.join(tmp, seen[key][0]))
         return seen[key]
     spec = json.loads(json.dumps(spec))
-    for l in spec['lifts']: l['img'] = pic(l['image'])[0]
-    e = spec['end']; e['img'], shape = pic(e['image']); e['wide'] = shape > .7
+    for d in list(walk(spec)):
+        if 'image' in d: d['img'], shape = pic(d['image']); d['wide'] = shape > .7
     with open(os.path.join(tmp, 'spec.js'), 'w', encoding='utf-8') as f: f.write('window.SPEC=' + json.dumps(spec, ensure_ascii=False))
 
 
