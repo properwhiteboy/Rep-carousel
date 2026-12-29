@@ -127,7 +127,7 @@ image: rep-one-finger
 
 === THU | back-three-rows ===
 [cover]
-title: Your back day has 3 extra rows.
+title: Your back day has 3 rows too many.
 accent: Dumbbell rows first.
 sub: (you'll miss one)
 fit: hero
@@ -173,8 +173,8 @@ image: rep-side-pose
 
 === FRI | leg-day-ten-sets ===
 [cover]
-title: Your leg day needs 10 sets.
-accent: Not 25.
+title: Your leg day has 15 sets too many.
+accent: Copy these 10.
 sub: (one famous lift is gone)
 fit: hero
 image: rep-walks-past-squat-rack
@@ -254,8 +254,8 @@ image: rep-thumbs-up
 
 === SUN | six-day-plan-audit ===
 [cover]
-title: Your 6-day January plan?
-accent: Arm day is out.
+title: Your 6-day plan has 2 days too many.
+accent: Arm day goes first.
 sub: (only 4 days survive)
 fit: hero
 image: rep-audit-barbell
