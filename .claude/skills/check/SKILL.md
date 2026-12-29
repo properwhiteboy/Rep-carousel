@@ -68,7 +68,7 @@ rules (`file:line`). Don't pick one.
    Also the voice lines and captions say the same numbers.
 2. **Ending.** For each post find the real next post (next day; SUN -> next week's MON; also check the previous week's SUN
    against this MON). The ending must tease it with the right number and muscle (a Sheet or Audit named for what it is), use
-   follow as the only ask, have no "tomorrow", day name or date, and be the same words in all 6 places: `[sheet]` `ask:`,
+   follow as the only ask, have no "tomorrow", day name or date, and be the same words in all 5 places: `[sheet]` `ask:`,
    `[cta]` headline + body (ignore `**` and ` | `), voice `end:`, the ask line of Instagram and TikTok (just above the hashtags). The pinned comment is a this-or-that question (rep-caption-rules).
    Next week's MON counts as picked when `weeks/<next-monday>.txt` has it or `weeks/<next-monday>.plan.md` names it (that file
    holds picks for a week not yet written). No next post picked yet = FAIL.
