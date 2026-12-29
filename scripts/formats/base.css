@@ -10,3 +10,6 @@
 .card{position:absolute;background:linear-gradient(165deg,#fff,#F3E8D8);box-shadow:0 40px 80px #0005,inset 0 0 0 2px #ffffffcc}
 img{position:absolute;object-fit:contain}.card img{filter:drop-shadow(0 18px 16px #0000002e)}
 .pill{position:absolute;border-radius:99px;white-space:nowrap;font-weight:800;letter-spacing:.02em;text-align:center}
+.or{background:linear-gradient(180deg,#FFAE5E,#E8781E);-webkit-background-clip:text;color:transparent;padding:.05em .06em .12em 0;margin-bottom:-.12em}
+.measure .s{display:block!important}
+#end .w{margin:0 .105em}#end .w.or{margin:0 .05em -.12em}
