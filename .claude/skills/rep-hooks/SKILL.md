@@ -16,7 +16,7 @@ exercises" got ~10x the views of a cover with a character's name in it).
 - Challenge a belief, call the viewer out, or open a question only the last slides answer.
 - Don't put "ranked" on covers.
 - The first frame / slide 2 must stand alone: no setup, the promise is delivered before the halfway mark.
-- The last line of the post or Reel echoes a word from the hook so the loop lands.
+- The last line of the post or Reel echoes a word from the hook so the loop lands. "Your" counts (owner, Dec 28 2026): the locked ending teases the next post, so it can't repeat this post's muscle.
 
 - Name the muscle, exercise or workout in the first 4 words. No tier letters on a cover.
 - The Reel's first frame must be readable and moving: use `fit: hero` on the cover (rep-cover-rules).

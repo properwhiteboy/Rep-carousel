@@ -68,7 +68,7 @@ Where it goes, word for word in all three places:
   `action: Follow` pill.
 - The `[sheet]` with the workout, as `ask:` (both sentences), because most viewers never reach the end. A post with two
   sheets puts it under the workout (Sheet: the workout sheet, second-to-last; Audit: "What's left"). Up to 3 lines; rows shrink to fit.
-- The caption's last line (rep-caption-rules).
+- The caption's ask line, just above the hashtags (rep-caption-rules).
 - The voiceover says it once, as `end:`. The `[sheet]` voice line doesn't repeat it (twice in a row costs watch time).
 
 Locked for every format (rep-voice "Locked ending"): tease the real next post. Cut next: "Next: I delete [N] of your [muscle]
@@ -85,7 +85,7 @@ Check every post against all 5 before shipping and list any that fail.
 ## Self-check before showing copy
 Hedge words; anything not true or defensible; jargon; reasons too long for the slide; repeated words;
 kg; a cover that breaks rep-cover-rules; images that aren't in `library/`; more than one ask; an ask missing any of the 5
-(10/10 call to action) or not word for word on the `[sheet]`, the `[cta]` and the caption's last line; an ending whose number or
+(10/10 call to action) or not word for word on the `[sheet]`, the `[cta]` and the caption's ask line; an ending whose number or
 muscle doesn't match the next post's cover.
 Then run a local render (`node scripts/render-week.js <monday>`) and read the warnings: any
 "shortened with …" warning means the copy is too long; fix the copy, don't accept the ellipsis.

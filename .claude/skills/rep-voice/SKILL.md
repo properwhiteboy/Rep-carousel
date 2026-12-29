@@ -71,6 +71,7 @@ Every post, every format (Cut, Sheet, Audit), ends with one ask, follow, and tha
 - Sunday's ending teases next Monday's post. If the next post isn't picked yet, don't ship the ending: pick it first.
 - Moving or changing a post means rewriting its own ending and the ending of the post before it.
 - Never a save, comment, share or SPLIT ask, and no line pointing at a pinned sheet.
-- The same words everywhere: `[sheet]` `ask:`, `[cta]` headline + body, the voice `end:`, and the last line of the
-  Instagram caption, pinned comment and TikTok caption.
+- The same words everywhere: `[sheet]` `ask:`, `[cta]` headline + body, the voice `end:`, and the ask line of the
+  Instagram and TikTok captions (just above the hashtags). The pinned comment is a this-or-that question instead
+  (owner, Dec 28 2026; rep-caption-rules).
 - Only the owner changes this rule. Until then it beats any other ask rule. `/check` fails any post that breaks it.
