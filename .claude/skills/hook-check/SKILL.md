@@ -20,7 +20,7 @@ Load rep-voice, rep-hooks and rep-cover-rules first. This is a check: change not
    stamp, readable in 2 seconds. Every slide has one big line and no small gray text. The winner is on the
    second-to-last slide.
 7. **Call to action:** one action, a payoff for the viewer, a "when" (their next workout, no dates), a reason not to miss it, one tap.
-   It appears on the `[sheet]` slide and the last slide, and the caption's last line matches (rep-slides
+   It appears on the `[sheet]` slide and the last slide, and the caption's ask line (just above the hashtags) matches (rep-slides
    "10/10 call to action").
 
 "Make no mistakes": judge what the viewer actually sees and hears, not what the week file intends.
@@ -55,8 +55,8 @@ Load rep-voice, rep-hooks and rep-cover-rules first. This is a check: change not
      promise big (the stamped workout); a Sheet's slide 2 is the rules sheet with the why and a stamp, and the workout is
      second-to-last (owner, Dec 27 2026). Say what you judged.
    - **Call to action:** check all 5 parts (one action, payoff, a when, a sting, one tap) and that the exact
-     same words are on the `[sheet]` `ask:`, the `[cta]` (headline + body) and the caption's last line (Instagram;
-     also note the pinned comment and TikTok last line).
+     same words are on the `[sheet]` `ask:`, the `[cta]` (headline + body) and the caption's ask line (Instagram, just above
+     the hashtags; also note the TikTok ask line, and that the pinned comment is a this-or-that question).
 5. Discard the local renders (`git checkout -- output && git clean -fdq output`).
 
 ## Report

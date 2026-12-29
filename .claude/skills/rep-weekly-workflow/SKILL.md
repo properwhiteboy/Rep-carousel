@@ -45,8 +45,8 @@ if none exists, the coming Monday. Say which week you picked.
   one slide."). Sunday's teases next Monday's, so pick next Monday before shipping Sunday, and fix the previous week's Sunday
   ending if it was written before Monday was picked.
 - Before `/ship`, read all 7 endings (plus the previous Sunday's): each one is a follow, teases the right next post with the
-  right number and muscle, has no "tomorrow", day name or date, and matches the `[sheet]` ask, voice `end:` and every caption's
-  last line. Moving a post to another day means rewriting its ending and the one before it.
+  right number and muscle, has no "tomorrow", day name or date, and matches the `[sheet]` ask, voice `end:` and the ask line of
+  every caption (just above the hashtags; the pinned comment is a this-or-that question). Moving a post to another day means rewriting its ending and the one before it.
 - Don't repeat the same Cut within 4 weeks. Same Cut = the same lifts deleted; keeping the same lifts with new deletions is a new
   Cut (owner, Dec 28 2026). An older tier list on that muscle doesn't count: the Cut is a new claim.
 - Only images that exist in `library/`. If a great post needs new images, list them and ask.
