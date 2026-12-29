@@ -271,7 +271,7 @@ headline: The bro split, **rebuilt.**
 - Abs day: DELETED
 ---
 [explainer]
-headline: Chest and back day **already worked arms.**
+headline: Your arms get hit **on upper days.**
 corner: center
 image: rep-holding-paper
 ---
