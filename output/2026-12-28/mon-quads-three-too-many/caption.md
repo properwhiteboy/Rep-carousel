@@ -7,14 +7,14 @@ Walking lunges and Bulgarian split squats test your balance first. Your balance 
 
 Leg press and leg extension. 2 hard sets each, 6-10 reps, twice a week. Hit 10 reps on both sets, then add weight.
 
-#quadworkout #legday #legpress #legextension #gymtips
 Next: your whole pull day on one slide. Follow before your next pull day.
+#quadworkout #legday #legpress #legextension #gymtips
 
 ## Pinned comment
-Next: your whole pull day on one slide. Follow before your next pull day.
+Leg press or lunges for bigger quads? 👇
 
 ## TikTok
 Your quad workout has 3 exercises too many. Lunges go first 💀
 Leg press and leg extension stay.
-#gymtok #legday #quads #legworkout #gymtips
 Next: your whole pull day on one slide. Follow before your next pull day.
+#gymtok #legday #quads #legworkout #gymtips

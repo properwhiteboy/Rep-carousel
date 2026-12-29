@@ -7,14 +7,14 @@ One row is enough, and the chest-supported row wins: the pad holds you still, so
 
 Chest-supported row and lat pulldown. 2 hard sets each, 6-10 reps, twice a week. Hit 10 reps on both sets, then add weight.
 
-#backworkout #backday #dumbbellrow #latpulldown #gymtips
 Next: your whole leg day on one slide. Follow before your next leg day.
+#backworkout #backday #dumbbellrow #latpulldown #gymtips
 
 ## Pinned comment
-Next: your whole leg day on one slide. Follow before your next leg day.
+Dumbbell rows or chest-supported rows for a bigger back? 👇
 
 ## TikTok
 Your back day has 3 extra rows. Dumbbell rows go first 💀
 Chest-supported row and lat pulldown stay.
-#gymtok #backday #backworkout #rows #gymtips
 Next: your whole leg day on one slide. Follow before your next leg day.
+#gymtok #backday #backworkout #rows #gymtips
