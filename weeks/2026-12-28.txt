@@ -80,7 +80,7 @@ image: rep-checking-watch
 
 === WED | january-plan-four-too-many ===
 [cover]
-title: Your January plan has 4 extra lifts.
+title: Your January plan has 4 lifts too many.
 accent: Bench goes first.
 sub: (all 4 are famous)
 fit: hero
