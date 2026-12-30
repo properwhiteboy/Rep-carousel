@@ -2,6 +2,7 @@
 [cover]
 title: Your calf workout has 3 exercises too many.
 accent: Seated raises go first.
+image: rep-checking-watch
 ---
 [cut]
 verdict: deleted
@@ -32,6 +33,7 @@ image: rep-calf-point
 [cover]
 title: Your arm day has 5 extra lifts.
 accent: Kickbacks go first.
+image: rep-checking-watch
 ---
 [cut]
 verdict: deleted

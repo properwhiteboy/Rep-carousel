@@ -75,7 +75,7 @@ NEEDS = {'swipe': ['hook', 'nope', 'stays', 'matches', 'tagline', 'done'],
          'chat': ['grid', 'left', 'stay', 'ring', 'ring-done', 'done']}
 OPTIONAL = {'format', 'reel-voice', 'pill', 'end-image', 'order', 'options', 'pictures'}
 AVATAR = 'rep-one-finger'   # REP's face in the chat and notification formats
-CODE = ['build.py', 'sound.py', 'film.js', 'engine.js', 'page.html', 'base.css', 'it.woff2', 'grain.png']
+CODE = ['build.py', 'sound.py', 'film.js', 'engine.js', 'page.html', 'base.css', 'it.woff2', 'grain.png', 'cover.html', 'cover.js', 'cover-shot.js']
 MAX_SECONDS = 25
 
 VOICE = [old.VOICE_MIX, old.VOICE_SPEED, old.VOICE_PITCH, old.SPEED]   # REP's voice, as heard in the old Reels (which play 1.12x faster)
@@ -141,7 +141,7 @@ def make_spec(post, entry):
             'end': {'headline': cta['headline'], 'body': cta['body'], 'pill': k.get('pill') or cta.get('action', ''), 'done': k['done'],
                     'image': k.get('end-image') or (cta['images'] + [''])[0]}}
     if not spec['end']['pill']: raise Problem('the end button has no words: add "pill:" or an action in the [cta].')
-    SHAPE[fmt](spec, k, entry, slides)
+    SHAPE[fmt](spec, k, entry, slides); spec['thumb'] = thumb(spec, slides)
     if k.get('reel-voice', 'off').lower() not in ('on', 'off'): raise Problem('reel-voice is on or off.')
     if k.get('reel-voice', '').lower() == 'on': spec['voice'] = VOICE
     if re.search(r'\bcuts?\b', ' '.join(words_in(spec)), re.I): raise Problem('the word "Cut" can\'t be on screen.')
@@ -231,23 +231,37 @@ def shape_chat(spec, k, entry, slides):
 SHAPE = {'swipe': shape_swipe, 'pick-one': shape_pick_one, 'pick-two': shape_pick_two, 'notifications': shape_notifications, 'chat': shape_chat}
 
 
+def thumb(spec, slides):
+    """What cover.jpg shows: the [cover] slide's words and pose. "Your chest day has | 4 lifts too many", else the title over the accent."""
+    c = next((s for s in slides if s['type'] == 'cover'), {}); title, accent = flat(c.get('title', '').replace('|', ' ')), flat(c.get('accent', '').replace('|', ' '))
+    if not title or not accent or not c.get('images'): raise Problem('the [cover] needs a title, an accent and an image, the Reel cover is made from them.')
+    m = re.match(r'^(.*\S)\s+(\d+ .*too many)\.?$', title); L = spec['lifts']; dead = [l for l in L if not l['kept']]
+    t = {'kicker': m.group(1) if m else title, 'punch': m.group(2) if m else re.sub(r'\.$', '', accent), 'pose': {'image': c['images'][0]}}
+    stem = lambda x: {re.sub(r's$', '', w) for w in re.findall(r'[a-z]+', x.lower())}
+    if dead: t['dead'] = max(dead, key=lambda l: len(stem(l['name']) & stem(accent)))   # the lift the cover says goes first
+    if spec['format'] == 'pick-one': t['lifts'] = [t['dead']] + [l for l in L if l is not t['dead']][:3]
+    if spec['format'] == 'notifications': t['messages'] = spec['messages'][:2]
+    if spec['format'] == 'chat': t['said'] = [spec['open'][0]['text'], spec['open'][3]['text']]
+    return t
+
+
 def spec_hash(spec, extra=''):
     pics = pictures(spec)
     code = [sha(open(os.path.join(HERE, f), 'rb').read()) for f in CODE + [spec['format'] + '.js']]
     return sha(json.dumps([spec, code, [sha(open(old.LIBRARY[old.lib_key(p)], 'rb').read()) for p in pics], extra], sort_keys=True))
 
 
-def node(*a, **kw):
+def node(*a, js='film.js', **kw):
     env = dict(os.environ)
     if 'NODE_PATH' not in env: env['NODE_PATH'] = os.pathsep.join([os.path.join(ROOT, 'node_modules'), subprocess.run(['npm', 'root', '-g'], capture_output=True, text=True).stdout.strip()])
-    r = subprocess.run(['node', os.path.join(HERE, 'film.js'), *a], env=env, stdout=subprocess.PIPE, text=True, **kw)
-    if r.returncode: raise RuntimeError('film.js failed')
+    r = subprocess.run(['node', os.path.join(HERE, js), *a], env=env, stdout=subprocess.PIPE, text=True, **kw)
+    if r.returncode: raise RuntimeError(js + ' failed')
     return r.stdout
 
 
 def page(spec, tmp):
     """A folder with the page, its data and trimmed pictures."""
-    for f in ['page.html', 'engine.js', 'base.css', 'it.woff2', 'grain.png', spec['format'] + '.js']: shutil.copy(os.path.join(HERE, f), tmp)
+    for f in ['page.html', 'cover.html', 'cover.js', 'engine.js', 'base.css', 'it.woff2', 'grain.png', spec['format'] + '.js']: shutil.copy(os.path.join(HERE, f), tmp)
     seen = {}
     def pic(name):
         key = old.lib_key(name)
@@ -288,8 +302,13 @@ def make(spec, out, stills=None):
             said = speak(plan['lines']); page(dict(spec, say={t: round(len(a)/sound.SR, 3) for t, a in said.items()}), tmp); plan = json.loads(node(tmp, 'plan'))
         plan.pop('lines', None)
         plan['spec'] = spec
-        if stills: node(tmp, 'still', stills, os.path.join(out, 'still-')); return plan
-        node(tmp, 'still', 'cover', os.path.join(tmp, 'c-')); sound.make(plan, os.path.join(tmp, 'a.wav'), [(v['from'], said[v['text']]) for v in plan['voice']]); node(tmp, 'film', os.path.join(tmp, 'v.mp4'))
+        ts = [t for t in (stills or '').split(',') if t]
+        if not ts or 'cover' in ts: plan['warnings'] += json.loads(node(tmp, os.path.join(tmp, 'c-cover.png'), js='cover-shot.js'))
+        if ts:
+            if 'cover' in ts: shutil.copy(os.path.join(tmp, 'c-cover.png'), os.path.join(out, 'still-cover.png')); ts.remove('cover')
+            if ts: node(tmp, 'still', ','.join(ts), os.path.join(out, 'still-'))
+            return plan
+        sound.make(plan, os.path.join(tmp, 'a.wav'), [(v['from'], said[v['text']]) for v in plan['voice']]); node(tmp, 'film', os.path.join(tmp, 'v.mp4'))
         mp4 = os.path.join(out, 'reel-final.mp4')
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(tmp, 'v.mp4'), '-i', os.path.join(tmp, 'a.wav'), '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
                         '-c:a', 'aac', '-b:a', '192k', '-ac', '2', '-movflags', '+faststart', mp4 + '.tmp.mp4'], check=True)

@@ -2,6 +2,7 @@
 [cover]
 title: Test.
 accent: Test.
+image: rep-checking-watch
 ---
 [sheet]
 label: x
@@ -21,6 +22,7 @@ image: rep-side-pose
 [cover]
 title: Test.
 accent: Test.
+image: rep-checking-watch
 ---
 [sheet]
 label: x

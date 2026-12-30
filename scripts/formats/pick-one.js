@@ -12,7 +12,7 @@ function build(s,c){const X=s.lifts,K=X.findIndex(l=>l.kept),R=s.rival,first=X.m
  for(let k=0,seen=0;k<1.25;k+=1/240){const f=Math.floor(3*k+2.3*k*k);if(f!=seen){seen=f;snd.push(['tick',D+.55+k,.7,1100+90*f])}}
  const len=mix(4.2,4.05,c);
  const talk=i=>({text:X[i].name+'. '+X[i].reason,alt:X[i].reason}),said=[{u:0,until:4.4,text:plain(s.hook)+' '+plain(s.ask)},...first.map((i,j)=>({u:cut[i],until:j<first.length-1?cut[i]+gap-.08:D+.1,...talk(i)})),{u:D+.2,until:F-.08,text:s.duel},{u:F,until:F+.6,...talk(R)},{u:F+.72,until:E,text:win}];
- return {say:said,K,R,first,cut,D,F,W,E,len,tap:len-1.7,holds:h,lines,sounds:snd,reads,cuts:[...cuts,W+.02],cover:.72}}
+ return {say:said,K,R,first,cut,D,F,W,E,len,tap:len-1.7,holds:h,lines,sounds:snd,reads,cuts:[...cuts,W+.02]}}
 
 function setup(s){const n=s.lifts.length,B=window.B=BOARD(n);
  $('grain').insertAdjacentHTML('beforebegin',`<div class=s id=q><div class=h id=t1 style="top:226px;white-space:nowrap;color:#FFF6EA"></div><div class=h id=t2 style="top:384px;color:#FFD3A6;font-weight:700"></div><div id=board class=f></div>${TIMER(B.mid)}</div>
@@ -31,4 +31,3 @@ window.render=t=>{const {K,R,cut,D,F,W,E}=PLAN,X=SPEC.lifts,n=X.length,w=P(t,W-.
   if(i==R){const q=ei(P(t,F+.35,.32));cy-=q*1500;rot-=q*20}
   st('c'+i,{zIndex:i==K?5:1});sh=Math.max(sh,slice(i,h,B.ang,cx,cy,B.w,B.h,op,`translateY(${(1-s)*300}px) scale(${(.6+.4*s)*sc}) rotate(${rot}deg)`))});
  shake('board',t,sh);if(t>=W-.05){rise('w1',t,F+.75);rise('w2',t,F+1.05,.04)}};
-window.cover=()=>{st('q',{transform:'translateY(130px)'});st('tm',{opacity:0});st('tn',{opacity:0})};

@@ -14,7 +14,7 @@ function build(s,c){const n=s.lifts.length,L=n-1,S=[-.35],G=[.65],gap=mix(.6,.5,
  reads.push({what:'line',text:plain(s.nope),from:Z+.5,to:Z+.95},{what:'line',text:plain(s.stays),from:Z+1,to:M0},{what:'line',text:plain(s.matches),from:M0+.3,to:E-.1},{what:'line',text:plain(s.tagline),from:M0+.95,to:E-.1});
  const say=s.lifts.map((l,i)=>{const h=i?'':plain(s.hook)+'. ';return {u:i?S[i]+.04:0,until:i<L?G[i]+.2:Z+.48,text:h+l.name+'. '+l.reason,alt:i<L?h+l.reason:''}});
  say.push({u:Z+.5,until:Z+.96,text:s.nope},{u:Z+1,until:M0-.05,text:s.stays},{u:M0+.25,until:E,text:plain(s.matches)+'. '+plain(s.tagline)});
- return {say,S,G,Z,M0,E,L,len,tap:len-1.75,holds:h,sounds:snd,reads,cuts:[...G.slice(0,L).map(g=>g+.05),M0+.06],cover:.45}}
+ return {say,S,G,Z,M0,E,L,len,tap:len-1.75,holds:h,sounds:snd,reads,cuts:[...G.slice(0,L).map(g=>g+.05),M0+.06]}}
 
 function setup(s){const X=s.lifts,n=X.length,kept=X.filter(l=>l.kept),K=kept.length;
  const big='position:absolute;padding:0 44px;height:128px;line-height:122px;font-size:78px;border-radius:36px;';
@@ -51,4 +51,3 @@ window.render=t=>{const {S,G,Z,M0,E,L}=PLAN,X=SPEC.lifts,mm=P(t,M0,.3);bg(t,1,mm
  if(t>=M0){rise('m1',t,M0+.12);rise('m2',t,M0+.6,.05);BOX.forEach((b,i)=>{if(!$('z'+i))return;const s=sp(t,M0+.15+i*.1,.62,13),d=i%2||BOX.length==1?1:-1;st('z'+i,{transform:`translate(${(1-s)*800*d}px,${Math.sin(t*2.2+i*2)*8}px) rotate(${b[4]*s+(1-s)*40*d}deg)`})})}};
 
 // Cover: the settled opening, moved down so it sits in the middle of Instagram's 3:4 grid crop.
-window.cover=()=>{st('a',{transform:'translateY(70px)'});st('fg',{opacity:0})};
