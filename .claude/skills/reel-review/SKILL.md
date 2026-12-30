@@ -32,7 +32,7 @@ Any line marked MUST FIX caps the score at 85, so it fails no matter how good th
 The numbers can't see ugly. Open these frames with the Read tool:
 `ffmpeg -i <reel-final.mp4> -vf "fps=1,scale=270:-1,tile=8x4" -frames:v 1 <scratchpad>/<day>.jpg` and `cover.jpg`.
 Take off points for anything the owner would send back, and say at what second:
-- 15: a picture that isn't the lift named next to it, a card covering words, an empty or broken scene
+- 15: a picture that isn't the lift named next to it (look at the machine, not the file name), a card covering words, an empty or broken scene
 - 10: words that touch or crowd each other, a joke or line that makes no sense without the slides
 - 5: one word alone on a line, a scene that feels empty, a weak cover in the 3:4 grid crop (y 240-1680)
 

@@ -36,7 +36,7 @@ Look at what the post does, not at what's easy.
 9. The word "Cut" is never on screen or in the caption. Lifts are DELETED or KEPT.
 
 ## 3. Words
-- Hook: 6 words or fewer, a number or REP doing something. "4 rows. **1** stays." "REP is swiping | on your workout".
+- Hook: 8 words or fewer (the owner's own run 4 to 8), a number or REP doing something. REP's name is fine here, never on a cover. "4 rows. **1** stays." "REP is swiping | on your workout".
 - Reasons: 7 words or fewer, 5th-grade words, about the body or the weight. "Your lower back quits first."
   Shorter than the slide's reason? Add `- Lift: reason` to the entry. The meaning stays the same.
 - ` | ` breaks a line where the sentence breathes. `**orange**` marks 1 thing per screen.

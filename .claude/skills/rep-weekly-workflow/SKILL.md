@@ -37,7 +37,8 @@ if none exists, the coming Monday. Say which week you picked.
 - 4 Cuts, 2 Sheets, 1 Audit (rep-slides), through Jan 15, 2027. Default order: MON Cut, TUE Sheet, WED Cut, THU Cut, FRI Sheet,
   SAT Cut, SUN Audit. Then compare medians per format before changing the mix.
 - Change one thing at a time. Cream background stays until the week of Jan 4, 2027, when a darker "inspection bay" look gets
-  tested on Cuts only (6 posts).
+  tested on Cuts only (6 posts). It isn't built yet and the owner's Dec 29 2026 brief says not to change the slides, so Cuts stay
+  cream until the owner asks for it.
 - Reel formats (owner, Dec 30 2026): the five in rep-motion replace the old story Reel for every new post. The Cut / Sheet / Audit
   mix stays; the Reel format is picked on top of it.
 - No other new tools or pipeline features until Jan 16, 2027 unless something is broken.

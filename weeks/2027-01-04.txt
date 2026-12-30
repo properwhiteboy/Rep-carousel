@@ -1,14 +1,14 @@
 === MON | challenge-day-one ===
 [cover]
-title: Your 8 weeks start here.
-accent: Day 1 is 12 sets.
-sub: (your old upper day had 28)
+title: Your 12-set upper day.
+accent: Run it 8 weeks.
+sub: (day 1 of the challenge)
 fit: hero
 image: rep-one-finger-barbell
 ---
 [sheet]
 label: The rules
-headline: Same lifts. **8 weeks.**
+headline: 28 sets aren't hard. **12 are.**
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
 - Run it: 2x a week
@@ -36,24 +36,24 @@ image: rep-thumbs-up
 === TUE | glutes-four-too-many ===
 [cover]
 title: Your glute day has 4 extra lifts.
-accent: Hip abduction is out.
-sub: (the famous ones go too)
+accent: Squats go first.
+sub: (deadlifts go second)
 fit: hero
-image: hip-abduction
+image: rep-checking-watch
 ---
 [cut]
 verdict: deleted
-headline: Feels like glutes. **Deleted.**
-- Hip abduction: It trains the small one on the side
-- Walking lunge: Your balance quits before your glutes
-image: hip-abduction, walking-lunge
----
-[cut]
-verdict: deleted
-headline: Famous lifts. **Not needed.**
+headline: Famous lifts. **Still deleted.**
 - Back squat: Balance gives out. Glutes still fresh.
-- Deadlift: Your lower back quits before your glutes
+- Deadlift: Your lower back quits first
 image: back-squat, conventional-deadlift
+---
+[cut]
+verdict: deleted
+headline: Wobbly lifts. **Not needed.**
+- Walking lunge: Your balance quits before your glutes
+- Bulgarian split squat: Wobbling ends the set early
+image: walking-lunge, bulgarian-split-squat
 ---
 [cut]
 verdict: kept
@@ -78,12 +78,12 @@ headline: Next: I delete | **3 of your calf lifts.**
 body: Follow before your next leg day.
 action: Follow
 fit: hero
-image: rep-two-fingers-box
+image: rep-clipboard
 
 === WED | calves-three-too-many ===
 [cover]
 title: Your calf workout has 3 extra lifts.
-accent: Seated raises go first.
+accent: Seated raises first.
 sub: (only 1 stays)
 fit: hero
 image: rep-calf-point
@@ -92,13 +92,13 @@ image: rep-calf-point
 verdict: deleted
 headline: Sitting skips the | **calf you can see**
 - Seated calf raise: Bent knees turn the big calf off
-- Floor calf raise: No stretch. Tiny range.
+- Floor calf raise: No stretch at all
 image: seated-calf-raise, floor-calf-raise
 ---
 [cut]
 verdict: deleted
 headline: One more **gone**
-- Single-leg calf raise: Your balance quits before your calf
+- Single-leg calf raise: Your grip quits before your calf
 image: single-leg-db-calf-raise
 ---
 [cut]
@@ -131,12 +131,12 @@ title: Your ab day has 3 extra lifts.
 accent: Crunches go first.
 sub: (100 a day won't save them)
 fit: hero
-image: crunch
+image: rep-sleeping
 ---
 [cut]
 verdict: deleted
 headline: You feel it. **Still deleted.**
-- Floor crunch: Gets easy in 2 weeks
+- Floor crunch: Gets easy fast
 - Dead bug: Great warm-up. Weak builder.
 image: crunch, dead-bug
 ---
@@ -162,18 +162,18 @@ headline: 4 sets. **Abs done.**
 - Rest: 2-3 min
 - Every week: 2 times
 - Hit 10 on both sets: Add weight
-ask: Next: your whole body **in 30 minutes.** Follow before your next busy day.
+ask: Next: your whole body **in 30 minutes.** Follow before your next workout.
 ---
 [cta]
 headline: Next: your whole body | **in 30 minutes.**
-body: Follow before | your next busy day.
+body: Follow before your next workout.
 action: Follow
 fit: hero
 image: rep-side-pose
 
 === FRI | thirty-minute-workout ===
 [cover]
-title: Only 30 minutes to train?
+title: Your 30-minute workout?
 accent: Do these 8 sets.
 sub: (the other 16 were filler)
 fit: hero
@@ -202,15 +202,15 @@ headline: Next: I delete | **4 of your curls.**
 body: Follow before your next arm day.
 action: Follow
 fit: hero
-image: rep-checking-watch
+image: rep-one-finger
 
 === SAT | curls-four-too-many ===
 [cover]
 title: Your arm day has 4 extra curls.
-accent: Spider curls go first.
+accent: Spider curls first.
 sub: (only 2 stay)
 fit: hero
-image: spider-curl
+image: rep-two-fingers-box
 ---
 [cut]
 verdict: deleted
@@ -222,14 +222,14 @@ image: spider-curl, reverse-curl
 [cut]
 verdict: deleted
 headline: Good lifts. **Not needed.**
-- Cable curl: Bayesian is the same cable, more stretch
-- Incline curl: One stretched curl is enough
+- Cable curl: Bayesian does it with more stretch
+- Incline curl: Same job twice
 image: cable-curl, incline-db-curl
 ---
 [cut]
 verdict: kept
 headline: Only 2 **stay**
-- Preacher curl: Arm pinned. No swinging. Big stretch.
+- Preacher curl: Arm pinned. No swinging. Add 5 lb.
 - Bayesian curl: The cable pulls hardest at the stretch
 image: preacher-curl, bayesian-curl
 ---
@@ -249,7 +249,7 @@ headline: Next: I audit | **a 6-lift pull day.**
 body: Follow before your next pull day.
 action: Follow
 fit: hero
-image: rep-one-finger
+image: rep-thumbs-up
 
 === SUN | pull-day-audit ===
 [cover]

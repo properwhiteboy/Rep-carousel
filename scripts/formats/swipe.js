@@ -4,7 +4,7 @@ function build(s,c){const n=s.lifts.length,L=n-1,S=[-.35],G=[.65],gap=mix(.6,.5,
  for(let i=1;i<n;i++){S[i]=G[i-1]+gap+.05;G[i]=S[i]+up}
  const Z=S[L],M0=Z+1.7,E=M0+2.35,x=(l,seen)=>Math.max(0,need(l.reason,l.name,c)-seen),h=[];
  s.lifts.forEach((l,i)=>h.push(i?[S[i]+.12,.2,x(l,.52)]:[.2,.08,x(l,.47)]));
- h.push([Z+.82,.12,Math.max(.2,need(s.nope,'',c)-.5)],[Z+1.38,.04,Math.max(.2,need(s.stays,'',c)-.65)],[M0+1.4,.4,mix(.4,.3,c)]);
+ h.push([Z+.82,.12,Math.max(.2,need(s.nope,'',c)-.35)],[Z+1.38,.04,Math.max(.2,need(s.stays,'',c)-.65)],[M0+1.4,.4,mix(.4,.3,c)]);
  const len=mix(4.65,4.2,c),snd=[],kept=s.lifts.filter(l=>l.kept).length;
  for(let i=0;i<L;i++){snd.push(['whoosh',G[i]-.05,.4,.3],s.lifts[i].kept?['ding',G[i]+.08,.45]:['thud',G[i]+.08,.7]);snd.push(['hit',S[i+1]-.05,.32])}
  snd.push(['tick',Z+.4,.6,600],['thud',Z+.72,.35],['riser',Z+.75,.4,.45],['ding',Z+1.35,.55],['whoosh',Z+1.43,.4,.3],['hit',M0+.06,.75],['ding',M0+.3,.4],['tick',M0+.75,.5,1500]);
