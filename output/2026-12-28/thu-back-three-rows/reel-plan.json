@@ -1,0 +1,315 @@
+{
+ "frames": 526,
+ "seconds": 17.533333333333335,
+ "squeeze": 0,
+ "warnings": [],
+ "cover": 0.72,
+ "loop": 0.55,
+ "voice": [],
+ "sounds": [
+  [
+   "tick",
+   1.2,
+   0.9,
+   900
+  ],
+  [
+   "tick",
+   1.7,
+   0.45,
+   700
+  ],
+  [
+   "tick",
+   2.2,
+   0.9,
+   900
+  ],
+  [
+   "tick",
+   2.7,
+   0.45,
+   700
+  ],
+  [
+   "tick",
+   3.2,
+   0.9,
+   900
+  ],
+  [
+   "tick",
+   3.7,
+   0.45,
+   700
+  ],
+  [
+   "ding",
+   4.2,
+   0.3,
+   null
+  ],
+  [
+   "slice",
+   4.48,
+   0.8,
+   null
+  ],
+  [
+   "hit",
+   4.55,
+   0.95,
+   null
+  ],
+  [
+   "slice",
+   5.95,
+   0.8,
+   null
+  ],
+  [
+   "hit",
+   6.02,
+   0.95,
+   null
+  ],
+  [
+   "slice",
+   9.29,
+   0.8,
+   null
+  ],
+  [
+   "hit",
+   9.36,
+   0.95,
+   null
+  ],
+  [
+   "whoosh",
+   7.56,
+   0.35,
+   null
+  ],
+  [
+   "hit",
+   8.06,
+   0.4,
+   null
+  ],
+  [
+   "riser",
+   8.11,
+   0.35,
+   1.2
+  ],
+  [
+   "whoosh",
+   10.46,
+   0.4,
+   null
+  ],
+  [
+   "hit",
+   10.73,
+   0.75,
+   null
+  ],
+  [
+   "ding",
+   10.86,
+   0.5,
+   null
+  ],
+  [
+   "tick",
+   11.26,
+   0.4,
+   1500
+  ],
+  [
+   "tick",
+   8.389,
+   0.7,
+   1190
+  ],
+  [
+   "tick",
+   8.598,
+   0.7,
+   1280
+  ],
+  [
+   "tick",
+   8.777,
+   0.7,
+   1370
+  ],
+  [
+   "tick",
+   8.931,
+   0.7,
+   1460
+  ],
+  [
+   "tick",
+   9.072,
+   0.7,
+   1550
+  ],
+  [
+   "tick",
+   9.202,
+   0.7,
+   1640
+  ],
+  [
+   "tick",
+   9.322,
+   0.7,
+   1730
+  ],
+  [
+   "whoosh",
+   13.14,
+   0.4,
+   null
+  ],
+  [
+   "hit",
+   13.36,
+   0.8,
+   null
+  ],
+  [
+   "pop",
+   14.06,
+   0.4,
+   520
+  ],
+  [
+   "pop",
+   15.84,
+   0.5,
+   900
+  ],
+  [
+   "ding",
+   15.86,
+   0.4,
+   null
+  ]
+ ],
+ "cuts": [
+  4.55,
+  6.02,
+  9.36,
+  10.73,
+  13.36
+ ],
+ "reads": [
+  {
+   "what": "hook",
+   "text": "3 rows too many.",
+   "from": 0,
+   "to": 10.46
+  },
+  {
+   "what": "line",
+   "text": "Which one stays? 3 seconds.",
+   "from": 0,
+   "to": 4.4
+  },
+  {
+   "what": "deleted",
+   "lift": "Dumbbell row",
+   "text": "Dumbbell row: one row is enough.",
+   "from": 4.55,
+   "to": 5.92
+  },
+  {
+   "what": "deleted",
+   "lift": "Inverted row",
+   "text": "Inverted row: hard to add 5 lb.",
+   "from": 6.02,
+   "to": 7.56
+  },
+  {
+   "what": "line",
+   "text": "B or C?",
+   "from": 7.86,
+   "to": 9.31
+  },
+  {
+   "what": "deleted",
+   "lift": "Seated cable row",
+   "text": "Seated cable row: same pull.",
+   "from": 9.41,
+   "to": 10.49
+  },
+  {
+   "what": "kept",
+   "lift": "Chest-supported row",
+   "text": "C stays. The pad holds you. Your back pulls.",
+   "from": 11.26,
+   "to": 13.24
+  }
+ ],
+ "end": {
+  "from": 13.34,
+  "to": 16.983,
+  "text": [
+   "Next: your whole leg day on one slide.",
+   "Follow before your next leg day."
+  ]
+ },
+ "spec": {
+  "format": "pick-one",
+  "hook": "3 rows **too many.**",
+  "ask": "Which one stays? 3 seconds.",
+  "duel": "B or C?",
+  "stays": "C stays.",
+  "stamps": {
+   "deleted": "DELETED",
+   "kept": "KEPT"
+  },
+  "lifts": [
+   {
+    "name": "Dumbbell row",
+    "reason": "one row is enough.",
+    "kept": false,
+    "image": "single-arm-db-row",
+    "letter": "A"
+   },
+   {
+    "name": "Seated cable row",
+    "reason": "same pull.",
+    "kept": false,
+    "image": "seated-cable-row",
+    "letter": "B"
+   },
+   {
+    "name": "Chest-supported row",
+    "reason": "The pad holds you. | Your back pulls.",
+    "kept": true,
+    "image": "chest-supported-machine-row",
+    "letter": "C"
+   },
+   {
+    "name": "Inverted row",
+    "reason": "hard to add 5 lb.",
+    "kept": false,
+    "image": "inverted-row",
+    "letter": "D"
+   }
+  ],
+  "end": {
+   "headline": "Next: your whole leg day | **on one slide.**",
+   "body": "Follow before your next leg day.",
+   "pill": "Follow @repexplains",
+   "done": "Following ✓",
+   "image": "rep-side-pose"
+  },
+  "rival": 1
+ }
+}

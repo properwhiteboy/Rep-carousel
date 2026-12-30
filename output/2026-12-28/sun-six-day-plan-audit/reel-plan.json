@@ -1,0 +1,316 @@
+{
+ "frames": 512,
+ "seconds": 17.066666666666666,
+ "squeeze": 0,
+ "warnings": [],
+ "cover": 0.72,
+ "loop": 0.55,
+ "voice": [],
+ "sounds": [
+  [
+   "tick",
+   1.2,
+   0.9,
+   900
+  ],
+  [
+   "tick",
+   1.7,
+   0.45,
+   700
+  ],
+  [
+   "tick",
+   2.2,
+   0.9,
+   900
+  ],
+  [
+   "tick",
+   2.7,
+   0.45,
+   700
+  ],
+  [
+   "tick",
+   3.2,
+   0.9,
+   900
+  ],
+  [
+   "tick",
+   3.7,
+   0.45,
+   700
+  ],
+  [
+   "ding",
+   4.2,
+   0.3,
+   null
+  ],
+  [
+   "slice",
+   4.48,
+   0.8,
+   null
+  ],
+  [
+   "hit",
+   4.55,
+   0.95,
+   null
+  ],
+  [
+   "slice",
+   6.56,
+   0.8,
+   null
+  ],
+  [
+   "hit",
+   6.63,
+   0.95,
+   null
+  ],
+  [
+   "whoosh",
+   8.46,
+   0.45,
+   null
+  ],
+  [
+   "hit",
+   8.65,
+   0.7,
+   null
+  ],
+  [
+   "ding",
+   8.81,
+   0.4,
+   null
+  ],
+  [
+   "pop",
+   8.94,
+   0.3,
+   320
+  ],
+  [
+   "pop",
+   9.04,
+   0.3,
+   390
+  ],
+  [
+   "pop",
+   9.14,
+   0.3,
+   460
+  ],
+  [
+   "pop",
+   9.24,
+   0.3,
+   530
+  ],
+  [
+   "pop",
+   9.34,
+   0.3,
+   600
+  ],
+  [
+   "whoosh",
+   12.21,
+   0.4,
+   null
+  ],
+  [
+   "hit",
+   12.43,
+   0.8,
+   null
+  ],
+  [
+   "pop",
+   13.13,
+   0.4,
+   520
+  ],
+  [
+   "pop",
+   15.31,
+   0.5,
+   900
+  ],
+  [
+   "ding",
+   15.33,
+   0.4,
+   null
+  ]
+ ],
+ "cuts": [
+  4.55,
+  6.63,
+  8.65,
+  12.43
+ ],
+ "reads": [
+  {
+   "what": "hook",
+   "text": "2 days too many.",
+   "from": 0,
+   "to": 8.51
+  },
+  {
+   "what": "line",
+   "text": "Which 2 go? 3 seconds.",
+   "from": 0,
+   "to": 4.4
+  },
+  {
+   "what": "deleted",
+   "lift": "Arm day",
+   "text": "Your arms get hit on upper days.",
+   "from": 4.55,
+   "to": 6.53
+  },
+  {
+   "what": "deleted",
+   "lift": "Abs day",
+   "text": "Abs fit on days you already train.",
+   "from": 6.63,
+   "to": 8.51
+  },
+  {
+   "what": "line",
+   "text": "4 days The Simple Split.",
+   "from": 9.31,
+   "to": 12.31
+  },
+  {
+   "what": "row",
+   "text": "Day 1 Upper A",
+   "from": 9.26,
+   "to": 12.31
+  },
+  {
+   "what": "row",
+   "text": "Day 2 Lower A",
+   "from": 9.36,
+   "to": 12.31
+  },
+  {
+   "what": "row",
+   "text": "Day 3 Rest",
+   "from": 9.46,
+   "to": 12.31
+  },
+  {
+   "what": "row",
+   "text": "Day 4 Upper B",
+   "from": 9.56,
+   "to": 12.31
+  },
+  {
+   "what": "row",
+   "text": "Day 5 Lower B",
+   "from": 9.66,
+   "to": 12.31
+  }
+ ],
+ "end": {
+  "from": 12.41,
+  "to": 16.517,
+  "text": [
+   "Next: day 1 of the challenge.",
+   "Finish 8 weeks, get a free program. Follow and comment \"IN.\""
+  ]
+ },
+ "spec": {
+  "format": "pick-two",
+  "hook": "2 days **too many.**",
+  "ask": "Which 2 go? 3 seconds.",
+  "left": "4 days",
+  "tagline": "The Simple Split.",
+  "stamps": {
+   "deleted": "DELETED",
+   "kept": "KEPT"
+  },
+  "lifts": [
+   {
+    "name": "Upper A",
+    "reason": "",
+    "kept": true,
+    "image": "incline-db-press"
+   },
+   {
+    "name": "Lower A",
+    "reason": "",
+    "kept": true,
+    "image": "leg-extension"
+   },
+   {
+    "name": "Upper B",
+    "reason": "",
+    "kept": true,
+    "image": "lat-pulldown"
+   },
+   {
+    "name": "Lower B",
+    "reason": "",
+    "kept": true,
+    "image": "leg-press"
+   },
+   {
+    "name": "Arm day",
+    "reason": "Your arms get hit on upper days.",
+    "kept": false,
+    "image": "barbell-curl"
+   },
+   {
+    "name": "Abs day",
+    "reason": "Abs fit on days you already train.",
+    "kept": false,
+    "image": "crunch"
+   }
+  ],
+  "end": {
+   "headline": "Next: **day 1 of the challenge.**",
+   "body": "Finish 8 weeks, get a free program. | Follow and comment \"IN.\"",
+   "pill": "Follow + comment \"IN\"",
+   "done": "You're IN ✓",
+   "image": "rep-clipboard"
+  },
+  "rows": [
+   {
+    "name": "Day 1",
+    "value": "Upper A",
+    "rest": false
+   },
+   {
+    "name": "Day 2",
+    "value": "Lower A",
+    "rest": false
+   },
+   {
+    "name": "Day 3",
+    "value": "Rest",
+    "rest": true
+   },
+   {
+    "name": "Day 4",
+    "value": "Upper B",
+    "rest": false
+   },
+   {
+    "name": "Day 5",
+    "value": "Lower B",
+    "rest": false
+   }
+  ]
+ }
+}

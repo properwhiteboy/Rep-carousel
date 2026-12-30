@@ -1,0 +1,610 @@
+{
+ "frames": 581,
+ "seconds": 19.366666666666667,
+ "squeeze": 0,
+ "warnings": [],
+ "cover": 3.55,
+ "loop": 0.55,
+ "voice": [],
+ "sounds": [
+  [
+   "tri",
+   0,
+   0.3,
+   null
+  ],
+  [
+   "riser",
+   7.4,
+   0.4,
+   1.4
+  ],
+  [
+   "whoosh",
+   9.4,
+   0.5,
+   0.45
+  ],
+  [
+   "tri",
+   9.95,
+   0.5,
+   null
+  ],
+  [
+   "hit",
+   9.98,
+   0.8,
+   null
+  ],
+  [
+   "ding",
+   10.82,
+   0.45,
+   null
+  ],
+  [
+   "whoosh",
+   11.55,
+   0.4,
+   null
+  ],
+  [
+   "hit",
+   11.72,
+   0.65,
+   null
+  ],
+  [
+   "tri",
+   0.91,
+   0.35,
+   null
+  ],
+  [
+   "buzz",
+   0.91,
+   0.28,
+   null
+  ],
+  [
+   "hit",
+   0.91,
+   0.27636363636363637,
+   null
+  ],
+  [
+   "tri",
+   1.85,
+   0.35,
+   null
+  ],
+  [
+   "buzz",
+   1.85,
+   0.28,
+   null
+  ],
+  [
+   "hit",
+   1.85,
+   0.29454545454545455,
+   null
+  ],
+  [
+   "tri",
+   3.05,
+   0.35,
+   null
+  ],
+  [
+   "buzz",
+   3.05,
+   0.28,
+   null
+  ],
+  [
+   "hit",
+   3.05,
+   0.31272727272727274,
+   null
+  ],
+  [
+   "tri",
+   3.99,
+   0.35,
+   null
+  ],
+  [
+   "buzz",
+   3.99,
+   0.28,
+   null
+  ],
+  [
+   "hit",
+   3.99,
+   0.33090909090909093,
+   null
+  ],
+  [
+   "tri",
+   5.32,
+   0.35,
+   null
+  ],
+  [
+   "buzz",
+   5.32,
+   0.28,
+   null
+  ],
+  [
+   "hit",
+   5.32,
+   0.3490909090909091,
+   null
+  ],
+  [
+   "tri",
+   6.52,
+   0.35,
+   null
+  ],
+  [
+   "buzz",
+   6.52,
+   0.28,
+   null
+  ],
+  [
+   "hit",
+   6.52,
+   0.3672727272727273,
+   null
+  ],
+  [
+   "tri",
+   7.46,
+   0.35,
+   null
+  ],
+  [
+   "buzz",
+   7.46,
+   0.28,
+   null
+  ],
+  [
+   "hit",
+   7.46,
+   0.3854545454545455,
+   null
+  ],
+  [
+   "tri",
+   7.78,
+   0.35,
+   null
+  ],
+  [
+   "buzz",
+   7.78,
+   0.28,
+   null
+  ],
+  [
+   "hit",
+   7.78,
+   0.4036363636363636,
+   null
+  ],
+  [
+   "tri",
+   8.1,
+   0.35,
+   null
+  ],
+  [
+   "buzz",
+   8.1,
+   0.28,
+   null
+  ],
+  [
+   "hit",
+   8.1,
+   0.4218181818181818,
+   null
+  ],
+  [
+   "tick",
+   10.2,
+   0.35,
+   1300
+  ],
+  [
+   "tick",
+   10.207,
+   0.35,
+   1270
+  ],
+  [
+   "tick",
+   10.227,
+   0.35,
+   1240
+  ],
+  [
+   "tick",
+   10.26,
+   0.35,
+   1210
+  ],
+  [
+   "tick",
+   10.304,
+   0.35,
+   1180
+  ],
+  [
+   "tick",
+   10.356,
+   0.35,
+   1150
+  ],
+  [
+   "tick",
+   10.414,
+   0.35,
+   1120
+  ],
+  [
+   "tick",
+   10.475,
+   0.35,
+   1090
+  ],
+  [
+   "tick",
+   10.536,
+   0.35,
+   1060
+  ],
+  [
+   "tick",
+   10.594,
+   0.35,
+   1030
+  ],
+  [
+   "tick",
+   10.646,
+   0.35,
+   1000
+  ],
+  [
+   "tick",
+   10.69,
+   0.35,
+   970
+  ],
+  [
+   "tick",
+   10.723,
+   0.35,
+   940
+  ],
+  [
+   "tick",
+   10.743,
+   0.35,
+   910
+  ],
+  [
+   "tick",
+   10.75,
+   0.35,
+   880
+  ],
+  [
+   "pop",
+   11.9,
+   0.3,
+   320
+  ],
+  [
+   "pop",
+   11.99,
+   0.3,
+   380
+  ],
+  [
+   "pop",
+   12.08,
+   0.3,
+   440
+  ],
+  [
+   "pop",
+   12.17,
+   0.3,
+   500
+  ],
+  [
+   "pop",
+   12.26,
+   0.3,
+   560
+  ],
+  [
+   "whoosh",
+   14.5,
+   0.4,
+   null
+  ],
+  [
+   "hit",
+   14.72,
+   0.8,
+   null
+  ],
+  [
+   "pop",
+   15.42,
+   0.4,
+   520
+  ],
+  [
+   "pop",
+   17.6,
+   0.5,
+   900
+  ],
+  [
+   "ding",
+   17.62,
+   0.4,
+   null
+  ]
+ ],
+ "cuts": [
+  0.91,
+  1.85,
+  3.05,
+  3.99,
+  5.32,
+  6.52,
+  7.46,
+  7.78,
+  8.1,
+  9.98,
+  11.72,
+  14.72
+ ],
+ "reads": [
+  {
+   "what": "hook",
+   "text": "Your legs on a 25-set leg day",
+   "from": 0,
+   "to": 11.65
+  },
+  {
+   "what": "message",
+   "text": "let's go",
+   "from": 0,
+   "to": 3.15
+  },
+  {
+   "what": "message",
+   "text": "great set. love this",
+   "from": 0,
+   "to": 4.09
+  },
+  {
+   "what": "message",
+   "text": "feeling good today",
+   "from": 1.06,
+   "to": 5.42
+  },
+  {
+   "what": "message",
+   "text": "ok that's enough. nice work",
+   "from": 2,
+   "to": 6.62
+  },
+  {
+   "what": "message",
+   "text": "hello?? we're done",
+   "from": 3.2,
+   "to": 7.56
+  },
+  {
+   "what": "message",
+   "text": "why am i in this chat",
+   "from": 4.14,
+   "to": 7.88
+  },
+  {
+   "what": "message",
+   "text": "this isn't hard. it's survival",
+   "from": 5.47,
+   "to": 8.2
+  },
+  {
+   "what": "message",
+   "text": "quads stopped replying",
+   "from": 6.67,
+   "to": 9.4
+  },
+  {
+   "what": "message",
+   "text": "Quads left the chat",
+   "from": 7.61,
+   "to": 9.4
+  },
+  {
+   "what": "message",
+   "text": "Glutes left the chat",
+   "from": 7.93,
+   "to": 9.4
+  },
+  {
+   "what": "message",
+   "text": "see you tomorrow",
+   "from": 8.25,
+   "to": 9.4
+  },
+  {
+   "what": "line",
+   "text": "you needed 10.",
+   "from": 10.15,
+   "to": 11.65
+  },
+  {
+   "what": "line",
+   "text": "5 lifts. 10 sets. 2 hard sets each. Leg day done.",
+   "from": 12.25,
+   "to": 14.6
+  },
+  {
+   "what": "row",
+   "text": "Leg press",
+   "from": 12.15,
+   "to": 14.6
+  },
+  {
+   "what": "row",
+   "text": "Leg extension",
+   "from": 12.24,
+   "to": 14.6
+  },
+  {
+   "what": "row",
+   "text": "Hip thrust",
+   "from": 12.33,
+   "to": 14.6
+  },
+  {
+   "what": "row",
+   "text": "Seated leg curl",
+   "from": 12.42,
+   "to": 14.6
+  },
+  {
+   "what": "row",
+   "text": "Standing calf raise",
+   "from": 12.51,
+   "to": 14.6
+  }
+ ],
+ "end": {
+  "from": 14.7,
+  "to": 18.817,
+  "text": [
+   "Finish 8 weeks. Get my next program free.",
+   "Challenge starts Jan 4. Follow and comment \"IN.\""
+  ]
+ },
+ "spec": {
+  "format": "notifications",
+  "hook": "Your legs on a 25-set leg day",
+  "count": {
+   "before": "Set",
+   "many": 25,
+   "few": 10,
+   "after": "sets"
+  },
+  "rep": "you needed 10.",
+  "plan": "5 lifts. 10 sets.",
+  "tagline": "2 hard sets each. Leg day done.",
+  "stamps": {
+   "deleted": "DELETED",
+   "kept": "KEPT"
+  },
+  "lifts": [],
+  "end": {
+   "headline": "Finish 8 weeks. | **Get my next program free.**",
+   "body": "Challenge starts Jan 4. | Follow and comment \"IN.\"",
+   "pill": "Follow + comment \"IN\"",
+   "done": "You're IN ✓",
+   "image": "rep-two-fingers-box"
+  },
+  "messages": [
+   {
+    "who": "Hamstrings",
+    "text": "let's go"
+   },
+   {
+    "who": "Quads",
+    "text": "great set. love this"
+   },
+   {
+    "who": "Glutes",
+    "text": "feeling good today"
+   },
+   {
+    "who": "Quads",
+    "text": "ok that's enough. nice work"
+   },
+   {
+    "who": "Glutes",
+    "text": "hello?? we're done"
+   },
+   {
+    "who": "Lower back",
+    "text": "why am i in this chat"
+   },
+   {
+    "who": "Quads",
+    "text": "this isn't hard. it's survival"
+   },
+   {
+    "who": "Hamstrings",
+    "text": "quads stopped replying"
+   },
+   {
+    "who": "Quads",
+    "text": "Quads left the chat"
+   },
+   {
+    "who": "Glutes",
+    "text": "Glutes left the chat"
+   },
+   {
+    "who": "Stairs",
+    "text": "see you tomorrow"
+   }
+  ],
+  "avatar": {
+   "image": "rep-one-finger"
+  },
+  "rows": [
+   {
+    "name": "Leg press",
+    "value": "2×",
+    "image": "leg-press"
+   },
+   {
+    "name": "Leg extension",
+    "value": "2×",
+    "image": "leg-extension"
+   },
+   {
+    "name": "Hip thrust",
+    "value": "2×",
+    "image": "hip-thrust"
+   },
+   {
+    "name": "Seated leg curl",
+    "value": "2×",
+    "image": "seated-leg-curl"
+   },
+   {
+    "name": "Standing calf raise",
+    "value": "2×",
+    "image": "standing-calf-raise"
+   }
+  ]
+ }
+}

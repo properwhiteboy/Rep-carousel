@@ -133,7 +133,7 @@
       "date": "2026-12-30",
       "slug": "january-plan-four-too-many",
       "folder": "output/2026-12-28/wed-january-plan-four-too-many/",
-      "hash": "bb67ee0db65769631652d3c7add9e27f477dab5223c6085e9a8d20602b84c29a",
+      "hash": "eb6fd943140a5eb074bdd585631ede1157bd6bcdd10efd3c10b20bfcaf2c5e19",
       "slides": [
         {
           "n": 1,
@@ -190,20 +190,21 @@
       "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-animated.mp4",
       "animatedSeconds": 22.2,
-      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-voiced.mp4",
-      "voicedSeconds": 28.5,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/reel-final.mp4",
-      "finalSeconds": 25.5,
-      "finalVoiced": true,
+      "finalSeconds": 22.9,
+      "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/cover.jpg",
-      "reelHash": "bb67ee0db65769631652d3c7add9e27f477dab5223c6085e9a8d20602b84c29a"
+      "reelHash": "eb6fd943140a5eb074bdd585631ede1157bd6bcdd10efd3c10b20bfcaf2c5e19",
+      "reelFormat": "swipe",
+      "formatHash": "8340b1ba5e5d9ef33f0f4a43b3d85a2413e543a03fbdcf421029a0278aeab212",
+      "formatWarnings": []
     },
     {
       "day": "THU",
       "date": "2026-12-31",
       "slug": "back-three-rows",
       "folder": "output/2026-12-28/thu-back-three-rows/",
-      "hash": "ddce348ca468140ca1ce1a2982d28a8063fec6102fd3e092901861fdc23fc65c",
+      "hash": "00df5566cb85efd9e6273b90ec48cb99e3ba4578ec9b180aec5a94d24eb44a2b",
       "slides": [
         {
           "n": 1,
@@ -260,20 +261,21 @@
       "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-animated.mp4",
       "animatedSeconds": 22.0,
-      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-voiced.mp4",
-      "voicedSeconds": 26.3,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-final.mp4",
-      "finalSeconds": 23.5,
-      "finalVoiced": true,
+      "finalSeconds": 17.5,
+      "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/cover.jpg",
-      "reelHash": "ddce348ca468140ca1ce1a2982d28a8063fec6102fd3e092901861fdc23fc65c"
+      "reelHash": "00df5566cb85efd9e6273b90ec48cb99e3ba4578ec9b180aec5a94d24eb44a2b",
+      "reelFormat": "pick-one",
+      "formatHash": "a6dc742b919be3444b6b5f3d098c0d883b8feac04f64597fb4e4edab6f7c4488",
+      "formatWarnings": []
     },
     {
       "day": "FRI",
       "date": "2027-01-01",
       "slug": "leg-day-ten-sets",
       "folder": "output/2026-12-28/fri-leg-day-ten-sets/",
-      "hash": "ee289f082de8fb01c89147cfd438e261903c5f6b1d33febbd0ca6db40a561e3b",
+      "hash": "f36679192435395e2c873bb4a1d6d43cf5a733bd0dc91cb67ba0865be0e5d66b",
       "slides": [
         {
           "n": 1,
@@ -316,20 +318,21 @@
       "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-animated.mp4",
       "animatedSeconds": 15.2,
-      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-voiced.mp4",
-      "voicedSeconds": 21.3,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/reel-final.mp4",
-      "finalSeconds": 19.1,
-      "finalVoiced": true,
+      "finalSeconds": 19.4,
+      "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/cover.jpg",
-      "reelHash": "ee289f082de8fb01c89147cfd438e261903c5f6b1d33febbd0ca6db40a561e3b"
+      "reelHash": "f36679192435395e2c873bb4a1d6d43cf5a733bd0dc91cb67ba0865be0e5d66b",
+      "reelFormat": "notifications",
+      "formatHash": "9b9c8d026efc846affe18882a10286317234098464de9ac4a0c93381751dbe8f",
+      "formatWarnings": []
     },
     {
       "day": "SAT",
       "date": "2027-01-02",
       "slug": "chest-four-too-many",
       "folder": "output/2026-12-28/sat-chest-four-too-many/",
-      "hash": "e4e669d9ada708033b7f3e753a0598233cff890c19ceada5ec07dd5b0ee2badf",
+      "hash": "55bc87a4150e832d022e05242ce4a2abc77e6a28f6e1e90ab3b45ca6753045c4",
       "slides": [
         {
           "n": 1,
@@ -386,20 +389,21 @@
       "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-animated.mp4",
       "animatedSeconds": 22.2,
-      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-voiced.mp4",
-      "voicedSeconds": 26.5,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/reel-final.mp4",
-      "finalSeconds": 23.7,
-      "finalVoiced": true,
+      "finalSeconds": 24.4,
+      "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/cover.jpg",
-      "reelHash": "e4e669d9ada708033b7f3e753a0598233cff890c19ceada5ec07dd5b0ee2badf"
+      "reelHash": "55bc87a4150e832d022e05242ce4a2abc77e6a28f6e1e90ab3b45ca6753045c4",
+      "reelFormat": "chat",
+      "formatHash": "1afecc0d12f524edc8973f78da948092fe58dbf46d03f4023ea61581a6f815c3",
+      "formatWarnings": []
     },
     {
       "day": "SUN",
       "date": "2027-01-03",
       "slug": "six-day-plan-audit",
       "folder": "output/2026-12-28/sun-six-day-plan-audit/",
-      "hash": "84c51c4bf60bdb4f1ace8b9a47815f457893c69958d6cb3c3188888d21a04a67",
+      "hash": "699594a859a82372a904b586b6cfa22aa7146ff5992a1a0122ef75cacb54c22d",
       "slides": [
         {
           "n": 1,
@@ -449,13 +453,14 @@
       "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-animated.mp4",
       "animatedSeconds": 18.2,
-      "voicedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-voiced.mp4",
-      "voicedSeconds": 23.8,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/reel-final.mp4",
-      "finalSeconds": 21.3,
-      "finalVoiced": true,
+      "finalSeconds": 17.1,
+      "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/cover.jpg",
-      "reelHash": "84c51c4bf60bdb4f1ace8b9a47815f457893c69958d6cb3c3188888d21a04a67"
+      "reelHash": "699594a859a82372a904b586b6cfa22aa7146ff5992a1a0122ef75cacb54c22d",
+      "reelFormat": "pick-two",
+      "formatHash": "2892d403c8f4ebe1c2e003a45537adadae0b5aead6783420b44fce369d723e4a",
+      "formatWarnings": []
     }
   ],
   "skipped": []

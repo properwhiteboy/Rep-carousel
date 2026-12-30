@@ -1,0 +1,339 @@
+{
+ "frames": 687,
+ "seconds": 22.9,
+ "squeeze": 0,
+ "warnings": [],
+ "cover": 1.54,
+ "loop": 0.55,
+ "voice": [],
+ "sounds": [
+  [
+   "whoosh",
+   1.69,
+   0.4,
+   0.3
+  ],
+  [
+   "thud",
+   1.82,
+   0.7,
+   null
+  ],
+  [
+   "hit",
+   2.34,
+   0.32,
+   null
+  ],
+  [
+   "whoosh",
+   4.08,
+   0.4,
+   0.3
+  ],
+  [
+   "thud",
+   4.21,
+   0.7,
+   null
+  ],
+  [
+   "hit",
+   4.73,
+   0.32,
+   null
+  ],
+  [
+   "whoosh",
+   6.54,
+   0.4,
+   0.3
+  ],
+  [
+   "ding",
+   6.67,
+   0.45,
+   null
+  ],
+  [
+   "hit",
+   7.19,
+   0.32,
+   null
+  ],
+  [
+   "whoosh",
+   8.69,
+   0.4,
+   0.3
+  ],
+  [
+   "thud",
+   8.82,
+   0.7,
+   null
+  ],
+  [
+   "hit",
+   9.34,
+   0.32,
+   null
+  ],
+  [
+   "whoosh",
+   11.08,
+   0.4,
+   0.3
+  ],
+  [
+   "thud",
+   11.21,
+   0.7,
+   null
+  ],
+  [
+   "hit",
+   11.73,
+   0.32,
+   null
+  ],
+  [
+   "tick",
+   13.39,
+   0.6,
+   600
+  ],
+  [
+   "thud",
+   13.71,
+   0.35,
+   null
+  ],
+  [
+   "riser",
+   13.74,
+   0.4,
+   0.45
+  ],
+  [
+   "ding",
+   14.9,
+   0.55,
+   null
+  ],
+  [
+   "whoosh",
+   15.24,
+   0.4,
+   0.3
+  ],
+  [
+   "hit",
+   15.57,
+   0.75,
+   null
+  ],
+  [
+   "ding",
+   15.81,
+   0.4,
+   null
+  ],
+  [
+   "tick",
+   16.26,
+   0.5,
+   1500
+  ],
+  [
+   "pop",
+   15.78,
+   0.35,
+   420
+  ],
+  [
+   "pop",
+   15.88,
+   0.35,
+   550
+  ],
+  [
+   "whoosh",
+   18.06,
+   0.4,
+   null
+  ],
+  [
+   "hit",
+   18.28,
+   0.8,
+   null
+  ],
+  [
+   "pop",
+   18.98,
+   0.4,
+   520
+  ],
+  [
+   "pop",
+   21.16,
+   0.5,
+   900
+  ],
+  [
+   "ding",
+   21.18,
+   0.4,
+   null
+  ]
+ ],
+ "cuts": [
+  1.79,
+  4.18,
+  6.64,
+  8.79,
+  11.18,
+  15.57,
+  18.28
+ ],
+ "reads": [
+  {
+   "what": "hook",
+   "text": "REP is swiping on your January plan",
+   "from": 0,
+   "to": 13.45
+  },
+  {
+   "what": "deleted",
+   "lift": "Bench press",
+   "text": "Your shoulders quit before your chest.",
+   "from": 0,
+   "to": 1.62
+  },
+  {
+   "what": "deleted",
+   "lift": "Back squat",
+   "text": "Balance gives out. Legs still fresh.",
+   "from": 2.39,
+   "to": 4.01
+  },
+  {
+   "what": "kept",
+   "lift": "Incline DB press",
+   "text": "Your chest gives out first. Good.",
+   "from": 4.78,
+   "to": 6.47
+  },
+  {
+   "what": "deleted",
+   "lift": "Deadlift",
+   "text": "Your lower back | quits first.",
+   "from": 7.24,
+   "to": 8.62
+  },
+  {
+   "what": "deleted",
+   "lift": "Barbell row",
+   "text": "Hard to keep your body still.",
+   "from": 9.39,
+   "to": 11.01
+  },
+  {
+   "what": "kept",
+   "lift": "Leg press",
+   "text": "Sit down. Push hard. | Add 5 lb.",
+   "from": 11.78,
+   "to": 13.45
+  },
+  {
+   "what": "line",
+   "text": "Leg press? Nope.",
+   "from": 13.49,
+   "to": 14.5
+  },
+  {
+   "what": "line",
+   "text": "Wait. That stays.",
+   "from": 14.55,
+   "to": 15.51
+  },
+  {
+   "what": "line",
+   "text": "2 matches",
+   "from": 15.81,
+   "to": 18.16
+  },
+  {
+   "what": "line",
+   "text": "4 famous lifts. All deleted.",
+   "from": 16.46,
+   "to": 18.16
+  }
+ ],
+ "end": {
+  "from": 18.26,
+  "to": 22.35,
+  "text": [
+   "Finish 8 weeks. Get my next program free.",
+   "Challenge starts Jan 4. Follow and comment \"IN.\""
+  ]
+ },
+ "spec": {
+  "format": "swipe",
+  "hook": "REP is swiping | on your January plan",
+  "nope": "Leg press? | Nope.",
+  "stays": "Wait. | That stays.",
+  "matches": "2 **matches**",
+  "tagline": "4 famous lifts. All deleted.",
+  "stamps": {
+   "deleted": "DELETED",
+   "kept": "KEPT"
+  },
+  "lifts": [
+   {
+    "name": "Bench press",
+    "reason": "Your shoulders quit before your chest.",
+    "kept": false,
+    "image": "barbell-bench-press"
+   },
+   {
+    "name": "Back squat",
+    "reason": "Balance gives out. Legs still fresh.",
+    "kept": false,
+    "image": "back-squat"
+   },
+   {
+    "name": "Incline DB press",
+    "reason": "Your chest gives out first. Good.",
+    "kept": true,
+    "image": "incline-db-press"
+   },
+   {
+    "name": "Deadlift",
+    "reason": "Your lower back | quits first.",
+    "kept": false,
+    "image": "conventional-deadlift"
+   },
+   {
+    "name": "Barbell row",
+    "reason": "Hard to keep your body still.",
+    "kept": false,
+    "image": "barbell-bent-over-row"
+   },
+   {
+    "name": "Leg press",
+    "reason": "Sit down. Push hard. | Add 5 lb.",
+    "kept": true,
+    "image": "leg-press"
+   }
+  ],
+  "end": {
+   "headline": "Finish 8 weeks. | **Get my next program free.**",
+   "body": "Challenge starts Jan 4. | Follow and comment \"IN.\"",
+   "pill": "Follow + comment \"IN\"",
+   "done": "You're IN ✓",
+   "image": "rep-thumbs-up"
+  }
+ }
+}
