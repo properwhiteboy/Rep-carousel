@@ -191,13 +191,17 @@
       const plats = id.plats.filter(([k]) => sched[k] && sched[k].time);
       if (status === 'rendered' && plats.length) status = 'scheduled';
       if (plats.length && plats.every(([k]) => sched[k].posted)) status = 'posted';
+      // posted without saving a time first: count the posted marks themselves
+      const up = id.plats.filter(([k]) => sched[k] && sched[k].posted);
+      if (!plats.length && up.length) { status = up.length === id.plats.length ? 'posted' : 'part'; }
+      const partOn = status === 'part' ? up[0][1] : '';
       if (pe) status = 'rendering';
       return {
         ...id, slug, src, entry: entry && entry.slug === slug ? entry : null, skipped, sched, pending: pe,
         type: src ? postType(src) : '', cover: src ? coverLine(src) : slug.replace(/-/g, ' '),
         voice: (vb.find((x) => x.day === day && x.slug === slug) || {}).body || '',
         caption,
-        failed: !!skipped || (pe && pe.failed), warnings, status,
+        failed: !!skipped || (pe && pe.failed), warnings, status, partOn,
       };
     };
     const posts = DAYS.flatMap((day) => {
@@ -296,7 +300,7 @@
       if (p.empty) return `<div class="day${isCur && p.day === todayDay() ? ' today' : ''}" style="opacity:.6"><div class="thumb none">—</div><div><div class="dname">${dl}</div><div class="small muted">No post planned. Use /post ${p.day} in Claude Code.</div></div><span></span></div>`;
       const f = postFiles(p);
       const thumb = f.cover ? `<div class="thumb" style="background-image:url('${esc(f.cover)}')"></div>` : '<div class="thumb none">draft</div>';
-      const chips = [`<span class="chip s-${p.status}">${p.status === 'rendering' ? '<span class="spin"></span> ' : ''}${STATUS_LABEL[p.status]}</span>`];
+      const chips = [`<span class="chip s-${p.status}">${p.status === 'rendering' ? '<span class="spin"></span> ' : ''}${p.status === 'part' ? `Posted on ${p.partOn}` : STATUS_LABEL[p.status]}</span>`];
       if (p.type) chips.push(`<span class="chip">${TYPE_LABEL[p.type]}</span>`);
       if (p.n === 2) chips.push('<span class="chip">TikTok only</span>');
       if (p.failed) chips.push('<span class="chip fail">Render failed</span>');

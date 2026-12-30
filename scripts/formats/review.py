@@ -185,8 +185,11 @@ def main(a):
         res[os.path.basename(os.path.normpath(a[1]))] = review(a[1], spec)
     else:
         week, days = a[0], [x.upper() for x in a[1:]]; entries = build.reel_entries(os.path.join(ROOT, 'weeks', week + '.reels.md'))
+        done = set()
         for post in build.old.split_week(open(os.path.join(ROOT, 'weeks', week + '.txt'), encoding='utf-8').read()):
             key = (post['day'], post['slug'])
+            if key[0] in done: continue   # the day's 2nd post is TikTok only: no Reel to review
+            done.add(key[0])
             if key not in entries or (days and key[0] not in days): continue
             folder = os.path.join(ROOT, 'output', week, f'{key[0].lower()}-{key[1]}'); name = f'{week} {key[0]} {key[1]}'
             try:

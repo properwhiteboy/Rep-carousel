@@ -1,6 +1,6 @@
 ---
 name: check
-description: Independent quality gate for one @repexplains week. A separate subagent that didn't write the posts opens the real week files and rendered images, checks all 7 posts against every REP skill plus numbers, endings, contradictions, images and privacy, and reports pass/fail with proof. /week can't say a week is done and /ship can't merge until every check passes.
+description: Independent quality gate for one @repexplains week. A separate subagent that didn't write the posts opens the real week files and rendered images, checks every post against every REP skill plus numbers, endings, contradictions, images and privacy, and reports pass/fail with proof. /week can't say a week is done and /ship can't merge until every check passes.
 argument-hint: <monday> [--after-ship]
 ---
 
@@ -50,22 +50,28 @@ as proof. Every verdict quotes the exact line (`file:line`) or names the image f
   Read their console output and `output/<monday>/manifest.json` (`warnings`, `reelWarnings`, `skipped`, `missing.txt`).
   With `--after-ship`, ALSO check the CI files: `git fetch origin main` and read `origin/main:output/<monday>/manifest.json`.
 
+### Two posts a day (rep-weekly-workflow "Two posts a day")
+Two headers on the same day = a 1st and a 2nd post, in file order. Name them "THU 1st" and "THU 2nd" in the table. The 2nd is TikTok
+only: a missing Reel, voice block, Instagram caption or pinned comment is right, so skip those rows for it and never warn. It must have
+`"tiktokOnly": true` in the manifest, its slides and JPGs, and a `## TikTok` caption. FAIL it if it has a `.reels.md` entry, or if a
+day has more than two posts.
+
 ### STEP 1: every skill, every post
-Read each SKILL.md in full, then check all 7 posts against it:
+Read each SKILL.md in full, then check every post against it:
 - `hook-check`: all 7 checks on every post, with a verdict each (follow its "How to check" on your local render: 1 fps tile
   of `reel-final.mp4`, slide-01 + slide-02 side by side, `cover.jpg`).
 - `rep-hooks`: the cover, the voice `hook:` line and the first line of each caption (Instagram, TikTok).
 - `rep-cover-rules`: the `[cover]` block, `slide-01.png` and `cover.jpg` (crop y 240-1680 and look at it).
 - `rep-slides`: format and structure (Cut standard, Sheet, Audit), the week's format mix, and its self-check list.
-- `rep-motion`: every post dated Dec 30, 2026 or later has a `.reels.md` entry (older posts keep their story Reel, rep-reel-rules), the format fits the post, the mix, the words. The lifts, numbers and ending
+- `rep-motion`: every 1st post dated Dec 30, 2026 or later has a `.reels.md` entry (older posts keep their story Reel, rep-reel-rules), the format fits the post, the mix, the words. The lifts, numbers and ending
   on screen match the slides.
 - `reel-review`: run `python3 scripts/formats/review.py <monday>` and do its section 2 on the frames. Quote each score. Under 90,
   or no Reel = FAIL. Only judge: don't fix anything.
 - `rep-reel-rules`: the voice block (`voice: off` for a post with a `.reels.md` entry), length.
 - `rep-caption-rules`: Instagram, pinned comment and TikTok (125-character line 1, one ask, hashtags, AI tells, capitals).
 - `rep-voice`: tone, beliefs, hedge and banned words, kg, the locked ending.
-- `rep-weekly-workflow`: all files present for all 7 posts (week, voice, captions, every render file), nothing skipped,
-  mix, no Cut repeated within 4 weeks.
+- `rep-weekly-workflow`: all files present for every post (week, voice, captions, every render file; fewer for a 2nd post), nothing skipped,
+  mix (from Jan 4, 2027: 14 posts = 8 Cuts, 4 Sheets, 2 Audits, at most 8 "too many" covers), no Cut repeated within 4 weeks.
 If two skills give different rules for the same thing and the post can't satisfy both, write a CONFLICT row quoting both
 rules (`file:line`). Don't pick one.
 
@@ -73,7 +79,7 @@ rules (`file:line`). Don't pick one.
 1. **Numbers.** The cover's number equals what the slides do: "4 lifts too many" = exactly 4 items deleted (count `[cut]`
    deleted items and DELETED rows); "10 sets" = the workout rows add up to 10; "6-day plan, 2 days out" = 2 days deleted.
    Also the voice lines and captions say the same numbers.
-2. **Ending.** For each post find the real next post (next day; SUN -> next week's MON; also check the previous week's SUN
+2. **Ending.** For each post, 1st and 2nd, find the real next post (the next day's 1st; SUN -> next week's MON; also check the previous week's SUN
    against this MON). The ending must tease it with the right number and muscle (a Sheet or Audit named for what it is), use
    follow as the only ask, have no "tomorrow", day name or date, and be the same words in all places: `[sheet]` `ask:`,
    `[cta]` headline + body (ignore `**` and ` | `), the Reel's last scene, voice `end:` (if the post has voice lines), the ask line of Instagram and TikTok (just above the hashtags). The pinned comment is a this-or-that question (rep-caption-rules).
@@ -83,6 +89,7 @@ rules (`file:line`). Don't pick one.
    for this week and the 3 weeks before. FAIL any lift kept in one post and deleted in another (or vice versa) unless the
    slides say why, and any rule that differs. The Simple Split has no exercise list in this repo; the owner chose to skip the
    split check (Dec 26 2026), so don't ask about it.
+   **Same day:** list the muscles each post of a day trains or deletes lifts for. The same muscle in both = FAIL.
 4. **Images.** Open and look at EVERY `slide-NN.png` and `reel-NN.jpg` of every post (Read tool; a contact sheet is fine
    for a first pass, then open any slide that looks off at full size). FAIL cut-off text, "…", a single word alone on a
    headline line, a dashed placeholder or missing picture, a picture that doesn't show the exercise named next to it, text
@@ -90,7 +97,7 @@ rules (`file:line`). Don't pick one.
 5. **Privacy.** Search the week files, captions, voice lines and slide text for the owner's real name, email, age, job,
    employer, location and account stats (follower, view, like or reach numbers). Any hit = FAIL.
 6. **After /ship (only with `--after-ship`; before that write "pending: after /ship").** From the CI manifest on `main`:
-   every post dated Dec 30, 2026 or later has a `reelFormat`, (older story Reels are exempt from it and from the voice rule here) `finalVoiced` true only where its `.reels.md` entry says `reel-voice: on`, `finalSeconds` <= 25, `warnings` and `reelWarnings` empty, nothing in `skipped`.
+   every 1st post dated Dec 30, 2026 or later has a `reelFormat`, (older story Reels are exempt from it and from the voice rule here) `finalVoiced` true only where its `.reels.md` entry says `reel-voice: on`, `finalSeconds` <= 25, `warnings` and `reelWarnings` empty, nothing in `skipped`.
    Score the Reels CI made too: `git worktree add <scratchpad>/live origin/main` and run `python3 scripts/formats/review.py <monday>`
    in it; all 90+. Remove the worktree after.
    The live site serves the new version: fetch `https://properwhiteboy.github.io/Rep-carousel/output/<monday>/manifest.json`

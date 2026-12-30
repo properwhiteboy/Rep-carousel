@@ -65,4 +65,5 @@ Your 90-second rest is too short. Set two proves it.
 Next: I delete 4 of your triceps lifts. Follow before your next arm day.
 #gymtok #legday #gymtips
 ```
+A day's 2nd post is TikTok only: its block has just the `## TikTok` section (same day, its own slug, right after the 1st's block).
 CI copies each post's block into `output/<week>/<day>-<slug>/caption.md` for REP Master.

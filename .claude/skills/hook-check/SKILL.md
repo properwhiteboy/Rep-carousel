@@ -1,7 +1,7 @@
 ---
 name: hook-check
 description: Check one @repexplains post's hook, Reel, carousel and call to action against the owner's 7 checks (direct language, third-grade words, names/numbers/emotion, best line in the first 10 seconds, payoff not given away too early, carousel structure, 10/10 call to action) and report a verdict per check. Use when the owner asks if a hook or video "meets the standards" or to check a hook before shipping.
-argument-hint: <day MON-SUN> [monday]
+argument-hint: <day MON-SUN> [2] [monday]
 ---
 
 # /hook-check $ARGUMENTS
@@ -26,7 +26,8 @@ Load rep-voice, rep-hooks and rep-cover-rules first. This is a check: change not
 "Make no mistakes": judge what the viewer actually sees and hears, not what the week file intends.
 
 ## How to check
-1. Resolve the week and day (rep-weekly-workflow). Read the post's block in `weeks/<monday>.txt`, its voice block
+1. Resolve the week and post (`THU 2` = the 2nd post, TikTok only: judge its slides instead of a Reel, swiping at about 2 s a slide,
+   and only its TikTok caption; rep-weekly-workflow). Read the post's block in `weeks/<monday>.txt`, its voice block
    and its caption.
 2. Render that post locally: `REP_FORCE=1 REP_ONLY=<DAY> node scripts/render-week.js <monday>` then
    `REP_FORCE=1 REP_ONLY=<DAY> REP_FAKE_TTS=1 python3 scripts/animated-reel.py <monday>`. A post in `weeks/<monday>.reels.md` then needs

@@ -77,8 +77,9 @@ Every post, every format (Cut, Sheet, Audit), ends with one ask, follow, and tha
 - The ending makes a promise, so the slides earn it: every post has one specific "why" (which exercises to
   delete, building a workout, form and feeling the muscle, when to add weight) that REP already stands behind. Prove it with the
   reason only: no credentials, job or anything that identifies the owner.
+- Two posts on one day: both tease the next day's 1st post, never each other (owner, Dec 30 2026; rep-weekly-workflow).
 - Sunday's ending teases next Monday's post. If the next post isn't picked yet, don't ship the ending: pick it first.
-- Moving or changing a post means rewriting its own ending and the ending of the post before it.
+- Moving or changing a post means rewriting its own ending and the endings of the day before.
 - Never a save, comment, share or SPLIT ask, and no line pointing at a pinned sheet.
 - The same words everywhere: `[sheet]` `ask:`, `[cta]` headline + body (the Reel's ending comes from it), the voice `end:` if there is one, and the ask line of the
   Instagram and TikTok captions (just above the hashtags). The pinned comment is a this-or-that question instead

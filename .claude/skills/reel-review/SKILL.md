@@ -6,6 +6,7 @@ argument-hint: <monday> [WED THU ...]
 
 # reel-review $ARGUMENTS
 
+Only a day's 1st post has a Reel. A 2nd post is TikTok only: `review.py` skips it, and that's no fail.
 Judge the video, never the code. A Reel under 90 is not finished, and `/ship` can't merge it.
 
 ## 1. Measure

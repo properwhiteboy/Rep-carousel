@@ -92,6 +92,7 @@ main { max-width: 640px; margin: 0 auto; padding: 12px 14px; }
 .chip.s-rendering { background: #FCE6D2; color: var(--warn); }
 .chip.s-rendered { background: var(--charcoal); color: #fff; }
 .chip.s-scheduled { background: var(--orange-2); color: var(--black); }
+.chip.s-part { background: #FCE6D2; color: var(--warn); }
 .chip.s-posted { background: var(--orange); color: #fff; }
 .chip.warn { background: #FBE3CF; color: var(--warn); }
 .chip.fail { background: #F6D2C9; color: #8C2A14; }
