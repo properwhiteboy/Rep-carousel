@@ -23,9 +23,10 @@ exercises" got ~10x the views of a cover with a character's name in it).
 
 ## Proven hook: use it first (owner, Dec 29 2026)
 "Your [muscle / day / plan] has [N] [exercises / rows / sets / days] too many." is the hook known to work for REP. Use it on
-every cover where it fits, in all three formats: Cuts ("Your back day has 3 rows too many."), Sheets ("Your leg day has
+at most 4 covers a week, the ones where it fits best, and vary the formulas on the other 3 (owner, Dec 30 2026; starts with the
+week of Jan 4, 2027). It works in all three formats: Cuts ("Your back day has 3 rows too many."), Sheets ("Your leg day has
 15 sets too many." + "Copy these 10.") and Audits ("Your 6-day plan has 2 days too many."). Say "too many", not "extra".
-[N] is exactly what the post removes. Reach for another formula only when this one can't be true for the post, and say why.
+[N] is exactly what the post removes. Never use it when it can't be true for the post.
 
 ## Other formulas (pick one, name it when presenting options)
 - Too many (default for a Cut): "Your [muscle] day has [N] exercises too many" / "Your [muscle] day only needs 2 exercises".
