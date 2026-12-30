@@ -13,9 +13,13 @@ rep-weekly-workflow first and follow them.
 "Full auto" has the limits). The owner only watches, approves and posts. With `ask me` in the arguments, ask the takes as
 tappable questions instead, 2-4 per post.
 
+0. Start from the newest copy: `git fetch`, then look for unmerged branches that touch `weeks/` or `.claude/skills/`
+   (`git diff --stat origin/main...<branch>`) and use the owner's newer posts and rules, not the older ones on main.
+   When you show Reels, say which week and dates they are for. REP Master opens on the current week.
 1. Resolve the week: `$ARGUMENTS` must be a Monday (YYYY-MM-DD); if empty, use the coming Monday. If
    `weeks/<monday>.txt` exists, never replace a post in it: fill only the missing days. All 7 there = say so and stop.
-2. Read the last 4 weeks' files, `weeks/<monday>.plan.md` (picks already promised) (topics to avoid repeating), `ls library/` (images you may use) and any
+2. Read the last 4 weeks' files, `weeks/<monday>.plan.md` (picks already promised: build exactly those; if a source like the Simple Split is missing, get it from the
+   private `repsplit` repo, never swap in something close), `ls library/` (images you may use) and any
    analytics summary the owner pastes or REP Master shows (what worked).
 3. Pick for each day MON-SUN: topic, post type (Cut / Sheet / Audit, see rep-slides), Reel format (rep-motion section 1) and
    cover. Pick them together: the Reel format decides how many lifts go and stay (pick-one keeps exactly 1, pick-two deletes

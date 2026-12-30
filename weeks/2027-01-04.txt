@@ -1,14 +1,14 @@
 === MON | challenge-day-one ===
 [cover]
-title: Your 12-set upper day.
-accent: Run it 8 weeks.
+title: Your upper day has 16 sets too many.
+accent: Copy these 14.
 sub: (day 1 of the challenge)
 fit: hero
 image: rep-one-finger-barbell
 ---
 [sheet]
 label: The rules
-headline: 28 sets aren't hard. **12 are.**
+headline: 30 sets aren't hard. **14 are.**
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
 - Run it: 2x a week
@@ -16,14 +16,15 @@ headline: 28 sets aren't hard. **12 are.**
 - New program in week 3: DELETED
 ---
 [sheet]
-label: The workout
-headline: The whole **upper day**
+label: The Simple Split, day 1
+headline: Upper A. **14 sets.**
 - Incline DB press: 2 x 6-10
 - Chest-supported row: 2 x 6-10
 - Lat pulldown: 2 x 6-10
-- Lateral raise: 2 x 6-10
-- Preacher curl: 2 x 6-10
-- Overhead extension: 2 x 6-10
+- Machine shoulder press: 2 x 6-10
+- Cable lateral raise: 2 x 6-10
+- Incline DB curl: 2 x 6-10
+- Overhead cable extension: 2 x 6-10
 ask: Next: I delete **4 of your glute lifts.** Follow before your next leg day.
 ---
 [cta]
@@ -35,7 +36,7 @@ image: rep-thumbs-up
 
 === TUE | glutes-four-too-many ===
 [cover]
-title: Your glute day has 4 extra lifts.
+title: Your glute day has 4 lifts too many.
 accent: Squats go first.
 sub: (deadlifts go second)
 fit: hero
@@ -82,8 +83,8 @@ image: rep-clipboard
 
 === WED | calves-three-too-many ===
 [cover]
-title: Your calf workout has 3 extra lifts.
-accent: Seated raises first.
+title: Your calf workout has 3 exercises too many.
+accent: Seated raises go first.
 sub: (only 1 stays)
 fit: hero
 image: rep-calf-point
@@ -127,7 +128,7 @@ image: rep-stop-hand
 
 === THU | abs-crunches-out ===
 [cover]
-title: Your ab day has 3 extra lifts.
+title: Your ab day has 3 lifts too many.
 accent: Crunches go first.
 sub: (100 a day won't save them)
 fit: hero
@@ -206,7 +207,7 @@ image: rep-one-finger
 
 === SAT | curls-four-too-many ===
 [cover]
-title: Your arm day has 4 extra curls.
+title: Your arm day has 4 curls too many.
 accent: Spider curls first.
 sub: (only 2 stay)
 fit: hero
@@ -253,8 +254,8 @@ image: rep-thumbs-up
 
 === SUN | pull-day-audit ===
 [cover]
-title: Your 7-lift pull day?
-accent: Shrugs are out.
+title: Your pull day has 2 lifts too many.
+accent: Shrugs go first.
 sub: (only 5 lifts survive)
 fit: hero
 image: rep-audit-barbell

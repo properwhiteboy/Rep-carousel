@@ -52,7 +52,7 @@ Optional in any entry:
     end-image: rep-thumbs-up                        default = the [cta] image
     order: Bench press, Back squat, ...             all lifts in this order
     options: Dumbbell row, Inverted row, ...        only these lifts
-    pictures: leg-press, crunch, ...                pictures for [sheet] rows, in order
+    pictures: leg-press, crunch, ...                pictures for [sheet] rows, in order; "none" = a list without pictures (notifications only)
     - Deadlift: Your lower back | quits first.      a shorter reason for a lift in the post
 
 Writes the post's reel-final.mp4 and cover.jpg plus reel-plan.json (what reel-review checks), and the same manifest fields as the
@@ -215,7 +215,7 @@ def shape_notifications(spec, k, entry, slides):
     if int(m.group(3)) != sum(r[1] for r in rows): raise Problem(f'count says {m.group(3)}, but the sheet adds up to {sum(r[1] for r in rows)} sets.')
     if not 6 <= len(entry['open']) <= 12: raise Problem('a notifications Reel needs 6 to 12 "> Quads: ..." messages.')
     spec.update(count={'before': m.group(1), 'many': int(m.group(2)), 'few': int(m.group(3)), 'after': m.group(4).strip()}, messages=entry['open'], avatar={'image': AVATAR}, lifts=[],
-                rows=[{'name': n, 'value': v + '×', 'image': pics[i] if i < len(pics) else slug(n)} for i, (n, _, v) in enumerate(rows)])
+                rows=[{'name': n, 'value': v + '×', **({} if pics == ['none'] else {'image': pics[i] if i < len(pics) else slug(n)})} for i, (n, _, v) in enumerate(rows)])
 
 def shape_chat(spec, k, entry, slides):
     d = both(spec['lifts'], 3, 8, 'chat'); spec['lifts'].sort(key=lambda l: l['kept'])

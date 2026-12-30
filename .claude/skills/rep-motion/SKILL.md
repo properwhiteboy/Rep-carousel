@@ -36,6 +36,8 @@ Look at what the post does, not at what's easy.
 9. The word "Cut" is never on screen or in the caption. Lifts are DELETED or KEPT.
 
 ## 3. Words
+- The Reel is about its post: the hook names the same thing as the cover (same muscle, day or plan, same number), and lifts, reasons,
+  sets and the ending are the post's. When a post changes, change its `.reels.md` entry in the same commit and film it again.
 - Hook: 8 words or fewer (the owner's own run 4 to 8), a number or REP doing something. REP's name is fine here, never on a cover. "4 rows. **1** stays." "REP is swiping | on your workout".
 - Reasons: 7 words or fewer, 5th-grade words, about the body or the weight. "Your lower back quits first."
   Shorter than the slide's reason? Add `- Lift: reason` to the entry. The meaning stays the same.
