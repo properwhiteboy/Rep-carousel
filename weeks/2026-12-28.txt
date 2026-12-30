@@ -266,7 +266,7 @@ headline: Same job **twice**
 image: straight-arm-pulldown
 ---
 [explainer]
-headline: Hate a lift? You'll skip it. | **Pick one you like.**
+headline: Hate a lift? | **Pick one you like.**
 corner: center
 image: rep-checking-watch
 ---
@@ -345,14 +345,14 @@ image: rep-tapes-off-leg-curl
 [cut]
 verdict: deleted
 headline: Popular lifts. | **Both deleted.**
-- Lying leg curl: Hips straight. Less hamstring stretch.
+- Lying leg curl: Hips straight. Less stretch.
 - Good morning: Your lower back quits first
 image: lying-leg-curl, good-morning
 ---
 [cut]
 verdict: kept
-headline: These 2 **do the work**
-- Seated leg curl: Hips bent. More hamstring stretch.
+headline: Only these 2 **stay**
+- Seated leg curl: Hips bent. Bigger stretch.
 - Romanian deadlift: Stops at your shins. Hamstrings do the work.
 image: seated-leg-curl, romanian-deadlift
 ---
@@ -423,13 +423,16 @@ sub: (week 3 is where it dies)
 fit: hero
 image: rep-program-pile
 ---
-[explainer]
-headline: New lifts take weeks to learn. | **Then you swap them.**
-corner: center
-image: rep-stop-hand
+[sheet]
+label: Why it dies at week 3
+headline: New lifts **reset you**
+- New lift: Weeks to learn
+- New program: Learn it all again
+- Same lifts: Real progress
+- New program at week 3: DELETED
 ---
 [explainer]
-headline: Write down every weight. | **See if you're really going up.**
+headline: Log it. | **Are you really going up?**
 corner: center
 image: rep-add-plate
 ---
@@ -440,7 +443,7 @@ headline: One program. **8 weeks.**
 - Every set: Write it down
 - Every week: Beat 1 number
 - Hit 10 on both sets: Add weight
-- New program at week 3: DELETED
+- After 8 weeks: Change what stalled
 ask: Next: your whole upper day **on one slide.** Follow before your next upper day.
 ---
 [cta]
