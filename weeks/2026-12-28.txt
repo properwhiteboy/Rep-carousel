@@ -207,7 +207,7 @@ image: rep-two-fingers-box
 
 === SAT | chest-four-too-many ===
 [cover]
-title: Your chest day has 4 extra lifts.
+title: Your chest day has 4 lifts too many.
 accent: Push-ups go first.
 sub: (one is everyone's favorite)
 fit: hero
@@ -262,7 +262,7 @@ image: rep-audit-barbell
 ---
 [sheet]
 label: Workout audit #3: a classic
-headline: The bro split, **rebuilt.**
+headline: The bro split **got rebuilt.**
 - Upper A: KEPT
 - Lower A: KEPT
 - Upper B: KEPT

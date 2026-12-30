@@ -8,7 +8,8 @@ description: Rules for the [cover] slide and the Reel cover image (cover.jpg) of
 ## The [cover] slide
 - `title:` + `accent:`. The orange accent finishes the title's sentence (`title: Your 90-second rest is` / `accent: too short`)
   or is a second short sentence (`title: Your 24-set shoulder day?` / `accent: Overhead press is out.`; owner, Dec 27 2026).
-- The hook rules apply (rep-hooks): about the viewer, no hedge words, no "ranked", about 8 words total.
+- The hook rules apply (rep-hooks): about the viewer, no hedge words, no "ranked", about 8 words total
+  (up to 12 with the accent for the proven "too many" hook; owner, Dec 30 2026).
 - Always `fit: hero` (since Dec 17, 2026): REP fills at least half the slide with the orange glow, the title sits above him, and
   the Reel shows all of it moving from the first frame. Keep title + accent to 3 lines in total.
 - Pick a polarizing image: REP doing something to the lift the cover deletes (tosses the barbell, drops the rope in the trash,

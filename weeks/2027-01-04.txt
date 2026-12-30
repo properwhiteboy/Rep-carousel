@@ -1,7 +1,7 @@
 === MON | challenge-day-one ===
 [cover]
-title: Your upper day has 16 sets too many.
-accent: Copy these 14.
+title: Copy this upper day.
+accent: 14 sets. That's it.
 sub: (day 1 of the challenge)
 fit: hero
 image: rep-one-finger-barbell
@@ -254,8 +254,8 @@ image: rep-thumbs-up
 
 === SUN | pull-day-audit ===
 [cover]
-title: Your pull day has 2 lifts too many.
-accent: Shrugs go first.
+title: Your 7-lift pull day?
+accent: Shrugs are out.
 sub: (only 5 lifts survive)
 fit: hero
 image: rep-audit-barbell
