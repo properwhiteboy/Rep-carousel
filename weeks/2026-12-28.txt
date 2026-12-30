@@ -177,7 +177,7 @@ title: You're training push day with
 accent: the wrong exercises.
 sub: (dips didn't make it)
 fit: hero
-image: push-day-cover
+image: rep-shoves-dip-bars
 ---
 [cut]
 verdict: deleted
@@ -249,7 +249,7 @@ title: You're building your workout with
 accent: the wrong exercises.
 sub: (4 questions find them)
 fit: hero
-image: rep-clipboard
+image: rep-crosses-out-list
 ---
 [cut]
 verdict: deleted
@@ -339,7 +339,7 @@ title: Your hamstring day has 2 exercises too many.
 accent: Lying curls go first.
 sub: (only 2 survive)
 fit: hero
-image: rep-rest-timer
+image: rep-tapes-off-leg-curl
 ---
 [cut]
 verdict: deleted
@@ -420,7 +420,7 @@ title: Your program isn't broken.
 accent: You keep quitting it.
 sub: (week 3 is where it dies)
 fit: hero
-image: rep-sleeping
+image: rep-program-pile
 ---
 [explainer]
 headline: New lifts take weeks to learn. | **Then you swap them.**
