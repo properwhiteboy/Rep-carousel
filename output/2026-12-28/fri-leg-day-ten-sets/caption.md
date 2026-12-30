@@ -14,7 +14,7 @@ Finish 8 weeks. Get my next program free. Challenge starts Jan 4. Follow and com
 Squats or hip thrusts for bigger glutes? 👇
 
 ## TikTok
-Your leg day needs 10 sets. Not 25. One famous lift didn't make it.
+Your leg day has 15 sets too many. Copy these 10. One famous lift didn't make it.
 5 lifts, 2 hard sets each.
 Finish 8 weeks. Get my next program free. Challenge starts Jan 4. Follow and comment "IN."
 #gymtok #legday #legworkout #workoutplan #gymtips

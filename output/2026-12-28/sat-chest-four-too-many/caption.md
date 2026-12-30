@@ -14,7 +14,7 @@ Next: I audit a 6-day January plan. Follow before your next workout.
 Push-ups or cable flys for a bigger chest? 👇
 
 ## TikTok
-Your chest day has 4 extra lifts. Push-ups go first 💀
+Your chest day has 4 lifts too many. Push-ups go first 💀
 Incline dumbbell press and cable fly stay.
 Next: I audit a 6-day January plan. Follow before your next workout.
 #gymtok #chestday #chestworkout #pushups #gymtips
