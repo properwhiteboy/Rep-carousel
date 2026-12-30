@@ -80,7 +80,7 @@ image: rep-checking-watch
 
 === WED | january-plan-four-too-many ===
 [cover]
-title: Your January plan has 4 extra lifts.
+title: Your January plan has 4 lifts too many.
 accent: Bench goes first.
 sub: (all 4 are famous)
 fit: hero
@@ -127,7 +127,7 @@ image: rep-one-finger
 
 === THU | back-three-rows ===
 [cover]
-title: Your back day has 3 extra rows.
+title: Your back day has 3 rows too many.
 accent: Dumbbell rows first.
 sub: (you'll miss one)
 fit: hero
@@ -173,8 +173,8 @@ image: rep-side-pose
 
 === FRI | leg-day-ten-sets ===
 [cover]
-title: Your leg day needs 10 sets.
-accent: Not 25.
+title: Your leg day has 15 sets too many.
+accent: Copy these 10.
 sub: (one famous lift is gone)
 fit: hero
 image: rep-walks-past-squat-rack
@@ -254,34 +254,36 @@ image: rep-thumbs-up
 
 === SUN | six-day-plan-audit ===
 [cover]
-title: Your 6-day January plan?
-accent: Arm day is out.
+title: Your 6-day plan has 2 days too many.
+accent: Arm day goes first.
 sub: (only 4 days survive)
 fit: hero
 image: rep-audit-barbell
 ---
 [sheet]
 label: Workout audit #3: a classic
-headline: The 6-day **bro split**
-- Chest day: KEPT
-- Back day: KEPT
-- Leg day: KEPT
-- Shoulder day: KEPT
+headline: The bro split, **rebuilt.**
+- Upper A: KEPT
+- Lower A: KEPT
+- Upper B: KEPT
+- Lower B: KEPT
 - Arm day: DELETED
 - Abs day: DELETED
 ---
 [explainer]
-headline: Chest and back day **already worked arms.**
+headline: Your arms get hit **on upper days.**
 corner: center
 image: rep-holding-paper
 ---
 [sheet]
 label: What's left
-headline: 4 days. **Same muscles, twice.**
-- Days 1 and 4: Chest, back, delts
-- Days 2 and 5: Legs
+headline: 4 days. **The Simple Split.**
+- Day 1: Upper A
+- Day 2: Lower A
 - Day 3: Rest
-- Arms and abs: Inside those days
+- Day 4: Upper B
+- Day 5: Lower B
+- Days 6 and 7: Rest
 ask: Next: day 1 of the challenge. **Finish 8 weeks, get a free program.** Follow and comment "IN."
 ---
 [cta]

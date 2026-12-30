@@ -22,7 +22,13 @@ exercises" got ~10x the views of a cover with a character's name in it).
 - Name the muscle, exercise or workout in the first 4 words. No tier letters on a cover.
 - The Reel's first frame must be readable and moving: use `fit: hero` on the cover (rep-cover-rules).
 
-## Formulas that fit REP (pick one, name it when presenting options)
+## Proven hook: use it first (owner, Dec 29 2026)
+"Your [muscle / day / plan] has [N] [exercises / rows / sets / days] too many." is the hook known to work for REP. Use it on
+every cover where it fits, in all three formats: Cuts ("Your back day has 3 rows too many."), Sheets ("Your leg day has
+15 sets too many." + "Copy these 10.") and Audits ("Your 6-day plan has 2 days too many."). Say "too many", not "extra".
+[N] is exactly what the post removes. Reach for another formula only when this one can't be true for the post, and say why.
+
+## Other formulas (pick one, name it when presenting options)
 - Too many (default for a Cut): "Your [muscle] day has [N] exercises too many" / "Your [muscle] day only needs 2 exercises".
 - Swap: "Hate [exercise]? Do this instead."
 - Copy this (default for a Sheet): "Copy this [upper] day. 12 sets. That's it."
