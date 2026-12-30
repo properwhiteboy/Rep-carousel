@@ -14,7 +14,7 @@ Next: your whole leg day on one slide. Follow before your next leg day.
 Dumbbell rows or chest-supported rows for a bigger back? 👇
 
 ## TikTok
-Your back day has 3 extra rows. Dumbbell rows go first 💀
+Your back day has 3 rows too many. Dumbbell rows go first 💀
 Chest-supported row and lat pulldown stay.
 Next: your whole leg day on one slide. Follow before your next leg day.
 #gymtok #backday #backworkout #rows #gymtips
