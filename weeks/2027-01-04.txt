@@ -173,7 +173,7 @@ image: rep-side-pose
 
 === FRI | thirty-minute-workout ===
 [cover]
-title: Your 30-minute workout?
+title: Your 30-minute full-body workout?
 accent: Do these 8 sets.
 sub: (the other 16 were filler)
 fit: hero
@@ -242,10 +242,10 @@ headline: 4 sets. **Biceps done.**
 - Rest: 2-3 min
 - Every week: 2 times
 - Hit 10 on both sets: Add weight
-ask: Next: I audit **a 6-lift pull day.** Follow before your next pull day.
+ask: Next: I audit **a 7-lift pull day.** Follow before your next pull day.
 ---
 [cta]
-headline: Next: I audit | **a 6-lift pull day.**
+headline: Next: I audit | **a 7-lift pull day.**
 body: Follow before your next pull day.
 action: Follow
 fit: hero
@@ -253,19 +253,20 @@ image: rep-thumbs-up
 
 === SUN | pull-day-audit ===
 [cover]
-title: Your 6-lift pull day?
+title: Your 7-lift pull day?
 accent: Shrugs are out.
-sub: (only 4 lifts survive)
+sub: (only 5 lifts survive)
 fit: hero
 image: rep-audit-barbell
 ---
 [sheet]
 label: Workout audit #4: a classic
-headline: The 6-lift **pull day**
+headline: The 7-lift **pull day**
 - Lat pulldown: KEPT
 - Chest-supported row: KEPT
 - Reverse pec deck: KEPT
 - Preacher curl: KEPT
+- Bayesian curl: KEPT
 - Dumbbell shrug: DELETED
 - Straight-arm pulldown: DELETED
 ---
@@ -276,11 +277,12 @@ image: rep-holding-paper
 ---
 [sheet]
 label: What's left
-headline: 4 lifts. **8 sets.**
+headline: 5 lifts. **10 sets.**
 - Lat pulldown: 2 x 6-10
 - Chest-supported row: 2 x 6-10
 - Reverse pec deck: 2 x 6-10
 - Preacher curl: 2 x 6-10
+- Bayesian curl: 2 x 6-10
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
 ask: Next: I delete **3 of your push day lifts.** Follow before your next push day.

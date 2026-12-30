@@ -6,7 +6,7 @@ function build(s,c){const X=s.lifts,dead=X.filter(l=>!l.kept),kept=X.filter(l=>l
  s.open.forEach((x,i)=>{snd.push(['pop',m[i],.5,x.me?620:420]);reads.push({what:'message',text:x.text,from:Math.max(0,m[i]+.12),to:Z0+.1})});
  [[m[2]-.35,m[2]-.05,s.open[2].text],[m[4]-.55,m[4]-.08,s.open[4].text],[C0+.25,C0+.62,s.close[0].text]].forEach(([a,b,w])=>{const q=Math.min(7,w.length);for(let i=0;i<q;i++)snd.push(['key',a+(b-a)*i/q,.16])});
  snd.push(['whoosh',Z0-.02,.4],['hit',G0+.1,.5]);cuts.push(G0+.1);X.forEach((_,i)=>snd.push(['pop',G0+.16+i*.07,.26,300+50*i]));snd.push(['whoosh',D0-.32,.4]);
- dead.forEach((l,i)=>{const a=D0+i*DD;h.push([a+.52,.06,Math.max(.1,need(l.reason,l.name,c)-.4)]);reads.push({what:'deleted',lift:l.name,text:l.reason,from:a+.15,to:a+DD-.17});if(i)snd.push(['whoosh',H(i)-.45,.24,.26]);snd.push(['slice',H(i)-.07,.8],['hit',H(i),.95]);cuts.push(H(i))});
+ dead.forEach((l,i)=>{const a=D0+i*DD;h.push([a+.52,.06,Math.max(.1,need(l.reason,l.name,c)-.4)]);reads.push({what:'deleted',lift:l.name,text:l.reason,from:a+.15,to:a+DD-.17});if(i)snd.push(['whoosh',H(i)-.45,.4,.26],['pop',H(i)-.27,.4,380]);snd.push(['slice',H(i)-.07,.8],['hit',H(i),.95]);cuts.push(H(i))});
  snd.push(['hit',K0+.1,.6],...kept.map((_,i)=>['ding',K0+.64+i*.2,.36]),['whoosh',R0-.25,.4],['hit',R0+.02,.5]);cuts.push(K0+.1,R0+.02);
  for(let i=0;i<s.sets;i++)snd.push(['pop',R0+.1+i*.68/s.sets,.4,420+440*i/s.sets]);snd.push(['hit',R0+1,.6],['ding',R0+1.03,.5],['whoosh',C0-.05,.4],['hit',C0+.05,.4],['pop',C0+.72,.5,620],['pop',C0+1.5,.5,420],['whoosh',E-.35,.35]);cuts.push(C0+.05);
  h.push([Z0-.12,.08,.25],[K0+1.2,.15,.3*kept.length],[C0+1.72,.08,.55],[R0+.82,.06,.25],[R0+1.42,.06,.45]);h.sort((a,b)=>a[0]-b[0]);

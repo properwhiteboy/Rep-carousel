@@ -13,7 +13,9 @@ description: Rules for the [cover] slide and the Reel cover image (cover.jpg) of
   the Reel shows all of it moving from the first frame. Keep title + accent to 3 lines in total.
 - Pick a polarizing image: REP doing something to the lift the cover deletes (tosses the barbell, drops the rope in the trash,
   tapes off the bench, kicks the dumbbell away), with a smug or unimpressed face (owner, Dec 27 2026: "more polarizing on the
-  cover like last week"). A new pose per post; never reuse a cover image within 4 weeks. Audits keep REP's stamp pose
+  cover like last week"). A new pose per post; never reuse a cover image within 4 weeks. No unused one left in
+  `library/`: use an unused pose where REP looks bored, smug or unimpressed, never one doing the deleted lift, and list the missing pose
+  for the owner. Audits keep REP's stamp pose
   (`rep-audit-barbell`; owner, Dec 27 2026).
 - `sub:` is a small tease in parentheses that adds a reason to keep swiping: `(set two is the proof)`,
   `(planks aren't even close)`. Never the hook itself.
