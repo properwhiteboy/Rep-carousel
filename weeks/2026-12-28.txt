@@ -335,7 +335,7 @@ image: rep-thumbs-up
 
 === SAT | hamstrings-two-too-many ===
 [cover]
-title: Your hamstring workout has 2 lifts too many.
+title: Your hamstring day has 2 exercises too many.
 accent: Lying curls go first.
 sub: (only 2 survive)
 fit: hero
