@@ -57,7 +57,7 @@ Read each SKILL.md in full, then check all 7 posts against it:
 - `rep-hooks`: the cover, the voice `hook:` line and the first line of each caption (Instagram, TikTok).
 - `rep-cover-rules`: the `[cover]` block, `slide-01.png` and `cover.jpg` (crop y 240-1680 and look at it).
 - `rep-slides`: format and structure (Cut standard, Sheet, Audit), the week's format mix, and its self-check list.
-- `rep-motion`: every post has a `.reels.md` entry, the format fits the post, the mix, the words. The lifts, numbers and ending
+- `rep-motion`: every post dated Dec 30, 2026 or later has a `.reels.md` entry (older posts keep their story Reel, rep-reel-rules), the format fits the post, the mix, the words. The lifts, numbers and ending
   on screen match the slides.
 - `reel-review`: run `python3 scripts/formats/review.py <monday>` and do its section 2 on the frames. Quote each score. Under 90,
   or no Reel = FAIL. Only judge: don't fix anything.
@@ -90,7 +90,7 @@ rules (`file:line`). Don't pick one.
 5. **Privacy.** Search the week files, captions, voice lines and slide text for the owner's real name, email, age, job,
    employer, location and account stats (follower, view, like or reach numbers). Any hit = FAIL.
 6. **After /ship (only with `--after-ship`; before that write "pending: after /ship").** From the CI manifest on `main`:
-   every post has a `reelFormat`, `finalVoiced` true only where its `.reels.md` entry says `reel-voice: on`, `finalSeconds` <= 25, `warnings` and `reelWarnings` empty, nothing in `skipped`.
+   every post dated Dec 30, 2026 or later has a `reelFormat`, (older story Reels are exempt from it and from the voice rule here) `finalVoiced` true only where its `.reels.md` entry says `reel-voice: on`, `finalSeconds` <= 25, `warnings` and `reelWarnings` empty, nothing in `skipped`.
    Score the Reels CI made too: `git worktree add <scratchpad>/live origin/main` and run `python3 scripts/formats/review.py <monday>`
    in it; all 90+. Remove the worktree after.
    The live site serves the new version: fetch `https://properwhiteboy.github.io/Rep-carousel/output/<monday>/manifest.json`

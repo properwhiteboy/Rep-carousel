@@ -11,7 +11,7 @@ label: The rules
 headline: 30 sets aren't hard. **14 are.**
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
-- Run it: 2x a week
+- Train each muscle: 2x a week
 - Hit 10 on both sets: Add weight
 - New program in week 3: DELETED
 ---
@@ -91,7 +91,7 @@ image: rep-calf-point
 ---
 [cut]
 verdict: deleted
-headline: Sitting skips the | **calf you can see**
+headline: Popular. **Still deleted.**
 - Seated calf raise: Bent knees turn the big calf off
 - Floor calf raise: No stretch at all
 image: seated-calf-raise, floor-calf-raise
@@ -176,7 +176,7 @@ image: rep-side-pose
 [cover]
 title: Your 30-minute full-body workout?
 accent: Do these 8 sets.
-sub: (the other 16 were filler)
+sub: (your 90-minute one was filler)
 fit: hero
 image: rep-rest-timer
 ---
@@ -222,10 +222,10 @@ image: spider-curl, reverse-curl
 ---
 [cut]
 verdict: deleted
-headline: Good lifts. **Not needed.**
+headline: Popular curls. **Not needed.**
 - Cable curl: Bayesian does it with more stretch
-- Incline curl: Same job twice
-image: cable-curl, incline-db-curl
+- Barbell curl: Your back swings the weight up
+image: cable-curl, barbell-curl
 ---
 [cut]
 verdict: kept
