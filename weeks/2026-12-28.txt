@@ -186,9 +186,10 @@ headline: Gym classics. **Deleted.**
 - Overhead press: Your balance quits first
 image: dips, overhead-press
 ---
-[explainer]
-headline: Use the machine for both. | **Now you can add 5 lb.**
-corner: center
+[cut]
+verdict: kept
+headline: Machines **stay**
+- Machine dips: Same push. Now you can add 5 lb.
 image: seated-dip-machine
 ---
 [sheet]
@@ -270,7 +271,7 @@ corner: center
 image: rep-checking-watch
 ---
 [sheet]
-label: Screenshot this
+label: The checklist
 headline: Check **every lift**
 - Can't add weight?: DELETED
 - Something else quits first?: DELETED
@@ -352,7 +353,7 @@ image: lying-leg-curl, good-morning
 verdict: kept
 headline: These 2 **do the work**
 - Seated leg curl: Hips bent. More hamstring stretch.
-- Romanian deadlift: Big stretch. Easy to add weight.
+- Romanian deadlift: Stops at your shins. Hamstrings do the work.
 image: seated-leg-curl, romanian-deadlift
 ---
 [sheet]
@@ -430,7 +431,7 @@ image: rep-stop-hand
 [explainer]
 headline: Write down every weight. | **See if you're really going up.**
 corner: center
-image: rep-holding-paper
+image: rep-add-plate
 ---
 [sheet]
 label: Run this
@@ -440,11 +441,11 @@ headline: One program. **8 weeks.**
 - Every week: Beat 1 number
 - Hit 10 on both sets: Add weight
 - New program at week 3: DELETED
-ask: Next: your whole upper day **in 14 sets, on one slide.** Follow before your next upper day.
+ask: Next: your whole upper day **on one slide.** Follow before your next upper day.
 ---
 [cta]
-headline: Next: your whole upper day | **in 14 sets, on one slide.**
+headline: Next: your whole upper day | **on one slide.**
 body: Follow before | your next upper day.
 action: Follow
 fit: hero
-image: rep-add-plate
+image: rep-thumbs-up
