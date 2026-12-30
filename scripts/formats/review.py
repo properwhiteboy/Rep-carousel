@@ -114,6 +114,11 @@ def review(folder, spec=None):
     for l in spec['lifts']:
         if not l['kept'] and not any(r['what'] == 'deleted' and r['lift'] == l['name'] for r in plan['reads']): bad('reading time', 15, 0, f'{l["name"]} is deleted with no reason on screen.', True)
 
+    # the picking games: every name must be readable during the countdown (the circle once sat on one)
+    if spec['format'].startswith('pick-'):
+        for l in spec['lifts']:
+            if max(shown(l['name'], text[i]) for i in range(len(text)) if 1.3 < at(i) < 4.1) < .95: bad('safe zone', 10, 1.2, f'"{l["name"]}" is covered while people pick.', True)
+
     # sound: a hit on every cut, and a real change in the picture there
     a, on = onsets(f)
     if not len(on): bad('sound', 15, 0, 'No sound.', True)

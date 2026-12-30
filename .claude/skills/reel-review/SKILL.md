@@ -23,7 +23,7 @@ It pulls real frames and the real sound out of `output/<monday>/<post>/reel-fina
 | Reading time | 25 | how long each line can really be read, 6 looks a second. Every deleted lift needs its reason |
 | Sound | 15 | time between each cut and the nearest hit, scene changes without sound, voice lines missing or overlapping |
 | Length | 10 | 25 s or less, 1080x1920, 30 fps |
-| Safe zone | 10 | where the words sit, and words sliced by the edge |
+| Safe zone | 10 | where the words sit, words sliced by the edge, and names covered by the countdown |
 | Ending | 10 | word for word the post's `[cta]`, spelling, no "Cut" |
 
 Any line marked MUST FIX caps the score at 85, so it fails no matter how good the rest is.
