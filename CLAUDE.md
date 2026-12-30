@@ -193,7 +193,7 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
 - New Reel formats (`scripts/formats/`, Dec 2026; runs after `animated-reel.py`): `weeks/<monday>.reels.md` lists the posts that get one.
   `build.py` reads the post's lifts, reasons, pictures, sets and `[cta]` from the week file, films `<format>.js` (swipe, pick-one,
   pick-two, notifications, chat) in Chromium frame by frame (`film.js`, page = `page.html` + `engine.js` + `base.css`), makes the sounds
-  (`sound.py`) and replaces `reel-final.mp4` and `cover.jpg`. Also writes `reel-plan.json` (every line, hit and cut with its time) and the
+  (`sound.py`) and replaces `reel-final.mp4` and `cover.jpg` (a designed thumbnail from the `[cover]` slide, `cover.html` + `cover.js`, not a frame of the video). Also writes `reel-plan.json` (every line, hit and cut with its time) and the
   manifest fields `reelFormat`, `formatHash`, `formatWarnings`. Entry syntax: top of `build.py`. A post without an entry keeps the old Reel;
   one with a mistake keeps it too and shows the reason in `reelWarnings`. Nothing typed into a template.
   Reels stretch and squeeze themselves: each template returns `holds` (moments that can wait), so reading time and voice fit under 25 s.

@@ -2,6 +2,7 @@
 [cover]
 title: Test.
 accent: Test.
+image: rep-checking-watch
 ---
 [cut]
 verdict: deleted
@@ -42,6 +43,7 @@ image: rep-side-pose
 [cover]
 title: Test.
 accent: Test.
+image: rep-checking-watch
 ---
 [cut]
 verdict: deleted

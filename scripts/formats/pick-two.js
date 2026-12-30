@@ -8,7 +8,7 @@ function build(s,c){const X=s.lifts,dead=X.map((_,i)=>i).filter(i=>!X[i].kept),g
  reads.push({what:'line',text:plain(s.left)+' '+plain(s.tagline),from:EX+.8,to:E-.1},...s.rows.map((r,i)=>({what:'row',text:r.name+' '+r.value,from:EX+.75+i*.1,to:E-.1})));
  const len=mix(4.65,4.2,c);
  const say=[{u:0,until:4.4,text:plain(s.hook)+' '+plain(s.ask)},...dead.map((i,j)=>({u:cut[i],until:j<dead.length-1?cut[i]+gap-.08:EX,text:X[i].name+'. '+X[i].reason,alt:X[i].reason})),{u:EX+.25,until:E,text:plain(s.left)+'. '+plain(s.tagline)}];
- return {say,cut,EX,E,len,tap:len-1.75,holds:h,lines,sounds:snd,reads,cuts:[...dead.map(i=>cut[i]),EX+.14],cover:.72}}
+ return {say,cut,EX,E,len,tap:len-1.75,holds:h,lines,sounds:snd,reads,cuts:[...dead.map(i=>cut[i]),EX+.14]}}
 
 function setup(s){const B=window.B=BOARD(s.lifts.length),n=s.rows.length,pitch=Math.min(n<4?250:182,940/n),h=pitch-20;
  $('grain').insertAdjacentHTML('beforebegin',`<div class=s id=q><div class=h id=t1 style="top:226px;white-space:nowrap;color:#FFF6EA"></div><div class=h id=t2 style="color:#FFD3A6;font-weight:700"></div><div id=board class=f></div>${TIMER(B.mid)}</div>
@@ -25,4 +25,3 @@ window.render=t=>{const {cut,EX,E}=PLAN,X=SPEC.lifts,n=X.length,w=P(t,EX,.35);bg
  X.forEach((x,i)=>{const [cx,cy]=B.at(i),s=sp(t,-.5+i*.24/n,.76,14),dn=x.kept?-1:1,q=ei(P(t,EX-.05+(x.kept?.05+k++*.03:0),.42));
   sh=Math.max(sh,slice(i,t-cut[i],B.ang,cx,cy,B.w,B.h,cl(s*2),`translateY(${(1-s)*300+q*dn*1700}px) scale(${.6+.4*s}) rotate(${Math.sin(t*1.7+i*2)*.8+q*(i%2?16:-16)}deg)`))});
  shake('board',t,sh);if(t>=EX){rise('w1',t,EX+.22);rise('w2',t,EX+.5);SPEC.rows.forEach((r,i)=>{const s=sp(t,EX+.38+i*.1,.74,14);st('r'+i,{transform:`translateY(${(1-s)*800}px) rotate(${(1-s)*(i%2?8:-8)}deg)`,opacity:cl(s*3)})})}};
-window.cover=()=>{st('q',{transform:'translateY(130px)'});st('tm',{opacity:0});st('tn',{opacity:0})};

@@ -25,7 +25,13 @@ description: Rules for the [cover] slide and the Reel cover image (cover.jpg) of
   copy or use a typed non-breaking space, not ` | `, unless the owner wants a specific break.
 
 ## The Reel cover (cover.jpg, made by CI)
-- Old Reels: made from the end of the hook scene, 1080x1920. New Reels (rep-motion): the format's settled opening.
+- Old Reels: made from the end of the hook scene, 1080x1920. New Reels (rep-motion): a designed thumbnail
+  (`scripts/formats/cover.js`), never a frame of the video (owner, Dec 30 2026).
+- It is made from the `[cover]` slide: "Your chest day has" small, "4 lifts / too many" as big as the frame allows (any other cover:
+  title small, accent huge), over the format's own look: swipe = the card and the X, pick-one = the options with one sliced,
+  pick-two = one sliced and a "?", notifications = the first two messages, chat = the first text and REP's answer.
+  REP's cover pose pops out in front (the tiles carry pick-one and pick-two). Nothing to write per post.
+- It has to read at phone-grid size: shrink it to 130 px wide and look. Words cropped, REP's face covered or a card covering words = fix.
 - Instagram's profile grid shows the center 3:4 (y 240-1680). Title, accent and image must sit inside that
   crop, centered. Check by cropping and looking at it, not by trusting the maths.
 - Saved with Pillow, quality 95, subsampling 0 (like the TikTok JPGs).

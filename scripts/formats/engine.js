@@ -108,7 +108,7 @@ window.boot=async()=>{await document.fonts.load('800 60px T');await Promise.all(
  showAll(()=>{setup(SPEC);endInit()});await Promise.all([...document.images].map(i=>i.decode()));
  NF=Math.round(total(PLAN)*30);DUR=NF/30;
  const t=u=>+M(u).toFixed(3);
- return {frames:NF,seconds:DUR,squeeze:+Math.min(1,c).toFixed(1),warnings:WARN,cover:t(PLAN.cover),loop:LOOP,lines,voice:say,
+ return {frames:NF,seconds:DUR,squeeze:+Math.min(1,c).toFixed(1),warnings:WARN,loop:LOOP,lines,voice:say,
   sounds:PLAN.sounds.concat(endSounds(PLAN.E,PLAN.tap)).map(([k,u,g,a])=>[k,t(u),g,a??null]),
   cuts:PLAN.cuts.concat([PLAN.E+.02]).map(t),reads:PLAN.reads.map(r=>({...r,from:t(r.from),to:t(r.to)})),
   end:{from:t(PLAN.E),to:+(DUR-LOOP).toFixed(3),text:SPEC.end.text}}};

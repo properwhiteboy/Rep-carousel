@@ -14,7 +14,7 @@ function build(s,c){const X=s.lifts,dead=X.filter(l=>!l.kept),kept=X.filter(l=>l
  const len=mix(4.05,3.95,c);
  const say=[{u:m[1],until:m[2]+.3,text:s.open[1].text},{u:m[3],until:m[4]+.25,text:s.open[3].text},...dead.map((l,i)=>({u:D0+i*DD+.04,until:D0+(i+1)*DD-.12,text:l.name+'. '+l.reason,alt:l.reason})),
   {u:K0+.15,until:R0-.1,text:plain(s.stay)+'. '+kept.map(l=>l.name).join('. ')+'.',alt:plain(s.stay)+'.'},{u:R0+.08,until:R0+.95,text:plain(s.ring)+'.'},{u:R0+1,until:C0,text:plain(s['ring-done'])+'.'},{u:C0+1.5,until:E,text:s.close[1].text}];   // REP says REP's texts, yours stay silent
- return {say,m,Z0,G0,D0,DD,nd,K0,R0,C0,E,len,tap:len-1.65,holds:h,sounds:snd,reads,cuts,cover:m[3]+.55}}
+ return {say,m,Z0,G0,D0,DD,nd,K0,R0,C0,E,len,tap:len-1.65,holds:h,sounds:snd,reads,cuts}}
 
 const SEV=i=>250+i*142;
 function setup(s){const X=s.lifts,n=X.length,dead=X.filter(l=>!l.kept),kept=X.filter(l=>l.kept),K=kept.length,M=[...s.open,...s.close];
@@ -61,4 +61,3 @@ window.render=t=>{const {Z0,G0,D0,DD,nd,K0,R0,C0,E}=PLAN,X=SPEC.lifts,n=X.length
  if(v.kept){rise('kt',t,K0+.1);const q=io(P(t,R0-.27,.4));for(let i=0;i<n-nd;i++){const s=sp(t,K0+.12+i*.13,.75,12);st('q'+i,{transform:`translateY(${(1-s)*900-q*1700}px) rotateX(${(1-s)*-50}deg) rotateY(${(i%2?-3:3)*Math.cos(t*1.8)}deg)`});st('ks'+i,{transform:`scale(${sp(t,K0+.62+i*.2,.5,20)})`})}st('kt',{transform:`translateY(${-q*900}px)`})}
  if(v.ring){const S=SPEC.sets,s=sp(t,R0-.1,.75,13),q=P(t,C0-.05,.25),step=.68/S,d=R0+.95;st('ring',{opacity:cl(s*2)*(1-q),transformOrigin:'520px 900px',transform:`scale(${.7+.3*s-.12*q})`});let k=0;for(let i=0;i<S;i++){const p=eo(P(t,R0+.1+i*step,.3));st('v'+i,{strokeDashoffset:1-p,opacity:p>0?1:0});if(t>R0+.1+i*step)k=i+1}
   $('rn').textContent=k||'';st('rn',{opacity:1-P(t,d,.14),transform:`scale(${1-.4*P(t,d,.14)})`});st('ck',{strokeDashoffset:1-eo(P(t,d+.08,.35)),opacity:t>d+.08?1:0});rise('r1',t,R0+.05);st('r1',{opacity:1-P(t,d-.03,.14),transform:`translateY(${-90*P(t,d-.03,.14)}px)`});rise('r2',t,d+.06)}};
-window.cover=()=>{st('chat',{transform:'translateY(60px)'})};
