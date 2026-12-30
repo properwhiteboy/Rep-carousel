@@ -3,7 +3,6 @@
  "seconds": 17.066666666666666,
  "squeeze": 0,
  "warnings": [],
- "cover": 0.72,
  "loop": 0.55,
  "voice": [],
  "sounds": [
@@ -311,6 +310,19 @@
     "value": "Lower B",
     "rest": false
    }
-  ]
+  ],
+  "thumb": {
+   "kicker": "Your 6-day plan has",
+   "punch": "2 days too many",
+   "pose": {
+    "image": "rep-audit-barbell"
+   },
+   "dead": {
+    "name": "Arm day",
+    "reason": "Your arms get hit on upper days.",
+    "kept": false,
+    "image": "barbell-curl"
+   }
+  }
  }
 }

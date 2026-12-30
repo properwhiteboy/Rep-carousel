@@ -196,7 +196,7 @@
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/wed-january-plan-four-too-many/cover.jpg",
       "reelHash": "eb6fd943140a5eb074bdd585631ede1157bd6bcdd10efd3c10b20bfcaf2c5e19",
       "reelFormat": "swipe",
-      "formatHash": "8340b1ba5e5d9ef33f0f4a43b3d85a2413e543a03fbdcf421029a0278aeab212",
+      "formatHash": "810699a40bdf60fec47e1dca7c9f55f997bfb648ba7720f8d8758394d793f657",
       "formatWarnings": []
     },
     {
@@ -260,14 +260,14 @@
       },
       "reelWarnings": [],
       "animatedVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-animated.mp4",
-      "animatedSeconds": 22.0,
+      "animatedSeconds": 22,
       "finalVideo": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/reel-final.mp4",
       "finalSeconds": 17.5,
       "finalVoiced": false,
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-back-three-rows/cover.jpg",
       "reelHash": "00df5566cb85efd9e6273b90ec48cb99e3ba4578ec9b180aec5a94d24eb44a2b",
       "reelFormat": "pick-one",
-      "formatHash": "a6dc742b919be3444b6b5f3d098c0d883b8feac04f64597fb4e4edab6f7c4488",
+      "formatHash": "aa6e4811c434894a3eac3554a86371174db5b81f6556a453b22b53d02b6d6a1d",
       "formatWarnings": []
     },
     {
@@ -324,7 +324,7 @@
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-leg-day-ten-sets/cover.jpg",
       "reelHash": "f36679192435395e2c873bb4a1d6d43cf5a733bd0dc91cb67ba0865be0e5d66b",
       "reelFormat": "notifications",
-      "formatHash": "9b9c8d026efc846affe18882a10286317234098464de9ac4a0c93381751dbe8f",
+      "formatHash": "f67e3bd7c192061c23ec495acda41809cd77a46140b44f1237f54c797bcf41cc",
       "formatWarnings": []
     },
     {
@@ -395,7 +395,7 @@
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-chest-four-too-many/cover.jpg",
       "reelHash": "55bc87a4150e832d022e05242ce4a2abc77e6a28f6e1e90ab3b45ca6753045c4",
       "reelFormat": "chat",
-      "formatHash": "1afecc0d12f524edc8973f78da948092fe58dbf46d03f4023ea61581a6f815c3",
+      "formatHash": "c4d41538e9acbb390fb97e99e26cf0aa2c17a44d86cdcc21529066adb04249ce",
       "formatWarnings": []
     },
     {
@@ -459,7 +459,7 @@
       "cover": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-six-day-plan-audit/cover.jpg",
       "reelHash": "699594a859a82372a904b586b6cfa22aa7146ff5992a1a0122ef75cacb54c22d",
       "reelFormat": "pick-two",
-      "formatHash": "2892d403c8f4ebe1c2e003a45537adadae0b5aead6783420b44fce369d723e4a",
+      "formatHash": "a3c8e7875d7f84e1971825caab0dd1593d87bb2848d28876fdafe4c230adcbf4",
       "formatWarnings": []
     }
   ],

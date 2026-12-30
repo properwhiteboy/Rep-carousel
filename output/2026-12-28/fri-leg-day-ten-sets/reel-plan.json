@@ -3,7 +3,6 @@
  "seconds": 19.366666666666667,
  "squeeze": 0,
  "warnings": [],
- "cover": 3.55,
  "loop": 0.55,
  "voice": [],
  "sounds": [
@@ -605,6 +604,23 @@
     "value": "2×",
     "image": "standing-calf-raise"
    }
-  ]
+  ],
+  "thumb": {
+   "kicker": "Your leg day has",
+   "punch": "15 sets too many",
+   "pose": {
+    "image": "rep-walks-past-squat-rack"
+   },
+   "messages": [
+    {
+     "who": "Hamstrings",
+     "text": "let's go"
+    },
+    {
+     "who": "Quads",
+     "text": "great set. love this"
+    }
+   ]
+  }
  }
 }

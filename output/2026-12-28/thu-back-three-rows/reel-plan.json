@@ -3,7 +3,6 @@
  "seconds": 17.533333333333335,
  "squeeze": 0,
  "warnings": [],
- "cover": 0.72,
  "loop": 0.55,
  "voice": [],
  "sounds": [
@@ -310,6 +309,50 @@
    "done": "Following ✓",
    "image": "rep-side-pose"
   },
-  "rival": 1
+  "rival": 1,
+  "thumb": {
+   "kicker": "Your back day has",
+   "punch": "3 rows too many",
+   "pose": {
+    "image": "rep-drops-dumbbell-row"
+   },
+   "dead": {
+    "name": "Dumbbell row",
+    "reason": "one row is enough.",
+    "kept": false,
+    "image": "single-arm-db-row",
+    "letter": "A"
+   },
+   "lifts": [
+    {
+     "name": "Dumbbell row",
+     "reason": "one row is enough.",
+     "kept": false,
+     "image": "single-arm-db-row",
+     "letter": "A"
+    },
+    {
+     "name": "Seated cable row",
+     "reason": "same pull.",
+     "kept": false,
+     "image": "seated-cable-row",
+     "letter": "B"
+    },
+    {
+     "name": "Chest-supported row",
+     "reason": "The pad holds you. | Your back pulls.",
+     "kept": true,
+     "image": "chest-supported-machine-row",
+     "letter": "C"
+    },
+    {
+     "name": "Inverted row",
+     "reason": "hard to add 5 lb.",
+     "kept": false,
+     "image": "inverted-row",
+     "letter": "D"
+    }
+   ]
+  }
  }
 }

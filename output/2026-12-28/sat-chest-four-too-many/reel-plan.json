@@ -3,7 +3,6 @@
  "seconds": 24.433333333333334,
  "squeeze": 0.1,
  "warnings": [],
- "cover": 2.625,
  "loop": 0.55,
  "voice": [],
  "sounds": [
@@ -592,6 +591,23 @@
   "sets": 4,
   "avatar": {
    "image": "rep-one-finger"
+  },
+  "thumb": {
+   "kicker": "Your chest day has",
+   "punch": "4 lifts too many",
+   "pose": {
+    "image": "rep-plate-off-push-up"
+   },
+   "dead": {
+    "name": "Push-up",
+    "reason": "Hard to add 5 lb.",
+    "kept": false,
+    "image": "push-up"
+   },
+   "said": [
+    "chest day took 2 hours",
+    "delete 4"
+   ]
   }
  }
 }

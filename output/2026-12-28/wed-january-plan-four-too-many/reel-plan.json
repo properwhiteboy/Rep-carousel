@@ -3,7 +3,6 @@
  "seconds": 22.9,
  "squeeze": 0,
  "warnings": [],
- "cover": 1.54,
  "loop": 0.55,
  "voice": [],
  "sounds": [
@@ -334,6 +333,19 @@
    "pill": "Follow + comment \"IN\"",
    "done": "You're IN ✓",
    "image": "rep-thumbs-up"
+  },
+  "thumb": {
+   "kicker": "Your January plan has",
+   "punch": "4 lifts too many",
+   "pose": {
+    "image": "rep-drags-bench"
+   },
+   "dead": {
+    "name": "Bench press",
+    "reason": "Your shoulders quit before your chest.",
+    "kept": false,
+    "image": "barbell-bench-press"
+   }
   }
  }
 }
