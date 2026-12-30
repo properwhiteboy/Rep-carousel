@@ -38,7 +38,7 @@ if none exists, the coming Monday. Say which week you picked.
 - Change one thing at a time. Cream background stays until the week of Jan 4, 2027, when a darker "inspection bay" look gets
   tested on Cuts only (6 posts).
 - No new tools or pipeline features until Jan 16, 2027 unless something is broken.
-- Vary hook formulas across the week (rep-hooks).
+- Vary hook formulas across the week: at most 4 "too many" covers, other formulas on the rest (rep-hooks; owner, Dec 30 2026).
 - Every post ends with the locked follow ask (rep-voice "Locked ending"): no save, comment or SPLIT asks. Plan the posts in
   order, because each ending teases the next post: "Next: I delete 4 of your triceps lifts. Follow before your next arm day."
   The number and muscle match the next post's cover; a Sheet or Audit is named for what it is ("Next: your whole pull day on
