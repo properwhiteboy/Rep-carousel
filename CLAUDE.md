@@ -239,6 +239,10 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   `library/`); file URLs are built from the manifest `folder` so local testing works. Private data (schedule, posted
   marks, analytics) only from the PRIVATE repo `rep-data` via the GitHub API with `rep.ghToken`; never cached in
   localStorage (only the token and pending edits are).
+- Two posts on one day (owner, Dec 30 2026): two headers with the same day in the week file, file order = posting order, two at
+  most. The 2nd is TikTok only (slides + TikTok caption). The 1st keeps the day's old links and keys; the 2nd uses
+  `#/post/<monday>/<DAY>/2`, `#/edit/<monday>/<DAY>/2` and `posts.<DAY>2` in the schedule file. Suggested TikTok times are 5+ hours
+  apart, the 2nd in the evening. One-post days must stay exactly as they were.
 - Status per day: draft (in the week file, not rendered) → rendering (an edit's PR merged, CI running; tracked in
   localStorage `rep.master.pending` and polled: Actions run for the merge sha, then the live manifest's `hash`) →
   rendered → scheduled (a time in `rep-data/schedule/<monday>.json`) → posted (every scheduled platform marked posted).
