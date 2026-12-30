@@ -8,7 +8,8 @@ description: Hook rules for @repexplains covers, Reel hook lines and caption fir
 Learned from REP's own numbers: viewer-focused hooks win ("You're training your back with the wrong
 exercises" got ~10x the views of a cover with a character's name in it).
 
-- About the VIEWER or a situation they're in. Never a character's or person's name.
+- About the VIEWER or a situation they're in. Never a character's or person's name (a Reel hook may say "REP is swiping on your
+  workout", like the owner's own; covers and captions may not).
 - Plain English a newcomer gets. No niche jargon ("units", "RIR", "hypertrophy") in the hook.
 - No hedge words: "You're skipping", never "You're probably skipping".
 - The hook lives in the BIG title text, never only in the small sub line.

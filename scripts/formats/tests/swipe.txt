@@ -1,0 +1,73 @@
+=== MON | four-lifts ===
+[cover]
+title: Your calf workout has 3 exercises too many.
+accent: Seated raises go first.
+---
+[cut]
+verdict: deleted
+headline: x
+- Seated calf raise: Bent knees let your calves rest
+- Donkey calf raise: You need a friend on your back
+image: seated-calf-raise, donkey-calf-raise
+---
+[cut]
+verdict: deleted
+headline: x
+- Jump rope: That's cardio. You can't add 5 lb.
+image: jump-rope
+---
+[cut]
+verdict: kept
+headline: x
+- Standing calf raise: Full stretch. Easy to add weight.
+image: standing-calf-raise
+---
+[cta]
+headline: Next: I delete **4 of your triceps lifts.**
+body: Follow before your next arm day.
+action: Follow
+image: rep-calf-point
+
+=== TUE | eight-lifts ===
+[cover]
+title: Your arm day has 5 extra lifts.
+accent: Kickbacks go first.
+---
+[cut]
+verdict: deleted
+headline: x
+- Dumbbell kickback: No weight at the stretch. Skip it.
+- Seated DB overhead extension: Your elbows quit before your triceps
+image: db-kickback, seated-db-overhead-extension
+---
+[cut]
+verdict: deleted
+headline: x
+- Drag curl: Same curl with a harder name
+- Spider curl: Your arms get tired holding on
+image: drag-curl, spider-curl
+---
+[cut]
+verdict: deleted
+headline: x
+- Twenty-ones: 21 easy reps are not 2 hard sets
+image: twenty-ones
+---
+[cut]
+verdict: kept
+headline: x
+- Bayesian curl: Pulls hard at the full stretch
+- Rope pushdown: Your elbows stay still. Triceps work.
+image: bayesian-curl, rope-pushdown
+---
+[cut]
+verdict: kept
+headline: x
+- Preacher curl: The pad stops you from cheating
+image: preacher-curl
+---
+[cta]
+headline: Next: your whole pull day | **on one slide.**
+body: Follow before your next pull day.
+action: Follow
+image: rep-side-pose

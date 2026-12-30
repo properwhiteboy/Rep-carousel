@@ -1,0 +1,42 @@
+=== MON | four ===
+[cover]
+title: Test.
+accent: Test.
+---
+[sheet]
+label: x
+headline: x
+- Chest day: KEPT
+- Back day: KEPT
+- Abs day: DELETED
+- Cardio day: DELETED
+---
+[cta]
+headline: Next: your whole pull day | **on one slide.**
+body: Follow before your next pull day.
+action: Follow
+image: rep-side-pose
+
+=== TUE | eight ===
+[cover]
+title: Test.
+accent: Test.
+---
+[sheet]
+label: x
+headline: x
+- Chest day: KEPT
+- Back day: KEPT
+- Leg day: KEPT
+- Shoulder day: KEPT
+- Bicep day: KEPT
+- Tricep day: KEPT
+- Abs day: DELETED
+- Cardio day: DELETED
+---
+[cta]
+headline: Next: your whole pull day | **on one slide.**
+body: Follow before your next pull day.
+action: Follow
+image: rep-side-pose
+

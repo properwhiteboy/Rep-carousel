@@ -1,18 +1,21 @@
 ---
 name: rep-reel-rules
-description: Rules for @repexplains animated Reels and voiceover scripts (weeks/<monday>.voice.md), Reel safe zone, speed-up and the AI label. Use when writing voice lines or checking a Reel.
+description: Rules for @repexplains voice blocks (weeks/<monday>.voice.md), the old story/tier/countdown Reels, Reel length and the AI label. New Reels follow rep-motion. Use when writing voice lines or checking an older Reel.
 ---
 
 # Reel rules
+
+**Every post from Dec 30, 2026 gets a new-format Reel (rep-motion), silent unless its `.reels.md` entry says `reel-voice: on`.**
+Its voice.md block is one line, `voice: off`: the new Reel makes its own voice lines from the words on screen, so none are written.
+Everything below about voice lines and scenes is for the old Reels, which a post without a `.reels.md` entry still gets.
 
 - Every IG post gets an animated, voiced Reel. CI makes it from the week file (scripts/animated-reel.py):
   tier Reel (2+ `[tiergroup]`), countdown Reel (2+ numbered `[tip]`), otherwise a story Reel.
 - Voice: Kokoro "Deep 3" (70% am_puck + 30% am_fenrir, speed 1.15, pitch x0.93). Don't change it unless asked.
 - The posted file is `reel-final.mp4`: the voiced Reel (or the animated one if there's no voiceover) sped up
   1.12x. The owner turns on Instagram's AI label for voiced Reels and adds trending audio in the app.
-- A post without a `voice.md` entry is a warning. Every post is voiced (owner, Dec 20 2026: both winning Cuts were voiced, so the
-  voiced vs silent test ended; post what works). `voice: off` as the only line of a voice.md block still marks a silent post
-  (no warning), but only when the owner asks for one.
+- A post without a `voice.md` entry is a warning. Old Reels were all voiced (owner, Dec 20 2026); new ones are silent by default (owner, Dec 29 2026). `voice: off` as the only line of a voice.md block marks a silent post
+  (no warning).
 - Sounds: posts with `[cut]` or `[sheet]` get REP's scan / reject / approve sounds automatically, under the voice.
 - Length 18-25 s, and `reel-final.mp4` with the real voice is 25 s max (owner, Dec 26 2026; `/check --after-ship` reads
   `finalSeconds` from CI). Short voice lines keep it there. Sheets (4 slides) may run shorter than 18 s: they're quick on

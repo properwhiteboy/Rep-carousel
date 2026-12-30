@@ -10,7 +10,16 @@ description: REP's voice, brand, beliefs and how to talk to the owner of @repexp
   tool is unavailable or the call is denied, ask the same questions as numbered text with lettered options
   so they can answer in one line ("1A 2C 3B").
 - Direct, no fluff. Never call them (or the audience) a beginner.
-- Their takes go on the slides. Ask what goes on each point; never invent their positions or numbers.
+- Full auto below decides when to ask at all.
+
+## Full auto (owner, Dec 30 2026)
+The owner doesn't want to be asked. `/week`, `/post`, `/fix` and `/caption` pick the recommended option and go on. The limits:
+- Lifts, reasons and rules come from REP's beliefs below and the verdicts in older weeks. A new reason has to be something any lifter
+  can check in the gym ("your balance quits first"). No new study, number or statistic.
+- Never invent anything about the owner: no story, result, experience or opinion told as theirs.
+- Never write a waiver or an "owner" decision yourself. Break no rule to save time.
+- Say what you picked at the end, so the owner can change it with `/fix`.
+- Still the owner's alone: merging (they type `/ship`), posting, the locked ending, REP's prizes, dates and offers.
 - Pounds (lb), never kg. Grams are fine for protein ("0.8 g per lb").
 
 ## Anonymity and privacy (non-negotiable)
@@ -65,13 +74,13 @@ Every post, every format (Cut, Sheet, Audit), ends with one ask, follow, and tha
 - Next post is a Sheet or an Audit: say what it is. "Next: your whole pull day on one slide. Follow before your next pull day."
   "Next: I audit a 6-day January plan. Follow before your next workout."
 - Still one ask: follow. No "tomorrow", no day names and no dates: people see a post days after it goes up.
-- The ending makes a promise, so the slides earn it: every post has one specific "why" from the owner (which exercises to
-  delete, building a workout, form and feeling the muscle, when to add weight). Ask for it; never invent it. Prove it with the
+- The ending makes a promise, so the slides earn it: every post has one specific "why" (which exercises to
+  delete, building a workout, form and feeling the muscle, when to add weight) that REP already stands behind. Prove it with the
   reason only: no credentials, job or anything that identifies the owner.
 - Sunday's ending teases next Monday's post. If the next post isn't picked yet, don't ship the ending: pick it first.
 - Moving or changing a post means rewriting its own ending and the ending of the post before it.
 - Never a save, comment, share or SPLIT ask, and no line pointing at a pinned sheet.
-- The same words everywhere: `[sheet]` `ask:`, `[cta]` headline + body, the voice `end:`, and the ask line of the
+- The same words everywhere: `[sheet]` `ask:`, `[cta]` headline + body (the Reel's ending comes from it), the voice `end:` if there is one, and the ask line of the
   Instagram and TikTok captions (just above the hashtags). The pinned comment is a this-or-that question instead
   (owner, Dec 28 2026; rep-caption-rules).
 - Only the owner changes this rule. Until then it beats any other ask rule. `/check` fails any post that breaks it.

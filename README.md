@@ -104,10 +104,14 @@ Write a week of posts as text, push, and GitHub renders everything; the editor a
    `weeks/<monday>.captions.md` the Instagram caption, pinned comment and TikTok caption for each post (same
    `=== MON | slug ===` headers; sections `## Instagram`, `## Pinned comment`, `## TikTok`).
 
-**With Claude Code**: `/week <monday>` plans and writes a whole week (it asks your take on each post),
+7. **Reels**: `weeks/<monday>.reels.md` picks a Reel format per post (`swipe`, `pick-one`, `pick-two`, `notifications`, `chat`) and
+   holds the few words only the Reel has; the lifts, reasons and ending come from the week file. Add `reel-voice: on` to a post
+   for REP's voice (off by default). The lines each format takes are at the top of `scripts/formats/build.py`.
+
+**With Claude Code**: `/week <monday>` picks, writes, films and checks a whole week without asking you anything,
 `/post <day>` does one post, `/fix <day> <what>` changes one post and shows only the slides that changed,
 `/caption <day>` writes the captions, and `/ship <monday>` merges and lists what's ready. The rules these follow
-are in `.claude/skills/`.
+are in `.claude/skills/`. A Reel that scores under 90 in `reel-review` can't be shipped.
 
 Run it locally (needs Node, Playwright and ffmpeg): `node scripts/render-week.js 2026-11-30`
 (no argument = every week). The editor also understands `image:` lines, so you can preview a post by

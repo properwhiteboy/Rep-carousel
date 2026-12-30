@@ -1,0 +1,63 @@
+=== MON | four ===
+[cover]
+title: Test.
+accent: Test.
+---
+[sheet]
+label: x
+headline: x
+- Leg press: 2 x 6-10
+- Leg extension: 2 x 6-10
+- Hip thrust: 2 x 6-10
+- Seated leg curl: 2 x 6-10
+---
+[cta]
+headline: Next: your whole pull day | **on one slide.**
+body: Follow before your next pull day.
+action: Follow
+image: rep-side-pose
+
+=== TUE | six ===
+[cover]
+title: Test.
+accent: Test.
+---
+[sheet]
+label: x
+headline: x
+- Leg press: 2 x 6-10
+- Leg extension: 2 x 6-10
+- Hip thrust: 2 x 6-10
+- Seated leg curl: 2 x 6-10
+- Standing calf raise: 2 x 6-10
+- Hip abduction: 2 x 6-10
+---
+[cta]
+headline: Next: your whole pull day | **on one slide.**
+body: Follow before your next pull day.
+action: Follow
+image: rep-side-pose
+
+=== WED | eight ===
+[cover]
+title: Test.
+accent: Test.
+---
+[sheet]
+label: x
+headline: x
+- Leg press: 2 x 6-10
+- Leg extension: 2 x 6-10
+- Hip thrust: 2 x 6-10
+- Seated leg curl: 2 x 6-10
+- Standing calf raise: 2 x 6-10
+- Hip abduction: 2 x 6-10
+- Bulgarian split squat: 2 x 6-10
+- Cable crunch: 2 x 6-10
+---
+[cta]
+headline: Next: your whole pull day | **on one slide.**
+body: Follow before your next pull day.
+action: Follow
+image: rep-side-pose
+

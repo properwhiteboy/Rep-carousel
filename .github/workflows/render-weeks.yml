@@ -5,7 +5,7 @@ name: Render weeks
 on:
   push:
     branches: [main]
-    paths: ['weeks/**', 'library/**', 'scripts/render-week.js', 'scripts/animated-reel.py']
+    paths: ['weeks/**', 'library/**', 'scripts/render-week.js', 'scripts/animated-reel.py', 'scripts/formats/**', '!scripts/formats/tests/**']
   workflow_dispatch:
     inputs:
       week:
@@ -75,6 +75,9 @@ jobs:
           node scripts/render-week.js $WEEKS
           # animated + voiced Reels, reel-final.mp4 (1.12x), cover.jpg and caption.md for every changed post
           python scripts/animated-reel.py $WEEKS
+          # new Reel formats (weeks/<monday>.reels.md): replaces reel-final.mp4 and cover.jpg for the posts listed there.
+          # A post with a mistake keeps its old Reel and shows the reason in REP Master; the other posts still ship.
+          python scripts/formats/build.py $WEEKS || echo "::error::A new-format Reel was not made. See the ERROR line above."
 
       - name: Commit output
         id: commit
