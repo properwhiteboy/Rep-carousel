@@ -12,7 +12,7 @@ exercises" got ~10x the views of a cover with a character's name in it).
 - Plain English a newcomer gets. No niche jargon ("units", "RIR", "hypertrophy") in the hook.
 - No hedge words: "You're skipping", never "You're probably skipping".
 - The hook lives in the BIG title text, never only in the small sub line.
-- At most about 8 words of big text. Say the number when there is one.
+- At most about 8 words of big text (up to 12 with the accent for the proven "too many" hook; owner, Dec 30 2026). Say the number when there is one.
 - Challenge a belief, call the viewer out, or open a question only the last slides answer.
 - Don't put "ranked" on covers.
 - The first frame / slide 2 must stand alone: no setup, the promise is delivered before the halfway mark.
