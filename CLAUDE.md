@@ -20,7 +20,7 @@ Reel video. Everything runs in the browser; there is no backend and no build ste
   `/hook-check <day>` (the owner's 7 hook, video, carousel and call-to-action checks, verdict per check),
   `/check <monday> [--after-ship]` (independent subagent checks every post against every skill plus numbers, endings,
   contradictions, images and privacy; `/week` can't say done and `/ship` can't merge until every check passes).
-- Full auto (owner, Dec 30 2026): `/week`, `/post`, `/fix` and `/caption` don't ask the owner anything; limits in `rep-voice`.
+- Ask first (owner, Dec 30 2026): every new post's topic, hook and info come from the owner (`rep-voice` "Ask first"). The rest of `/week`, `/post`, `/fix` and `/caption` runs on full auto.
   Merging stays the owner's: only `/ship`, typed by them, does it.
 - When something does need the owner, ask as tappable multiple choice (AskUserQuestion; if it's unavailable or denied, numbered text
   options they can answer in one line). Direct, no fluff, pounds never kg, never call them a beginner.

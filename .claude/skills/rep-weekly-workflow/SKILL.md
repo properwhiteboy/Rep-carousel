@@ -5,8 +5,8 @@ description: How a week of @repexplains posts goes from plan to posted (files, c
 
 # Weekly workflow
 
-Goal: the owner batches a whole week in 2 work days. Claude does everything on full auto (owner,
-Dec 30 2026): it picks, writes, films and checks. The owner watches, approves (`/ship`) and posts.
+Goal: the owner batches a whole week in 2 work days. The owner picks each post's topic, hook and info
+(rep-voice "Ask first", Dec 30 2026); Claude writes, films and checks. The owner watches, approves (`/ship`) and posts.
 
 ## Files per week (all in this PUBLIC repo; never put private data here)
 - `weeks/<monday>.txt`: 14 posts from Jan 4, 2027 (7 before), two per day, `=== MON | slug ===` ... `=== SUN | slug ===` (rep-slides, "Two posts a day" below).

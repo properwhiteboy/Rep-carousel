@@ -171,30 +171,28 @@ action: Follow
 fit: hero
 image: rep-side-pose
 
-=== THU | push-day-two-too-many ===
+=== THU | push-day-wrong-exercises ===
 [cover]
-title: Your push day has 2 lifts too many.
-accent: Dips go first.
-sub: (the other one is a chest favorite)
+title: You're training push day with
+accent: the wrong exercises.
+sub: (dips didn't make it)
 fit: hero
 image: push-day-cover
 ---
 [cut]
 verdict: deleted
-headline: Gym favorites. **Deleted.**
+headline: Gym classics. **Deleted.**
 - Dips: Hard to add 5 lb each week
-- Dumbbell bench press: Incline already works your chest
-image: dips, db-bench-press
+- Overhead press: Your balance quits first
+image: dips, overhead-press
 ---
-[cut]
-verdict: kept
-headline: These 2 **do it better**
-- Machine dips: Same push. You pick the weight.
-- Incline DB press: Your chest does most of the work
-image: seated-dip-machine, incline-db-press
+[explainer]
+headline: Use the machine for both. | **Now you can add 5 lb.**
+corner: center
+image: seated-dip-machine
 ---
 [sheet]
-label: The workout
+label: The right push day
 headline: 6 lifts. **12 sets.**
 - Incline DB press: 2 x 6-10
 - Cable fly: 2 x 6-10
@@ -245,42 +243,40 @@ action: Follow + comment "IN"
 fit: hero
 image: rep-two-fingers-box
 
-=== FRI | pull-day-three-too-many ===
+=== FRI | building-workout-wrong-exercises ===
 [cover]
-title: Your pull day has 3 lifts too many.
-accent: Shrugs go first.
-sub: (the last one hurts)
+title: You're building your workout with
+accent: the wrong exercises.
+sub: (4 questions find them)
 fit: hero
-image: rep-one-finger-barbell
+image: rep-clipboard
 ---
 [cut]
 verdict: deleted
-headline: Extra work. **Same muscles.**
-- Dumbbell shrug: Your rows already work your traps
-- Straight-arm pulldown: Pulldowns again, with less weight
-image: db-shrug, straight-arm-pulldown
+headline: Wrong lifts. **Deleted.**
+- Push-up: Hard to add 5 lb each week
+- Barbell row: Your lower back quits first
+image: push-up, barbell-bent-over-row
 ---
 [cut]
 verdict: deleted
-headline: One more **gone**
-- Pull-up: You can't pick the weight
-image: pull-up
+headline: Same job **twice**
+- Straight-arm pulldown: You already did lat pulldowns
+image: straight-arm-pulldown
 ---
-[cut]
-verdict: kept
-headline: These 2 **cover it all**
-- Lat pulldown: A pull-up, but you pick the weight
-- Chest-supported row: Back and traps in one lift
-image: lat-pulldown, chest-supported-machine-row
+[explainer]
+headline: Hate a lift? You'll skip it. | **Pick one you like.**
+corner: center
+image: rep-checking-watch
 ---
 [sheet]
-label: The workout
-headline: 5 lifts. **10 sets.**
-- Lat pulldown: 2 x 6-10
-- Chest-supported row: 2 x 6-10
-- Reverse pec deck: 2 x 6-10
-- Preacher curl: 2 x 6-10
-- Bayesian curl: 2 x 6-10
+label: Screenshot this
+headline: Check **every lift**
+- Can't add weight?: DELETED
+- Something else quits first?: DELETED
+- Same job twice?: DELETED
+- You hate doing it?: SWAP IT
+- None of these?: KEPT
 ask: Next: I delete 4 of your **chest lifts.** Follow before your next chest day.
 ---
 [cta]
@@ -337,39 +333,33 @@ action: Follow
 fit: hero
 image: rep-thumbs-up
 
-=== SAT | biceps-three-too-many ===
+=== SAT | hamstrings-two-too-many ===
 [cover]
-title: Your biceps workout has 3 curls too many.
-accent: Cable curls go first.
-sub: (one doesn't even train biceps much)
+title: Your hamstring workout has 2 lifts too many.
+accent: Lying curls go first.
+sub: (only 2 survive)
 fit: hero
 image: rep-rest-timer
 ---
 [cut]
 verdict: deleted
-headline: Popular curls. **Both deleted.**
-- Cable curl: Bayesian curls stretch biceps more
-- Spider curl: No load when your arms are straight
-image: cable-curl, spider-curl
----
-[cut]
-verdict: deleted
-headline: Wrong **muscle**
-- Reverse curl: Your forearms quit before your biceps
-image: reverse-curl
+headline: Popular lifts. | **Both deleted.**
+- Lying leg curl: Hips straight. Less hamstring stretch.
+- Good morning: Your lower back quits first
+image: lying-leg-curl, good-morning
 ---
 [cut]
 verdict: kept
-headline: Only 2 curls **left**
-- Bayesian curl: The cable curl, with your arm behind you
-- Preacher curl: The pad stops you from swinging
-image: bayesian-curl, preacher-curl
+headline: These 2 **do the work**
+- Seated leg curl: Hips bent. More hamstring stretch.
+- Romanian deadlift: Big stretch. Easy to add weight.
+image: seated-leg-curl, romanian-deadlift
 ---
 [sheet]
 label: How to run it
-headline: 4 sets. **Biceps done.**
-- Bayesian curl: 2 x 6-10
-- Preacher curl: 2 x 6-10
+headline: 4 sets. **Hamstrings done.**
+- Seated leg curl: 2 x 6-10
+- Romanian deadlift: 2 x 6-10
 - Reps left in the tank: 0-1
 - Rest: 2-3 min
 - Every week: 2 times
@@ -381,7 +371,7 @@ headline: Next: I audit a 6-day plan | **and delete 2 days.**
 body: Follow before your next workout.
 action: Follow
 fit: hero
-image: rep-holding-paper
+image: rep-one-finger
 
 === SUN | six-day-plan-audit ===
 [cover]
@@ -424,43 +414,32 @@ action: Follow + comment "IN"
 fit: hero
 image: rep-clipboard
 
-=== SUN | glutes-three-too-many ===
+=== SUN | you-keep-quitting ===
 [cover]
-title: Your glute workout has 3 exercises too many.
-accent: Abductions go first.
-sub: (squats didn't make it)
+title: Your program isn't broken.
+accent: You keep quitting it.
+sub: (week 3 is where it dies)
 fit: hero
-image: rep-checking-watch
+image: rep-sleeping
 ---
-[cut]
-verdict: deleted
-headline: Popular for glutes. **Deleted.**
-- Hip abduction: Mostly works the small side muscles
-- Back squat: Your balance quits before your glutes
-image: hip-abduction, back-squat
+[explainer]
+headline: New lifts take weeks to learn. | **Then you swap them.**
+corner: center
+image: rep-stop-hand
 ---
-[cut]
-verdict: deleted
-headline: One more **gone**
-- Deadlift: Your grip and lower back quit first
-image: conventional-deadlift
----
-[cut]
-verdict: kept
-headline: These 2 **grow glutes**
-- Hip thrust: Your glutes do the work. Easy to load.
-- Leg press: Go deep and your glutes push hard
-image: hip-thrust, leg-press
+[explainer]
+headline: Write down every weight. | **See if you're really going up.**
+corner: center
+image: rep-holding-paper
 ---
 [sheet]
-label: How to run it
-headline: 4 sets. **Glutes done.**
-- Hip thrust: 2 x 6-10
-- Leg press: 2 x 6-10
-- Reps left in the tank: 0-1
-- Rest: 2-3 min
-- Every week: 2 times
+label: Run this
+headline: One program. **8 weeks.**
+- Lifts: Same ones
+- Every set: Write it down
+- Every week: Beat 1 number
 - Hit 10 on both sets: Add weight
+- New program at week 3: DELETED
 ask: Next: your whole upper day **in 14 sets, on one slide.** Follow before your next upper day.
 ---
 [cta]

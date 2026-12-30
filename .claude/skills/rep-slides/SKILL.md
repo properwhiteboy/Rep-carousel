@@ -50,7 +50,7 @@ text, cut the line. `[cut]` reasons 8 words or fewer.
 
 ## Writing each point
 - Informative AND polarizing: about 3 punchy lines per point, not one flat sentence. Take a side.
-- Take REP's side from what he already published (rep-voice "Full auto"). Ask the owner only when they asked to be asked.
+- Take REP's side from what he already published (rep-voice "Full auto"). Ask the owner the topic, hook and info first (rep-voice "Ask first").
 - One idea per slide. Headlines 3-7 words with an `**orange**` run on the key words. Body about 25 words max.
 - Tier reasons about 8 words; with 3 items per tier shorter still. Don't repeat a word across items on one slide.
 - Concrete numbers, pounds not kg, no jargon a newcomer wouldn't get, no hedge words.
