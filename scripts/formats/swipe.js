@@ -37,11 +37,12 @@ function setup(s){const X=s.lifts,n=X.length,kept=X.filter(l=>l.kept),K=kept.len
 window.render=t=>{const {S,G,Z,M0,E,L}=PLAN,X=SPEC.lifts,mm=P(t,M0,.3);bg(t,1,mm,P(t,E-.08,.22));st('a',{display:t<M0+.5?'block':'none'});st('m',{display:t>=M0&&t<E+.12?'block':'none',opacity:1-P(t,E-.1,.18)});
  const k=t>=Z+1?2:t>=Z+.52?1:0,at=[-.6,Z+.46,Z+.94][k];if(window.HD!==k){words('t1',HS[k]);window.HD=k}rise('t1',t,at,k?.03:.04);st('t1',{opacity:1-P(t,M0,.2)});let nx=0,nk=0,fx=0,fo=0,fy=0;
  X.forEach((x,i)=>{const top=i==0?1:sp(t,S[i]-.18,.8,15),g=G[i];let dx=0;const dir=x.kept?1:-1;
-  if(i==L)dx=kf(t,[[Z+.4,[0]],[Z+.75,[-250]],[Z+1.1,[-265]],[Z+1.42,[150],io],[Z+1.7,[1300],x=>x*x]])[0];
+  // the fake-out hesitates: it only leans, so its words stay on screen
+  if(i==L)dx=kf(t,[[Z+.4,[0]],[Z+.75,[-70]],[Z+1.1,[-76]],[Z+1.42,[150],io],[Z+1.7,[1300],x=>x*x]])[0];
   else dx=kf(t,[[g-.18,[0]],[g+.12,[dir*190]],[g+.42,[dir*1300],x=>x*x]])[0];
   const en=i==0?(1-sp(t,-.36,.86,13))*1150:0,dep=i==0?0:1-top,show=t<g+1.4&&(i<2||t>=S[i-1]-.4);
-  st('c'+i,{display:show?'block':'none',transform:`translate(${dx}px,${dep*-44+Math.abs(dx)*.05+en}px) scale(${1-.07*dep}) rotate(${dx*.028+en*.012}deg)`,transformOrigin:'50% 120%',filter:dep>.02?`brightness(${1-.12*dep})`:'',opacity:i==1?cl((t-.12)*8):1});
-  const nl=cl((-dx-30)/110),yl=cl((dx-30)/110);st('n'+i,{opacity:nl,transform:`rotate(9deg) scale(${1.3-.3*nl})`});st('y'+i,{opacity:yl,transform:`rotate(-9deg) scale(${1.3-.3*yl})`});
+  st('c'+i,{display:show?'block':'none',transform:`translate(${dx}px,${dep*-44+Math.abs(dx)*.05+en}px) scale(${1-.07*dep}) rotate(${dx*(i==L&&dx<0?.055+.03*Math.sin(t*34)*cl((t-Z-.7)*5):.028)+en*.012}deg)`,transformOrigin:'50% 120%',filter:dep>.02?`brightness(${1-.12*dep})`:'',opacity:i==1?cl((t-.12)*8):1});
+  const nl=cl(i==L?(-dx-12)/45:(-dx-30)/110),yl=cl((dx-30)/110);st('n'+i,{opacity:nl,transform:`rotate(9deg) scale(${1.3-.3*nl})`});st('y'+i,{opacity:yl,transform:`rotate(-9deg) scale(${1.3-.3*yl})`});
   if(Math.abs(dx)>1&&Math.abs(dx)<1290){nx=Math.max(nx,nl);nk=Math.max(nk,yl)}
   const a0=i==L?Z+.2:g-.36,a1=i==L?Z+1.5:g+.2;if(t>a0&&t<a1+.15){fo=eo(P(t,a0,.15))*(1-P(t,a1,.15));fx=460+dx;fy=1275-Math.abs(dx)*.08}});
  st('deck',{opacity:t>M0-.35?1-P(t,M0,.2):1});st('fg',{opacity:fo,left:fx+'px',top:fy+'px'});

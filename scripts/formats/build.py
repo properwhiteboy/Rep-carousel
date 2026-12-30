@@ -82,6 +82,7 @@ VOICE = [old.VOICE_MIX, old.VOICE_SPEED, old.VOICE_PITCH, old.SPEED]   # REP's v
 
 class Problem(Exception): pass
 sha = lambda b: hashlib.sha256(b if isinstance(b, bytes) else b.encode()).hexdigest()
+count = lambda t: len(flat(t.replace('|', ' ')).split())
 flat = lambda t: re.sub(r'\s+', ' ', old.clean(t)).strip()
 
 
