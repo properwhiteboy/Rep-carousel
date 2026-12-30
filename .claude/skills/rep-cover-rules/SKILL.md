@@ -22,7 +22,7 @@ description: Rules for the [cover] slide and the Reel cover image (cover.jpg) of
   copy or use a typed non-breaking space, not ` | `, unless the owner wants a specific break.
 
 ## The Reel cover (cover.jpg, made by CI)
-- Made from the end of the animated Reel's hook scene, 1080x1920.
+- Old Reels: made from the end of the hook scene, 1080x1920. New Reels (rep-motion): the format's settled opening.
 - Instagram's profile grid shows the center 3:4 (y 240-1680). Title, accent and image must sit inside that
   crop, centered. Check by cropping and looking at it, not by trusting the maths.
 - Saved with Pillow, quality 95, subsampling 0 (like the TikTok JPGs).

@@ -13,12 +13,16 @@ Reel video. Everything runs in the browser; there is no backend and no build ste
 - Content rules live in `.claude/skills/` (load the ones that apply before writing anything):
   `rep-voice` (voice, brand, beliefs, how to ask the owner, anonymity), `rep-hooks`, `rep-slides`,
   `rep-cover-rules`, `rep-reel-rules` (voice.md format), `rep-caption-rules` (captions.md format),
-  `rep-weekly-workflow` (files, flow, which week a command means, local render).
+  `rep-weekly-workflow` (files, flow, which week a command means, local render), `rep-motion` (the five new Reel formats: which fits
+  which post, how they move, look and sound; load it whenever a Reel is written or changed), `reel-review` (scores the finished
+  video out of 100; `/ship` can't merge a Reel under 90).
 - Slash commands (also skills): `/week <monday>`, `/post <day>`, `/fix <day> <what>`, `/caption <day>`, `/ship <monday>`,
   `/hook-check <day>` (the owner's 7 hook, video, carousel and call-to-action checks, verdict per check),
   `/check <monday> [--after-ship]` (independent subagent checks every post against every skill plus numbers, endings,
   contradictions, images and privacy; `/week` can't say done and `/ship` can't merge until every check passes).
-- Ask the owner questions as tappable multiple choice (AskUserQuestion; if it's unavailable or denied, numbered text
+- Full auto (owner, Dec 30 2026): `/week`, `/post`, `/fix` and `/caption` don't ask the owner anything; limits in `rep-voice`.
+  Merging stays the owner's: only `/ship`, typed by them, does it.
+- When something does need the owner, ask as tappable multiple choice (AskUserQuestion; if it's unavailable or denied, numbered text
   options they can answer in one line). Direct, no fluff, pounds never kg, never call them a beginner.
 
 ## Privacy (non-negotiable)
@@ -186,6 +190,16 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   one, image with glow and slow zoom, progress bar top right; 1.6 s + 0.2 s per word, max 5 s) -> CTA scene (headline,
   body, image, action pill). Text sits on its own layer above the glow. A number keeps the next word on its line.
   Voiceover keys are the slide numbers in the post (`s2:`, `s3:` ...) plus `hook:` and `end:`.
+- New Reel formats (`scripts/formats/`, Dec 2026; runs after `animated-reel.py`): `weeks/<monday>.reels.md` lists the posts that get one.
+  `build.py` reads the post's lifts, reasons, pictures, sets and `[cta]` from the week file, films `<format>.js` (swipe, pick-one,
+  pick-two, notifications, chat) in Chromium frame by frame (`film.js`, page = `page.html` + `engine.js` + `base.css`), makes the sounds
+  (`sound.py`) and replaces `reel-final.mp4` and `cover.jpg`. Also writes `reel-plan.json` (every line, hit and cut with its time) and the
+  manifest fields `reelFormat`, `formatHash`, `formatWarnings`. Entry syntax: top of `build.py`. A post without an entry keeps the old Reel;
+  one with a mistake keeps it too and shows the reason in `reelWarnings`. Nothing typed into a template.
+  Reels stretch and squeeze themselves: each template returns `holds` (moments that can wait), so reading time and voice fit under 25 s.
+  `review.py <monday> [DAYS]` scores the finished videos (reel-review; needs `rapidocr-onnxruntime` and `pyspellchecker`); exit 1 under 90.
+  `tests/` has each format with 4, 6 and 8 lifts. Outside the render hash of older weeks: edit this folder, not `app.js`,
+  `index.html`, the two render scripts or `fonts/` (those re-render every older week).
 - Voiceover: `weeks/<monday>.voice.md` (same `=== DAY | slug ===` headers; lines `hook:`, one per tier letter, `end:`)
   makes the same script also write `reel-voiced.mp4` (manifest `voicedVideo` / `voicedSeconds`): Kokoro TTS, owner's
   voice pick "Deep 3" = 70% am_puck + 30% am_fenrir, speed 1.15, pitch x0.93. Each line starts 0.1 s into its scene and a

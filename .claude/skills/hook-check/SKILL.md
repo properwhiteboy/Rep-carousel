@@ -29,7 +29,8 @@ Load rep-voice, rep-hooks and rep-cover-rules first. This is a check: change not
 1. Resolve the week and day (rep-weekly-workflow). Read the post's block in `weeks/<monday>.txt`, its voice block
    and its caption.
 2. Render that post locally: `REP_FORCE=1 REP_ONLY=<DAY> node scripts/render-week.js <monday>` then
-   `REP_FORCE=1 REP_ONLY=<DAY> REP_FAKE_TTS=1 python3 scripts/animated-reel.py <monday>`.
+   `REP_FORCE=1 REP_ONLY=<DAY> REP_FAKE_TTS=1 python3 scripts/animated-reel.py <monday>`. A post in `weeks/<monday>.reels.md` then needs
+   `REP_ONLY=<DAY> python3 scripts/formats/build.py <monday>` too: that makes the Reel to judge.
 3. Build a timeline from the posted file: one frame per second of `reel-final.mp4`
    (`ffmpeg -i reel-final.mp4 -vf "fps=1,scale=240:-1,tile=8x4" -frames:v 1 <scratchpad>/tile.png`) and look at it.
    Write down which scene is on screen at each second. Also look at `slide-01.png` and `cover.jpg`, and put

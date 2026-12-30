@@ -64,10 +64,10 @@ function endInit(){const o=SPEC.end;document.body.insertAdjacentHTML('beforeend'
 <div class=h id=e1 style="top:226px;color:#2b2927;white-space:nowrap"></div><div class=h id=e2 style="font-weight:700;color:#4a4540;line-height:1.22;white-space:nowrap"></div>
 <div id=pill class=pill style="left:150px;width:740px;top:1385px;height:124px;line-height:122px;font-size:54px;font-weight:700;letter-spacing:-.02em;color:#fff"></div>
 <div id=tap class=abs style="left:740px;top:1388px;width:130px;height:130px;border-radius:50%;background:#ffffff66;border:5px solid #fff"></div></div>`);
- // The headline's own break stays when it ends a sentence; otherwise use the break that allows the biggest type.
+ // The headline's own break stays when it ends a sentence; otherwise use the break that allows the biggest type (its own break wins unless that costs over 20%).
  const own=o.headline.split(/\s*\|\s*/),ws=o.headline.replace(/\s*\|\s*/g,' ').split(/\s+/),opts=own.length>1&&/[.!?:]\**$/.test(own[0])?[o.headline]:[o.headline,...ws.slice(1).map((_,i)=>reBreak(ws,i+1))];
- let best=null;for(const h of opts){words('e1',h);st('e1',{fontSize:'100px'});const s=Math.min(118,100*SAFE_W/inkW($('e1')));if(!best||s>best[0]+.5)best=[s,h]}
- words('e1',best[1]);const s=fit('e1',Math.floor(best[0]),56),bottom=226+$('e1').scrollHeight;st('e2',{top:bottom+24+'px'});words('e2',o.body);fit('e2',58,44);
+ let best=null;for(const h of opts){words('e1',h);st('e1',{fontSize:'100px'});const s=Math.min(118,100*SAFE_W/inkW($('e1')))*(own.length>1&&h==o.headline?1.25:1);if(!best||s>best[0]+.5)best=[s,h]}
+ words('e1',best[1]);const s=fit('e1',Math.min(118,Math.floor(best[0])),56),bottom=226+$('e1').scrollHeight;st('e2',{top:bottom+24+'px'});words('e2',o.body);fit('e2',58,44);
  if(bottom+24+$('e2').scrollHeight>(o.wide?776:690))WARN.push('End card: the ending is too long, it touches REP.');
  $('pill').innerHTML=label(o.pill);fit('pill',54,36,660);$('pill').innerHTML=label(o.done);fit('pill',parseFloat($('pill').style.fontSize),36,660);o.text=[plain(best[1]),plain(o.body)]}
 // **runs** survive a new line break

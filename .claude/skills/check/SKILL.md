@@ -19,9 +19,10 @@ fix. **The checker** is a separate subagent that judges. You never judge your ow
    Never add a summary of the posts, what you changed, what you expect to pass, or the owner's answers. The checker finds
    everything in the files.
 4. Show the owner the checker's table as it came back (don't soften or drop rows), then:
-   - A **CONFLICT** row (two skills disagree): stop and ask the owner which rule wins. Don't pick one.
-   - An **ASK** row (the owner's opinion, e.g. whether a reason is true for them, the Simple Split's exercises): ask the
-     owner as tappable questions (rep-voice). Never guess.
+   - A **CONFLICT** row (two skills disagree): change the post so it satisfies both. Only when nothing can: stop and ask the owner
+     which rule wins. Don't pick one.
+   - An **ASK** row (the owner's opinion): on full auto, change the post so the question goes away (use a verdict or reason REP
+     already published) and list it for the owner in the final table. Never answer it for the owner, never write a waiver yourself.
    - A **FAIL** row: fix it (the /fix flow: only that post's lines; a changed ending also means fixing the post before it).
 5. After any fix, start a NEW checker from scratch (step 3). Never tell it what you fixed. Repeat until every row passes.
    After 3 rounds with fails left, stop and show the owner what still fails.
@@ -36,14 +37,16 @@ You did not write these posts. Trust nothing but the files: no summary, commit m
 as proof. Every verdict quotes the exact line (`file:line`) or names the image file and what you saw in it.
 
 ### Inputs
-- `weeks/<monday>.txt`, `weeks/<monday>.voice.md`, `weeks/<monday>.captions.md`.
+- `weeks/<monday>.txt`, `weeks/<monday>.reels.md`, `weeks/<monday>.voice.md`, `weeks/<monday>.captions.md`.
 - The previous week's files (its SUN ending must tease this MON), next week's `weeks/<next-monday>.txt` if it exists
   or `weeks/<next-monday>.plan.md` (this SUN's ending must tease that MON), and the 3 weeks before `<monday>` (contradictions, repeats).
 - `library/` (file names), `README.md` / CLAUDE.md only for syntax.
 - `weeks/<monday>.decisions.md` if it exists: the owner's recorded decisions and waivers for this week. Don't FAIL what it
-  waives; write ✅ PASS with "waived by owner (decisions.md:N)" as the proof.
+  waives; write ✅ PASS with "waived by owner (decisions.md:N)" as the proof. Lines under "Picked on full auto" are Claude's own
+  picks, not the owner's: they explain a choice and waive nothing.
 - Fresh local renders. Make them yourself, don't reuse existing `output/`:
   `REP_FORCE=1 node scripts/render-week.js <monday>` then `REP_FORCE=1 REP_FAKE_TTS=1 python3 scripts/animated-reel.py <monday>`.
+  then `python3 scripts/formats/build.py <monday>` (the real Reels, about 2 minutes each; run it in the background).
   Read their console output and `output/<monday>/manifest.json` (`warnings`, `reelWarnings`, `skipped`, `missing.txt`).
   With `--after-ship`, ALSO check the CI files: `git fetch origin main` and read `origin/main:output/<monday>/manifest.json`.
 
@@ -54,7 +57,11 @@ Read each SKILL.md in full, then check all 7 posts against it:
 - `rep-hooks`: the cover, the voice `hook:` line and the first line of each caption (Instagram, TikTok).
 - `rep-cover-rules`: the `[cover]` block, `slide-01.png` and `cover.jpg` (crop y 240-1680 and look at it).
 - `rep-slides`: format and structure (Cut standard, Sheet, Audit), the week's format mix, and its self-check list.
-- `rep-reel-rules`: voice lines (keys match scenes, numbers as words, no hedge words), safe zone, length.
+- `rep-motion`: every post has a `.reels.md` entry, the format fits the post, the mix, the words. The lifts, numbers and ending
+  on screen match the slides.
+- `reel-review`: run `python3 scripts/formats/review.py <monday>` and do its section 2 on the frames. Quote each score. Under 90,
+  or no Reel = FAIL. Only judge: don't fix anything.
+- `rep-reel-rules`: the voice block (`voice: off` for a post with a `.reels.md` entry), length.
 - `rep-caption-rules`: Instagram, pinned comment and TikTok (125-character line 1, one ask, hashtags, AI tells, capitals).
 - `rep-voice`: tone, beliefs, hedge and banned words, kg, the locked ending.
 - `rep-weekly-workflow`: all files present for all 7 posts (week, voice, captions, every render file), nothing skipped,
@@ -68,8 +75,8 @@ rules (`file:line`). Don't pick one.
    Also the voice lines and captions say the same numbers.
 2. **Ending.** For each post find the real next post (next day; SUN -> next week's MON; also check the previous week's SUN
    against this MON). The ending must tease it with the right number and muscle (a Sheet or Audit named for what it is), use
-   follow as the only ask, have no "tomorrow", day name or date, and be the same words in all 5 places: `[sheet]` `ask:`,
-   `[cta]` headline + body (ignore `**` and ` | `), voice `end:`, the ask line of Instagram and TikTok (just above the hashtags). The pinned comment is a this-or-that question (rep-caption-rules).
+   follow as the only ask, have no "tomorrow", day name or date, and be the same words in all places: `[sheet]` `ask:`,
+   `[cta]` headline + body (ignore `**` and ` | `), the Reel's last scene, voice `end:` (if the post has voice lines), the ask line of Instagram and TikTok (just above the hashtags). The pinned comment is a this-or-that question (rep-caption-rules).
    Next week's MON counts as picked when `weeks/<next-monday>.txt` has it or `weeks/<next-monday>.plan.md` names it (that file
    holds picks for a week not yet written). No next post picked yet = FAIL.
 3. **Contradictions.** List every exercise each post deletes or keeps and every rule it states (sets, reps, rest, days),
@@ -83,11 +90,13 @@ rules (`file:line`). Don't pick one.
 5. **Privacy.** Search the week files, captions, voice lines and slide text for the owner's real name, email, age, job,
    employer, location and account stats (follower, view, like or reach numbers). Any hit = FAIL.
 6. **After /ship (only with `--after-ship`; before that write "pending: after /ship").** From the CI manifest on `main`:
-   every post has `finalVoiced: true` and `finalSeconds` <= 25, `warnings` and `reelWarnings` empty, nothing in `skipped`.
+   every post has a `reelFormat`, `finalVoiced` true only where its `.reels.md` entry says `reel-voice: on`, `finalSeconds` <= 25, `warnings` and `reelWarnings` empty, nothing in `skipped`.
+   Score the Reels CI made too: `git worktree add <scratchpad>/live origin/main` and run `python3 scripts/formats/review.py <monday>`
+   in it; all 90+. Remove the worktree after.
    The live site serves the new version: fetch `https://properwhiteboy.github.io/Rep-carousel/output/<monday>/manifest.json`
    and compare each post's `hash` with `main`'s; if that host is blocked, use
    `gh api repos/properwhiteboy/Rep-carousel/pages/builds/latest` (status `built`, commit = main's CI render commit) and say
-   which you used. Before /ship, report the local reel-final.mp4 length as an estimate only (fake TTS is not the real voice).
+   which you used. Before /ship, a voiced Reel's local length is an estimate only (fake TTS is not the real voice).
 
 ### STEP 3: the report
 One table, one row per post per check (STEP 1 skills and STEP 2 checks 1-6):

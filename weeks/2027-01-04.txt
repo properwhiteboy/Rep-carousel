@@ -1,0 +1,293 @@
+=== MON | challenge-day-one ===
+[cover]
+title: Your 8 weeks start here.
+accent: Day 1 is 12 sets.
+sub: (your old upper day had 28)
+fit: hero
+image: rep-one-finger-barbell
+---
+[sheet]
+label: The rules
+headline: Same lifts. **8 weeks.**
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Run it: 2x a week
+- Hit 10 on both sets: Add weight
+- New program in week 3: DELETED
+---
+[sheet]
+label: The workout
+headline: The whole **upper day**
+- Incline DB press: 2 x 6-10
+- Chest-supported row: 2 x 6-10
+- Lat pulldown: 2 x 6-10
+- Lateral raise: 2 x 6-10
+- Preacher curl: 2 x 6-10
+- Overhead extension: 2 x 6-10
+ask: Next: I delete **4 of your glute lifts.** Follow before your next leg day.
+---
+[cta]
+headline: Next: I delete | **4 of your glute lifts.**
+body: Follow before your next leg day.
+action: Follow
+fit: hero
+image: rep-thumbs-up
+
+=== TUE | glutes-four-too-many ===
+[cover]
+title: Your glute day has 4 extra lifts.
+accent: Hip abduction is out.
+sub: (the famous ones go too)
+fit: hero
+image: hip-abduction
+---
+[cut]
+verdict: deleted
+headline: Feels like glutes. **Deleted.**
+- Hip abduction: It trains the small one on the side
+- Walking lunge: Your balance quits before your glutes
+image: hip-abduction, walking-lunge
+---
+[cut]
+verdict: deleted
+headline: Famous lifts. **Not needed.**
+- Back squat: Balance gives out. Glutes still fresh.
+- Deadlift: Your lower back quits before your glutes
+image: back-squat, conventional-deadlift
+---
+[cut]
+verdict: kept
+headline: These 2 **stay**
+- Leg press: Feet high. Go deep. Add 5 lb.
+- Hip thrust: Glutes do the work. Easy to load.
+image: leg-press, hip-thrust
+---
+[sheet]
+label: How to run it
+headline: 4 sets. **Glutes done.**
+- Hip thrust: 2 x 6-10
+- Leg press: 2 x 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Every week: 2 times
+- Hit 10 on both sets: Add weight
+ask: Next: I delete **3 of your calf lifts.** Follow before your next leg day.
+---
+[cta]
+headline: Next: I delete | **3 of your calf lifts.**
+body: Follow before your next leg day.
+action: Follow
+fit: hero
+image: rep-two-fingers-box
+
+=== WED | calves-three-too-many ===
+[cover]
+title: Your calf workout has 3 extra lifts.
+accent: Seated raises go first.
+sub: (only 1 stays)
+fit: hero
+image: rep-calf-point
+---
+[cut]
+verdict: deleted
+headline: Sitting skips the | **calf you can see**
+- Seated calf raise: Bent knees turn the big calf off
+- Floor calf raise: No stretch. Tiny range.
+image: seated-calf-raise, floor-calf-raise
+---
+[cut]
+verdict: deleted
+headline: One more **gone**
+- Single-leg calf raise: Your balance quits before your calf
+image: single-leg-db-calf-raise
+---
+[cut]
+verdict: kept
+headline: Only 1 **stays**
+- Standing calf raise: Straight knees. Deep stretch. Add 5 lb.
+image: standing-calf-raise
+---
+[sheet]
+label: How to run it
+headline: 2 sets. **Calves done.**
+- Standing calf raise: 2 x 6-10
+- At the bottom: Pause in the stretch
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Every week: 2 times
+- Hit 10 on both sets: Add weight
+ask: Next: I delete **3 of your ab lifts.** Follow before your next ab day.
+---
+[cta]
+headline: Next: I delete | **3 of your ab lifts.**
+body: Follow before your next ab day.
+action: Follow
+fit: hero
+image: rep-stop-hand
+
+=== THU | abs-crunches-out ===
+[cover]
+title: Your ab day has 3 extra lifts.
+accent: Crunches go first.
+sub: (100 a day won't save them)
+fit: hero
+image: crunch
+---
+[cut]
+verdict: deleted
+headline: You feel it. **Still deleted.**
+- Floor crunch: Gets easy in 2 weeks
+- Dead bug: Great warm-up. Weak builder.
+image: crunch, dead-bug
+---
+[cut]
+verdict: deleted
+headline: One more **gone**
+- Ab wheel: Brutal, but hard to add weight
+image: ab-wheel-rollout
+---
+[cut]
+verdict: kept
+headline: Abs grow like | **every other muscle**
+- Cable crunch: Add 5 lb. Try that on the floor.
+- Hanging leg raise: Curl your hips up, not just legs
+image: cable-crunch, hanging-leg-raise
+---
+[sheet]
+label: How to run it
+headline: 4 sets. **Abs done.**
+- Cable crunch: 2 x 6-10
+- Hanging leg raise: 2 x 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Every week: 2 times
+- Hit 10 on both sets: Add weight
+ask: Next: your whole body **in 30 minutes.** Follow before your next busy day.
+---
+[cta]
+headline: Next: your whole body | **in 30 minutes.**
+body: Follow before | your next busy day.
+action: Follow
+fit: hero
+image: rep-side-pose
+
+=== FRI | thirty-minute-workout ===
+[cover]
+title: Only 30 minutes to train?
+accent: Do these 8 sets.
+sub: (the other 16 were filler)
+fit: hero
+image: rep-rest-timer
+---
+[sheet]
+label: The rules
+headline: Short on time. **Not on effort.**
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Run it: 2x a week
+- Hit 10 on both sets: Add weight
+- Scrolling between sets: DELETED
+---
+[sheet]
+label: The workout
+headline: 30 minutes. **Whole body.**
+- Leg press: 2 x 6-10
+- Incline DB press: 2 x 6-10
+- Lat pulldown: 2 x 6-10
+- Seated leg curl: 2 x 6-10
+ask: Next: I delete **4 of your curls.** Follow before your next arm day.
+---
+[cta]
+headline: Next: I delete | **4 of your curls.**
+body: Follow before your next arm day.
+action: Follow
+fit: hero
+image: rep-checking-watch
+
+=== SAT | curls-four-too-many ===
+[cover]
+title: Your arm day has 4 extra curls.
+accent: Spider curls go first.
+sub: (only 2 stay)
+fit: hero
+image: spider-curl
+---
+[cut]
+verdict: deleted
+headline: Looks smart. **Still deleted.**
+- Spider curl: Great squeeze. No stretch.
+- Reverse curl: Your forearms quit before your biceps
+image: spider-curl, reverse-curl
+---
+[cut]
+verdict: deleted
+headline: Good lifts. **Not needed.**
+- Cable curl: Bayesian is the same cable, more stretch
+- Incline curl: One stretched curl is enough
+image: cable-curl, incline-db-curl
+---
+[cut]
+verdict: kept
+headline: Only 2 **stay**
+- Preacher curl: Arm pinned. No swinging. Big stretch.
+- Bayesian curl: The cable pulls hardest at the stretch
+image: preacher-curl, bayesian-curl
+---
+[sheet]
+label: How to run it
+headline: 4 sets. **Biceps done.**
+- Preacher curl: 2 x 6-10
+- Bayesian curl: 2 x 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Every week: 2 times
+- Hit 10 on both sets: Add weight
+ask: Next: I audit **a 6-lift pull day.** Follow before your next pull day.
+---
+[cta]
+headline: Next: I audit | **a 6-lift pull day.**
+body: Follow before your next pull day.
+action: Follow
+fit: hero
+image: rep-one-finger
+
+=== SUN | pull-day-audit ===
+[cover]
+title: Your 6-lift pull day?
+accent: Shrugs are out.
+sub: (only 4 lifts survive)
+fit: hero
+image: rep-audit-barbell
+---
+[sheet]
+label: Workout audit #4: a classic
+headline: The 6-lift **pull day**
+- Lat pulldown: KEPT
+- Chest-supported row: KEPT
+- Reverse pec deck: KEPT
+- Preacher curl: KEPT
+- Dumbbell shrug: DELETED
+- Straight-arm pulldown: DELETED
+---
+[explainer]
+headline: Your row **already works your traps.**
+corner: center
+image: rep-holding-paper
+---
+[sheet]
+label: What's left
+headline: 4 lifts. **8 sets.**
+- Lat pulldown: 2 x 6-10
+- Chest-supported row: 2 x 6-10
+- Reverse pec deck: 2 x 6-10
+- Preacher curl: 2 x 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+ask: Next: I delete **3 of your push day lifts.** Follow before your next push day.
+---
+[cta]
+headline: Next: I delete | **3 of your push day lifts.**
+body: Follow before | your next push day.
+action: Follow
+fit: hero
+image: rep-clipboard

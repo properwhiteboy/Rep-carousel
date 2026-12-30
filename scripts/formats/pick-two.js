@@ -16,7 +16,8 @@ function setup(s){const B=window.B=BOARD(s.lifts.length),n=s.rows.length,pitch=M
  tiles('board',s.lifts,B,false);words('t1',s.hook);const z=fit('t1',B.h>350?134:122,70);st('t2',{top:226+z*1.04+18+'px'});lineInit('t2',PLAN.lines,66,B.top-12-(244+z*1.04));
  words('w1',s.left);fit('w1',170,90);words('w2',s.tagline);fit('w2',66,44);
  $('rows').innerHTML=s.rows.map((r,i)=>`<div class=card id=r${i} style="left:80px;top:${540+i*pitch}px;width:880px;height:${h}px;border-radius:${Math.min(54,h/2)}px;${r.rest?'background:#ffffff33;box-shadow:inset 0 0 0 3px #ffffff66;color:#fff':''}"><div class=abs id=ra${i} style="left:52px;line-height:${h-4}px;color:${r.rest?'#fff':'#C9600F'};font-weight:800;white-space:nowrap">${esc(r.name)}</div><div class=abs id=rb${i} style="right:52px;line-height:${h-4}px;white-space:nowrap">${esc(r.value)}</div></div>`).join('');
- const a=Math.min(...s.rows.map((_,i)=>fit('ra'+i,54,34,330))),b=Math.min(...s.rows.map((_,i)=>fit('rb'+i,56,34,Math.min(560,740-inkW($('ra'+i))))));s.rows.forEach((_,i)=>{st('ra'+i,{fontSize:a+'px'});st('rb'+i,{fontSize:b+'px'})})}
+ // long names (lifts) take the room short values leave
+ const a=Math.min(...s.rows.map((_,i)=>{st('rb'+i,{fontSize:'44px'});return fit('ra'+i,54,34,Math.max(330,740-inkW($('rb'+i))))})),b=Math.min(...s.rows.map((_,i)=>fit('rb'+i,56,34,Math.min(560,740-inkW($('ra'+i))))));s.rows.forEach((_,i)=>{st('ra'+i,{fontSize:a+'px'});st('rb'+i,{fontSize:b+'px'})})}
 
 window.render=t=>{const {cut,EX,E}=PLAN,X=SPEC.lifts,n=X.length,w=P(t,EX,.35);bg(t,w,1-w,P(t,E-.08,.22));
  st('q',{display:t<EX+.6?'block':'none'});st('win',{display:t>=EX&&t<E+.1?'block':'none',opacity:1-P(t,E-.12,.18)});

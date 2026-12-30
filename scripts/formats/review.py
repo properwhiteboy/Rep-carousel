@@ -41,6 +41,13 @@ def read(frame):
         x, y = [p[0]*1.5 for p in b], [p[1]*1.5 for p in b]; out.append((min(x), min(y), max(x), max(y), text, float(conf)))
     return sorted(out, key=lambda o: (round((o[1] + o[3])/80), o[0]))
 
+def ink(frame, o):
+    """The letters' own edges: the reader's boxes are up to 25 px too big. Coordinates are 1080 x 1920, the frame is 720 x 1280."""
+    x0, y0, x1, y1 = [max(0, int(v/1.5)) for v in o[:4]]; g = frame[y0:y1+1, x0:x1+1].astype(np.int16).mean(2)
+    if min(g.shape) < 4: return o[:4]
+    e = np.abs(np.diff(g, axis=1))[:-1] + np.abs(np.diff(g, axis=0))[:, :-1] > 60; r, c = np.flatnonzero(e.sum(1) > 1), np.flatnonzero(e.sum(0) > 1)
+    return [(x0 + c[0])*1.5, (y0 + r[0])*1.5, (x0 + c[-1] + 1)*1.5, (y0 + r[-1] + 1)*1.5] if len(r) and len(c) else o[:4]
+
 def norm(s):
     s = re.sub(r'[^a-z0-9]', '', build.old.clean(str(s)).replace('**', '').lower())
     return s.translate(str.maketrans('il|o', '1110'))
@@ -131,6 +138,7 @@ def review(folder, spec=None):
             key = norm(o[4])
             if len(key) < 3 or o[5] < .8 or key in told: continue
             if not all(any(abs(o[0] - q[0]) < 8 and abs(o[1] - q[1]) < 8 and norm(q[4]) == key for q in seen[i+j]) for j in range(1, 5)): continue
+            if o[0] < SAFE[0] or o[1] < SAFE[1] or o[2] > SAFE[2] or o[3] > SAFE[3]: o = (*ink(big[i], o), *o[4:])
             side = [s for s, x in zip(('left', 'top', 'right', 'bottom'), (o[0] < SAFE[0], o[1] < SAFE[1], o[2] > SAFE[2], o[3] > SAFE[3])) if x]
             if side: told.add(key); bad('safe zone', 5, at(i), f'"{o[4]}" is too far {" and ".join(side)} (x {o[0]:.0f}-{o[2]:.0f}, y {o[1]:.0f}-{o[3]:.0f}).', True)
     for w in plan['warnings']: bad('safe zone', 11, 0, w, True)

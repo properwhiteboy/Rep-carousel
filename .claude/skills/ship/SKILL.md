@@ -14,6 +14,9 @@ The owner typing /ship is the approval to open the PR and merge it into `main` (
    if there are any. Discard the local renders. Make sure no `output/` file and nothing private is staged
    (rep-voice privacy rules): `git status --short` must only show `weeks/` (plus any repo change the owner asked for).
    Then run `/check <monday>`; if the latest run has any FAIL, CONFLICT or open ASK row, stop and don't merge.
+   **Reel gate:** before discarding the renders, run `python3 scripts/formats/build.py <monday>` and
+   `python3 scripts/formats/review.py <monday>` (reel-review). It exits with an error when any Reel scores under 90 or is missing.
+   Then don't merge, whatever the owner's answer to a warning was: fix it with reel-review first.
 2. Commit and push the working branch (`git push -u origin <branch>`, retry network errors up to 4 times).
 3. Open a PR into `main` with `gh api repos/properwhiteboy/Rep-carousel/pulls -f title=... -f head=<branch> -f base=main -f body=...`
    (body: the 7 posts with day, format and cover sentence, and how it was checked; end with the PR footer
@@ -25,10 +28,10 @@ The owner typing /ship is the approval to open the PR and merge it into `main` (
    the failed job's log (`gh api repos/.../actions/jobs/<id>/logs`), fix, and ship again.
 5. Then wait for the Pages deploy and fetch
    `https://properwhiteboy.github.io/Rep-carousel/output/<monday>/manifest.json`.
-6. Report one line per post: day, slug, ready files (reel-final.mp4, cover.jpg, N TikTok JPGs, caption)
-   and every warning from the manifest (no voiceover, no caption, shortened text, skipped posts and why).
+6. Report one line per post: day, slug, ready files (reel-final.mp4, cover.jpg, N TikTok JPGs, caption), the Reel's format, seconds and score,
+   and every warning from the manifest (Reel not made, no caption, shortened text, skipped posts and why).
    Link REP Master for the week: `https://properwhiteboy.github.io/Rep-carousel/master/#/week/<monday>`.
-   Then run `/check <monday> --after-ship` (real-voice Reels 25 s or less, zero warnings, live site has the new version).
+   Then run `/check <monday> --after-ship` (the Reels CI made are 25 s or less and score 90+, zero warnings, live site has the new version).
    The week is only shipped when that passes.
 7. If the branch's PR is merged, the next work restarts the branch from the latest `main` (see the session's
    git rules).
