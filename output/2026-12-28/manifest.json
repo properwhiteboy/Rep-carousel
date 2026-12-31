@@ -271,6 +271,57 @@
       "formatWarnings": []
     },
     {
+      "day": "THU",
+      "date": "2026-12-31",
+      "slug": "push-day-wrong-exercises",
+      "folder": "output/2026-12-28/thu-push-day-wrong-exercises/",
+      "hash": "c6c08e4705e49549cd9e696326f4535bc20a70ad4c2e301356c6134e880e3c16",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/reel-05.jpg"
+        }
+      ],
+      "tiktokOnly": true,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/thu-push-day-wrong-exercises/caption.md",
+      "captions": {
+        "tiktok": "You're training push day with the wrong exercises 💀\nMachine dips and the machine shoulder press stay.\nNext: your whole leg day in 10 sets, on one slide. Follow before your next leg day.\n#gymtok #pushday #dips #overheadpress #gymtips"
+      },
+      "reelWarnings": []
+    },
+    {
       "day": "FRI",
       "date": "2027-01-01",
       "slug": "leg-day-ten-sets",
@@ -326,6 +377,64 @@
       "reelFormat": "notifications",
       "formatHash": "f67e3bd7c192061c23ec495acda41809cd77a46140b44f1237f54c797bcf41cc",
       "formatWarnings": []
+    },
+    {
+      "day": "FRI",
+      "date": "2027-01-01",
+      "slug": "building-workout-wrong-exercises",
+      "folder": "output/2026-12-28/fri-building-workout-wrong-exercises/",
+      "hash": "ada8b86b6b6d93a23059e34b6cba6deee68adea67de360e32d29fbfaffff268c",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/reel-05.jpg"
+        },
+        {
+          "n": 6,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/slide-06.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/reel-06.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/reel-06.jpg"
+        }
+      ],
+      "tiktokOnly": true,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/fri-building-workout-wrong-exercises/caption.md",
+      "captions": {
+        "tiktok": "You're building your workout with the wrong exercises 👀\nRun every lift through these 4 questions.\nNext: I delete 4 of your chest lifts. Follow before your next chest day.\n#gymtok #workoutplan #gymtips #workoutroutine #liftingtips"
+      },
+      "reelWarnings": []
     },
     {
       "day": "SAT",
@@ -399,6 +508,57 @@
       "formatWarnings": []
     },
     {
+      "day": "SAT",
+      "date": "2027-01-02",
+      "slug": "hamstrings-two-too-many",
+      "folder": "output/2026-12-28/sat-hamstrings-two-too-many/",
+      "hash": "43177b992817a5a21c3ca225e6dd27c2dda16a1f7d98b0c79f4b188208623a44",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "cut",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/reel-05.jpg"
+        }
+      ],
+      "tiktokOnly": true,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sat-hamstrings-two-too-many/caption.md",
+      "captions": {
+        "tiktok": "Your hamstring day has 2 exercises too many 💀\nSeated leg curls and Romanian deadlifts stay.\nNext: I audit a 6-day plan and delete 2 days. Follow before your next workout.\n#gymtok #hamstrings #legday #legcurl #gymtips"
+      },
+      "reelWarnings": []
+    },
+    {
       "day": "SUN",
       "date": "2027-01-03",
       "slug": "six-day-plan-audit",
@@ -461,6 +621,57 @@
       "reelFormat": "pick-two",
       "formatHash": "a3c8e7875d7f84e1971825caab0dd1593d87bb2848d28876fdafe4c230adcbf4",
       "formatWarnings": []
+    },
+    {
+      "day": "SUN",
+      "date": "2027-01-03",
+      "slug": "you-keep-quitting",
+      "folder": "output/2026-12-28/sun-you-keep-quitting/",
+      "hash": "ef5597eef08879ae75940cfae5fd5f893ed57513d5f0fdb28a47e91e34a8b05d",
+      "slides": [
+        {
+          "n": 1,
+          "type": "cover",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/slide-01.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/reel-01.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/reel-01.jpg"
+        },
+        {
+          "n": 2,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/slide-02.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/reel-02.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/reel-02.jpg"
+        },
+        {
+          "n": 3,
+          "type": "explainer",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/slide-03.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/reel-03.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/reel-03.jpg"
+        },
+        {
+          "n": 4,
+          "type": "sheet",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/slide-04.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/reel-04.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/reel-04.jpg"
+        },
+        {
+          "n": 5,
+          "type": "cta",
+          "png": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/slide-05.png",
+          "reel": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/reel-05.png",
+          "reelJpg": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/reel-05.jpg"
+        }
+      ],
+      "tiktokOnly": true,
+      "warnings": [],
+      "caption": "https://properwhiteboy.github.io/Rep-carousel/output/2026-12-28/sun-you-keep-quitting/caption.md",
+      "captions": {
+        "tiktok": "Your program isn't broken. You keep quitting it 👀\nStay on one for 8 weeks and write down every weight.\nNext: your whole upper day on one slide. Follow before your next upper day.\n#gymtok #workoutplan #progressiveoverload #gymtips #gymmotivation"
+      },
+      "reelWarnings": []
     }
   ],
   "skipped": []

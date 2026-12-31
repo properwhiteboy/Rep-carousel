@@ -141,6 +141,10 @@
       "bytes": 1793888
     },
     {
+      "file": "good-morning.png",
+      "bytes": 636048
+    },
+    {
       "file": "hammer-curl.png.PNG",
       "bytes": 1196626
     },
@@ -191,6 +195,14 @@
     {
       "file": "liquid-creatine.png",
       "bytes": 1353767
+    },
+    {
+      "file": "lying-leg-curl.png",
+      "bytes": 1291146
+    },
+    {
+      "file": "overhead-press.png",
+      "bytes": 909466
     },
     {
       "file": "plank.png",
@@ -281,6 +293,10 @@
       "bytes": 1682727
     },
     {
+      "file": "rep-crosses-out-list.png",
+      "bytes": 1196421
+    },
+    {
       "file": "rep-drags-bench.png",
       "bytes": 1017265
     },
@@ -325,6 +341,10 @@
       "bytes": 731045
     },
     {
+      "file": "rep-program-pile.png",
+      "bytes": 1348851
+    },
+    {
       "file": "rep-pulldown-side-eye.png",
       "bytes": 1639822
     },
@@ -349,6 +369,10 @@
       "bytes": 1197239
     },
     {
+      "file": "rep-shoves-dip-bars.png",
+      "bytes": 920078
+    },
+    {
       "file": "rep-side-pose.png",
       "bytes": 1357052
     },
@@ -363,6 +387,10 @@
     {
       "file": "rep-stop-hand.PNG",
       "bytes": 1335986
+    },
+    {
+      "file": "rep-tapes-off-leg-curl.png",
+      "bytes": 1124800
     },
     {
       "file": "rep-theanine.PNG",
@@ -395,6 +423,10 @@
     {
       "file": "reverse-pec-deck.png",
       "bytes": 1484868
+    },
+    {
+      "file": "romanian-deadlift.png",
+      "bytes": 941084
     },
     {
       "file": "rope-pushdown.png.PNG",
