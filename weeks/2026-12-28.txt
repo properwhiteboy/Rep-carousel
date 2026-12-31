@@ -181,7 +181,7 @@ image: rep-shoves-dip-bars
 ---
 [cut]
 verdict: deleted
-headline: Gym classics. **Deleted.**
+headline: Old favorites. **Both gone.**
 - Dips: Hard to add 5 lb each week
 - Overhead press: Your balance quits first
 image: dips, overhead-press
@@ -265,10 +265,12 @@ headline: Same job **twice**
 - Straight-arm pulldown: You already did lat pulldowns
 image: straight-arm-pulldown
 ---
-[explainer]
-headline: Hate a lift? | **Pick one you like.**
-corner: center
-image: rep-checking-watch
+[cut]
+verdict: kept
+headline: These 2 **pass**
+- Lat pulldown: Pick the weight. Add 5 lb.
+- Incline DB press: Your chest gives out first. Good.
+image: lat-pulldown, incline-db-press
 ---
 [sheet]
 label: The checklist
