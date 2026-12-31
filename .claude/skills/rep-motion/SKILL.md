@@ -19,6 +19,7 @@ Look at what the post does, not at what's easy.
 | Exactly 2 go (Sunday audit) | `pick-two` | 4 to 8 lifts or days |
 | A whole workout on one sheet | `notifications` | 3 to 8 lifts, 6 to 12 messages |
 
+- Only a day's 1st post gets a Reel. Never write an entry for a 2nd post (TikTok only).
 - Never the same format two days in a row, and at most 2 of each in a week.
 - A post that only partly fits: use `options:` to show just the lifts the format needs (THU back, 2026-12-28).
 - `chat` also needs a `[sheet]` with sets, because the ring counts them.
@@ -70,8 +71,8 @@ Look at what the post does, not at what's easy.
 - Voiced Reels need Instagram's AI label. REP Master says so.
 
 ## 7. Changing a template
-- Change `scripts/formats/<format>.js`, never `app.js`, `index.html`, `scripts/render-week.js`, `scripts/animated-reel.py` or
-  `fonts/`: those re-render every older week.
+- Change `scripts/formats/<format>.js`, never `app.js`, `index.html` or `fonts/`: those re-render every older week.
+  `scripts/render-week.js` and `scripts/animated-reel.py` don't (`CODE_PINS`, CLAUDE.md).
 - A template change re-renders every post that uses it. Look at `scripts/formats/tests/` with 4, 6 and 8 lifts first:
   `REP_STILLS=0,3,6,cover python3 scripts/formats/build.py --try <week.txt> <reels.md> <DAY> <folder>` writes stills in seconds.
 - Then run `reel-review`. A Reel isn't done until it scores 90+.

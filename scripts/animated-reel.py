@@ -861,7 +861,7 @@ def caption_parts(block):
 
 def main(weeks):
     wdir = os.path.join(ROOT, 'weeks'); force = bool(os.environ.get('REP_FORCE'))
-    only = [d for d in re.split(r'[\s,]+', os.environ.get('REP_ONLY', '').upper()) if d]   # REP_ONLY=MON,TUE (as render-week.js)
+    only = [d for d in re.split(r'[\s,]+', os.environ.get('REP_ONLY', '').upper()) if d]   # REP_ONLY=MON,TUE (as render-week.js; the 2nd post of a day has no Reel)
     if not weeks: weeks = sorted(f[:-4] for f in os.listdir(wdir) if f.endswith('.txt'))
     for week in weeks:
         wf, od = os.path.join(wdir, week + '.txt'), os.path.join(OUT, week)
@@ -887,12 +887,16 @@ def main(weeks):
                 keys = [k for k, _, _ in reel.scenes()]
                 extra = [k for k in lines if k not in keys]
                 if extra: warn.append(f"Voice lines with no scene in this Reel (not spoken): {', '.join(extra)}. Scenes: {', '.join(keys)}.")
+            second = bool(entry.get('tiktokOnly'))   # the day's 2nd post: slides and TikTok caption, no Reel, voice or Instagram
+            if second:
+                warn = []
+                if (post['day'], post['slug']) in side_blocks(week, 'reels.md'): warn.append(f'This is a TikTok-only post: take it out of weeks/{week}.reels.md.')
             cap = captions.get((post['day'], post['slug']))
             cap_file = os.path.join(pdir, 'caption.md')
             if cap:
                 with open(cap_file, 'w', encoding='utf-8') as f: f.write(f"# {post['day']} | {post['slug']}\n\n{cap}\n")
                 entry['caption'] = url('caption.md'); entry['captions'] = caption_parts(cap)
-                miss = [k for k, _ in CAPTION_PARTS if not entry['captions'].get(k)]
+                miss = [k for k, _ in CAPTION_PARTS if not entry['captions'].get(k) and (k == 'tiktok' or not second)]
                 if miss: warn.append(f"Caption is missing: {', '.join(miss)} (weeks/{week}.captions.md).")
             else:
                 if os.path.exists(cap_file): os.remove(cap_file)
@@ -901,6 +905,7 @@ def main(weeks):
             entry['reelWarnings'] = warn
             for w in warn: print(f"{tag}: {w}")
 
+            if second: continue
             done = all(os.path.exists(os.path.join(pdir, f)) for f in ('reel-final.mp4', 'cover.jpg'))
             if reel is None or (only and post['day'] not in only) or (not force and entry.get('reelHash') == entry.get('hash') and done): continue
             secs = render(reel, os.path.join(pdir, 'reel-animated.mp4'))

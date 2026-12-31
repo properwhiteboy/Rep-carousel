@@ -92,10 +92,17 @@ main { max-width: 640px; margin: 0 auto; padding: 12px 14px; }
 .chip.s-rendering { background: #FCE6D2; color: var(--warn); }
 .chip.s-rendered { background: var(--charcoal); color: #fff; }
 .chip.s-scheduled { background: var(--orange-2); color: var(--black); }
+.chip.s-part { background: #FCE6D2; color: var(--warn); }
 .chip.s-posted { background: var(--orange); color: #fff; }
 .chip.warn { background: #FBE3CF; color: var(--warn); }
 .chip.fail { background: #F6D2C9; color: #8C2A14; }
 .chev { color: var(--gray); font-size: 24px; padding-right: 4px; }
+
+/* ---------- two posts on one day ---------- */
+.ord { display: inline-block; padding: 2px 8px; border-radius: 99px; background: var(--charcoal); color: #fff; font: 700 12px/1.4 "Inter", sans-serif; text-transform: none; vertical-align: 2px; }
+.pair { margin-bottom: 10px; }
+.pair a { flex: 1; min-height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 14px; }
+.pair a.on { background: var(--card); box-shadow: 0 1px 2px rgba(0,0,0,.08); color: var(--orange); }
 
 /* ---------- post ---------- */
 .daypick { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 8px; scrollbar-width: none; }
@@ -143,6 +150,10 @@ input.t:focus, textarea.t:focus { outline: none; border-color: var(--orange); }
 .slot.none { opacity: .4; }
 .slot input[type=time] { width: 100%; border: 0; background: none; font-size: 17px; font-weight: 700; min-height: 32px; padding: 0; }
 .slot .st { font-size: 11px; font-weight: 700; color: var(--gray); }
+.cal a.d { text-decoration: none; }
+.cal a.d .ord { align-self: flex-start; margin-top: 3px; vertical-align: 0; }
+.slot2 { display: flex; align-items: center; min-width: 0; padding: 6px 4px; font-size: 13px; font-weight: 600; line-height: 1.25; text-decoration: none; }
+.gap { grid-column: 1 / -1; padding: 8px 12px; border-radius: 12px; background: #FBE3CF; color: #6E3507; font-size: 13px; font-weight: 600; }
 .slot.posted { border-color: var(--orange); }
 
 /* ---------- library ---------- */

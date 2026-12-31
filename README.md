@@ -104,6 +104,9 @@ Write a week of posts as text, push, and GitHub renders everything; the editor a
    `weeks/<monday>.captions.md` the Instagram caption, pinned comment and TikTok caption for each post (same
    `=== MON | slug ===` headers; sections `## Instagram`, `## Pinned comment`, `## TikTok`).
 
+   Two posts on one day: write two headers with the same day, in posting order (two at most). The 2nd one is TikTok only: slides and a
+   `## TikTok` caption, no Reel, voice or Instagram caption.
+
 7. **Reels**: `weeks/<monday>.reels.md` picks a Reel format per post (`swipe`, `pick-one`, `pick-two`, `notifications`, `chat`) and
    holds the few words only the Reel has; the lifts, reasons and ending come from the week file. Add `reel-voice: on` to a post
    for REP's voice (off by default). The lines each format takes are at the top of `scripts/formats/build.py`.

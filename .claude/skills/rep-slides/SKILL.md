@@ -11,7 +11,7 @@ Syntax: CLAUDE.md "Slide types and syntax" and README "Slide syntax". Week files
 ## Pick the format (Dec 17, 2026 to Jan 15, 2027: only these three)
 These are the slides. The Reel has its own format on top (owner, Dec 30 2026): pick it at the same time with rep-motion, because it
 sets how many lifts go and stay.
-- **The Cut** (4 a week): one muscle (or one whole plan, e.g. "Your January plan has 4 lifts too many"; owner, Dec 28 2026), the usual exercises, REP deletes most of them. `[cover]` hero, 1-2 `[cut]` deleted, 1-2 `[cut]`
+- **The Cut** (8 a week from Jan 4, 2027; the owner calls it a deletion): one muscle (or one whole plan, e.g. "Your January plan has 4 lifts too many"; owner, Dec 28 2026), the usual exercises, REP deletes most of them. `[cover]` hero, 1-2 `[cut]` deleted, 1-2 `[cut]`
   kept, one `[sheet]` with how to run it, `[cta]` hero. The number on the cover must equal the exercises deleted.
   Cut standard (owner, Dec 20 2026):
   1. Max 6 slides.
@@ -20,12 +20,12 @@ sets how many lifts go and stay.
      Dec 20 comment question).
   4. The `[cta]` is the same ask, teasing the next post: `headline: Next: I delete 4 of your **triceps lifts.**`,
      `body: Follow before your next arm day.`, `action: Follow`.
-  5. A Cut that keeps only 1 lift gets a `pick-one` Reel.
+  5. A Cut that keeps only 1 lift gets a `pick-one` Reel. (Reel limits never apply to a day's 2nd post: it's TikTok only.)
   6. A `[cut]` with 1 item fills its card with REP and the stamp lands on him (renderer). Prefer 2 items per `[cut]` anyway.
-- **The Sheet** (2 a week): `[cover]`, a short rules `[sheet]` (slide 2: the why behind the cover's number, with one stamped row),
+- **The Sheet** (4 a week): `[cover]`, a short rules `[sheet]` (slide 2: the why behind the cover's number, with one stamped row),
   then the complete workout on one `[sheet]` second-to-last, then `[cta]` (owner, Dec 27 2026: the workout comes last so people
   keep scrolling). Ask: follow (10/10 call to action).
-- **The Audit** (1 a week, Sunday): REP stamps a whole workout line by line in a `[sheet]` (`- Barbell bench, 5 sets: DELETED`), one
+- **The Audit** (2 a week, one on Sunday): REP stamps a whole workout line by line in a `[sheet]` (`- Barbell bench, 5 sets: DELETED`), one
   deadpan `[explainer]` line, then what's left. Exactly 2 lines are DELETED, so it fits a `pick-two` Reel. Use a follower's comment when there is one; otherwise a "classic" made-up
   workout, never passed off as a real person's. Number them (#1, #2 ...). Ask: follow (10/10 call to action).
 - Not in this period: supplement posts, brand intros, general motivation, quizzes, standalone rules posts. Fold a rule into
@@ -50,7 +50,7 @@ text, cut the line. `[cut]` reasons 8 words or fewer.
 
 ## Writing each point
 - Informative AND polarizing: about 3 punchy lines per point, not one flat sentence. Take a side.
-- Take REP's side from what he already published (rep-voice "Full auto"). Ask the owner only when they asked to be asked.
+- Take REP's side from what he already published (rep-voice "Full auto"). Ask the owner the topic, hook and info first (rep-voice "Ask first").
 - One idea per slide. Headlines 3-7 words with an `**orange**` run on the key words. Body about 25 words max.
 - Tier reasons about 8 words; with 3 items per tier shorter still. Don't repeat a word across items on one slide.
 - Concrete numbers, pounds not kg, no jargon a newcomer wouldn't get, no hedge words.

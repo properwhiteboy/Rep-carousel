@@ -171,6 +171,45 @@ action: Follow
 fit: hero
 image: rep-side-pose
 
+=== THU | push-day-wrong-exercises ===
+[cover]
+title: You're training push day with
+accent: the wrong exercises.
+sub: (dips didn't make it)
+fit: hero
+image: rep-shoves-dip-bars
+---
+[cut]
+verdict: deleted
+headline: Old favorites. **Both gone.**
+- Dips: Hard to add 5 lb each week
+- Overhead press: Your balance quits first
+image: dips, overhead-press
+---
+[cut]
+verdict: kept
+headline: Machines **stay**
+- Machine dips: Same push. Now you can add 5 lb.
+image: seated-dip-machine
+---
+[sheet]
+label: The right push day
+headline: 6 lifts. **12 sets.**
+- Incline DB press: 2 x 6-10
+- Cable fly: 2 x 6-10
+- Machine shoulder press: 2 x 6-10
+- Lateral raise: 2 x 6-10
+- Machine dips: 2 x 6-10
+- Overhead extension: 2 x 6-10
+ask: Next: your whole leg day **in 10 sets, on one slide.** Follow before your next leg day.
+---
+[cta]
+headline: Next: your whole leg day | **in 10 sets, on one slide.**
+body: Follow before your next leg day.
+action: Follow
+fit: hero
+image: arms-cover
+
 === FRI | leg-day-ten-sets ===
 [cover]
 title: Your leg day has 15 sets too many.
@@ -204,6 +243,51 @@ body: Challenge starts Jan 4. | Follow and comment "IN."
 action: Follow + comment "IN"
 fit: hero
 image: rep-two-fingers-box
+
+=== FRI | building-workout-wrong-exercises ===
+[cover]
+title: You're building your workout with
+accent: the wrong exercises.
+sub: (4 questions find them)
+fit: hero
+image: rep-crosses-out-list
+---
+[cut]
+verdict: deleted
+headline: Wrong lifts. **Deleted.**
+- Push-up: Hard to add 5 lb each week
+- Barbell row: Your lower back quits first
+image: push-up, barbell-bent-over-row
+---
+[cut]
+verdict: deleted
+headline: Same job **twice**
+- Straight-arm pulldown: You already did lat pulldowns
+image: straight-arm-pulldown
+---
+[cut]
+verdict: kept
+headline: These 2 **pass**
+- Lat pulldown: Pick the weight. Add 5 lb.
+- Incline DB press: Your chest gives out first. Good.
+image: lat-pulldown, incline-db-press
+---
+[sheet]
+label: The checklist
+headline: Check **every lift**
+- Can't add weight?: DELETED
+- Something else quits first?: DELETED
+- Same job twice?: DELETED
+- You hate doing it?: SWAP IT
+- None of these?: KEPT
+ask: Next: I delete 4 of your **chest lifts.** Follow before your next chest day.
+---
+[cta]
+headline: Next: I delete 4 of your **chest lifts.**
+body: Follow before | your next chest day.
+action: Follow
+fit: hero
+image: rep-thumbs-up
 
 === SAT | chest-four-too-many ===
 [cover]
@@ -252,6 +336,46 @@ action: Follow
 fit: hero
 image: rep-thumbs-up
 
+=== SAT | hamstrings-two-too-many ===
+[cover]
+title: Your hamstring day has 2 exercises too many.
+accent: Lying curls go first.
+sub: (only 2 survive)
+fit: hero
+image: rep-tapes-off-leg-curl
+---
+[cut]
+verdict: deleted
+headline: Popular lifts. | **Both deleted.**
+- Lying leg curl: Hips straight. Less stretch.
+- Good morning: Your lower back quits first
+image: lying-leg-curl, good-morning
+---
+[cut]
+verdict: kept
+headline: Only these 2 **stay**
+- Seated leg curl: Hips bent. Bigger stretch.
+- Romanian deadlift: Stops at your shins. Hamstrings do the work.
+image: seated-leg-curl, romanian-deadlift
+---
+[sheet]
+label: How to run it
+headline: 4 sets. **Hamstrings done.**
+- Seated leg curl: 2 x 6-10
+- Romanian deadlift: 2 x 6-10
+- Reps left in the tank: 0-1
+- Rest: 2-3 min
+- Every week: 2 times
+- Hit 10 on both sets: Add weight
+ask: Next: I audit a 6-day plan **and delete 2 days.** Follow before your next workout.
+---
+[cta]
+headline: Next: I audit a 6-day plan | **and delete 2 days.**
+body: Follow before your next workout.
+action: Follow
+fit: hero
+image: rep-one-finger
+
 === SUN | six-day-plan-audit ===
 [cover]
 title: Your 6-day plan has 2 days too many.
@@ -292,3 +416,41 @@ body: Finish 8 weeks, get a free program. | Follow and comment "IN."
 action: Follow + comment "IN"
 fit: hero
 image: rep-clipboard
+
+=== SUN | you-keep-quitting ===
+[cover]
+title: Your program isn't broken.
+accent: You keep quitting it.
+sub: (week 3 is where it dies)
+fit: hero
+image: rep-program-pile
+---
+[sheet]
+label: Why it dies at week 3
+headline: New lifts **reset you**
+- New lift: Weeks to learn
+- New program: Learn it all again
+- Same lifts: Real progress
+- New program at week 3: DELETED
+---
+[explainer]
+headline: Log it. | **Are you really going up?**
+corner: center
+image: rep-add-plate
+---
+[sheet]
+label: Run this
+headline: One program. **8 weeks.**
+- Lifts: Same ones
+- Every set: Write it down
+- Every week: Beat 1 number
+- Hit 10 on both sets: Add weight
+- After 8 weeks: Change what stalled
+ask: Next: your whole upper day **on one slide.** Follow before your next upper day.
+---
+[cta]
+headline: Next: your whole upper day | **on one slide.**
+body: Follow before | your next upper day.
+action: Follow
+fit: hero
+image: rep-thumbs-up

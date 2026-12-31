@@ -9,7 +9,10 @@
 // cover 2 s, CTA 2.5 s, other slides 3 s, no audio). Per week: manifest.json with public Pages URLs,
 // and missing.txt when a post was skipped because an "image:" name is not in library/.
 // Env: PAGES_BASE_URL (default https://properwhiteboy.github.io/Rep-carousel/), REP_FORCE=1 (re-render every post),
-// REP_ONLY=MON[,TUE] (only these days; the others keep their files).
+// REP_ONLY=MON[,TUE2] (only these posts; the others keep their files. TUE2 = Tuesday's 2nd post).
+//
+// Two posts on one day: two headers with the same day, in posting order, two at most. The 2nd is TikTok only: slides
+// and the TikTok caption, no video.mp4 and no Reel, "tiktokOnly": true in the manifest.
 //
 // Only posts whose inputs changed are re-rendered: each manifest entry carries "hash", a SHA-256 of the post's
 // text, its voice.md block, the library files it names, the renderer code and fonts, and the Pages URL. A post
@@ -32,10 +35,17 @@ const DURATION = { cover: 2, cta: 2.5 };
 const DURATION_DEFAULT = 3;
 const GH = !!process.env.GITHUB_ACTIONS;
 const FORCE = !!process.env.REP_FORCE;
-// REP_ONLY=MON,TUE: touch only these days; every other post keeps its previous files and entry (used by /fix).
+// REP_ONLY=MON,TUE2: touch only these posts; every other post keeps its previous files and entry (used by /fix).
 const ONLY = (process.env.REP_ONLY || '').toUpperCase().split(/[\s,]+/).filter(Boolean);
-// Everything that changes how a post renders. A change to any of these re-renders every post once.
+// Everything that changes how a post renders. A change to app.js, index.html or fonts/ re-renders every post once.
+// The two scripts count with a fixed value (their hash on Dec 30, 2026, before two posts a day), so an edit that doesn't
+// change the pictures or Reels leaves the older weeks alone (owner). When an edit does have to re-render everything,
+// change the value here, e.g. to 'v2'.
 const CODE_FILES = ['app.js', 'index.html', 'scripts/render-week.js', 'scripts/animated-reel.py'];
+const CODE_PINS = {
+  'scripts/render-week.js': 'c65904ac8e4483802dc6a840190767c89ffc86829170b2fc8abb4ef257faf08d',
+  'scripts/animated-reel.py': 'ed14c4d257d865ad547d61994d2e99dd5fe80138b963f8c65c6a2541a068bbef',
+};
 
 const note = (kind, msg) => console.log(GH ? `::${kind}::${msg}` : `${kind.toUpperCase()}: ${msg}`);
 const pad = (n) => String(n).padStart(2, '0');
@@ -70,7 +80,7 @@ let CODE_HASH = null;
 function codeHash() {
   if (CODE_HASH) return CODE_HASH;
   const fonts = fs.readdirSync(path.join(ROOT, 'fonts')).sort().map((f) => path.join('fonts', f));
-  CODE_HASH = sha(BASE, ...[...CODE_FILES, ...fonts].map((f) => f + ':' + sha(fs.readFileSync(path.join(ROOT, f)))));
+  CODE_HASH = sha(BASE, ...[...CODE_FILES, ...fonts].map((f) => f + ':' + (CODE_PINS[f] || sha(fs.readFileSync(path.join(ROOT, f))))));
   return CODE_HASH;
 }
 
@@ -103,9 +113,9 @@ function sideBlocks(file) {
   return out;
 }
 
-function postHash(p, voice) {
+function postHash(p, voice, second) {
   const imgs = imageNames(p.src).map((n) => { const f = libFile(n); return n + ':' + (f ? sha(fs.readFileSync(f)) : 'missing'); });
-  return sha(codeHash(), p.src.trim(), voice || '', ...imgs);
+  return sha(codeHash(), p.src.trim(), voice || '', ...imgs, ...(second ? ['tiktok-only'] : []));
 }
 
 function addDays(iso, n) {
@@ -170,16 +180,18 @@ async function renderWeek(page, week) {
 
   const manifest = { week, baseUrl: BASE, posts: [], skipped: [] };
   const missingLines = [];
-  const seen = new Set();
+  const seen = new Set(), perDay = {};
   for (const p of posts) {
     const folder = `${p.day.toLowerCase()}-${p.slug}`;
     const tag = `${week} ${p.day} ${p.slug}`;
     const date = /^\d{4}-\d{2}-\d{2}$/.test(week) ? addDays(week, DAYS.indexOf(p.day)) : null;
     if (seen.has(folder)) { note('error', `${tag}: duplicate post header, skipped.`); manifest.skipped.push({ day: p.day, slug: p.slug, reason: 'duplicate header' }); continue; }
     seen.add(folder);
-    const hash = postHash(p, voice[`${p.day}|${p.slug}`]);
+    const nth = perDay[p.day] = (perDay[p.day] || 0) + 1, second = nth === 2;
+    if (nth > 2) { note('error', `${tag}: post ${nth} on ${p.day}, skipped. Two a day is the max.`); manifest.skipped.push({ day: p.day, slug: p.slug, reason: 'more than two posts on this day' }); continue; }
+    const hash = postHash(p, voice[`${p.day}|${p.slug}`], second);
     const old = prev.posts.find((e) => e.day === p.day && e.slug === p.slug);
-    const other = ONLY.length && !ONLY.includes(p.day);
+    const other = ONLY.length && !ONLY.includes(p.day + (second ? '2' : ''));
     if (old && fs.existsSync(path.join(outDir, folder, 'slide-01.png')) && (other || (!FORCE && old.hash === hash))) {
       manifest.posts.push(old); keep.add(folder); reused++;
       console.log(`${tag}: unchanged, kept`);
@@ -216,9 +228,15 @@ async function renderWeek(page, week) {
       return { n: i + 1, type: s.type, png: url(`slide-${n}.png`), reel: url(`reel-${n}.png`), reelJpg: url(`reel-${n}.jpg`) };
     });
     warnings.slice(errors.length).forEach((w) => note('warning', `${tag}: ${w}`));
+    const base = { day: p.day, date, slug: p.slug, folder: `output/${week}/${folder}/`, hash, slides };
+    if (second) {
+      manifest.posts.push({ ...base, tiktokOnly: true, warnings });
+      console.log(`${tag}: ${slides.length} slides, TikTok only -> output/${week}/${folder}/`);
+      continue;
+    }
     makeVideo(dir, res.slides.map((s) => s.type));
     const seconds = res.slides.reduce((t, s) => t + (DURATION[s.type] || DURATION_DEFAULT), 0);
-    manifest.posts.push({ day: p.day, date, slug: p.slug, folder: `output/${week}/${folder}/`, hash, slides, video: url('video.mp4'), videoSeconds: seconds, warnings });
+    manifest.posts.push({ ...base, video: url('video.mp4'), videoSeconds: seconds, warnings });
     console.log(`${tag}: ${slides.length} slides, ${seconds}s video -> output/${week}/${folder}/`);
   }
   // folders of posts that were removed, renamed or are now skipped

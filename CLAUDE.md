@@ -16,11 +16,11 @@ Reel video. Everything runs in the browser; there is no backend and no build ste
   `rep-weekly-workflow` (files, flow, which week a command means, local render), `rep-motion` (the five new Reel formats: which fits
   which post, how they move, look and sound; load it whenever a Reel is written or changed), `reel-review` (scores the finished
   video out of 100; `/ship` can't merge a Reel under 90).
-- Slash commands (also skills): `/week <monday>`, `/post <day>`, `/fix <day> <what>`, `/caption <day>`, `/ship <monday>`,
+- Slash commands (also skills; `<day> 2` = that day's 2nd post): `/week <monday>`, `/post <day> [2]`, `/fix <day> [2] <what>`, `/caption <day> [2]`, `/ship <monday>`,
   `/hook-check <day>` (the owner's 7 hook, video, carousel and call-to-action checks, verdict per check),
   `/check <monday> [--after-ship]` (independent subagent checks every post against every skill plus numbers, endings,
   contradictions, images and privacy; `/week` can't say done and `/ship` can't merge until every check passes).
-- Full auto (owner, Dec 30 2026): `/week`, `/post`, `/fix` and `/caption` don't ask the owner anything; limits in `rep-voice`.
+- Ask first (owner, Dec 30 2026): every new post's topic, hook and info come from the owner (`rep-voice` "Ask first"). The rest of `/week`, `/post`, `/fix` and `/caption` runs on full auto.
   Merging stays the owner's: only `/ship`, typed by them, does it.
 - When something does need the owner, ask as tappable multiple choice (AskUserQuestion; if it's unavailable or denied, numbered text
   options they can answer in one line). Direct, no fluff, pounds never kg, never call them a beginner.
@@ -165,7 +165,9 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   a name missing from it falls back to `library/<name>.png`. Used (any slide type with image slots; names fill
   `SLOT_DEFS` order, comma-separated). Parsed in `parse` (`COMMON_KEYS`, `LIB_NAME`); the editor loads them via
   `loadLibNames`, and a slot picked in the editor wins (`slotEntry`).
-- `weeks/<monday>.txt`: posts under `=== MON | slug ===` headers.
+- `weeks/<monday>.txt`: posts under `=== MON | slug ===` headers. Two headers with the same day = two posts, in posting order, two at most.
+  The 2nd is TikTok only (`tiktokOnly: true` in the manifest): slides, TikTok JPGs and the TikTok caption; no `video.mp4`, Reel, cover.jpg, voice or
+  Instagram caption, and no warnings about them. `REP_ONLY=THU2` names it. Rules: `rep-weekly-workflow` "Two posts a day".
 - `scripts/render-week.js`: serves the repo, opens `index.html` in Playwright and calls
   `window.repAutomation.buildPost(src)` (section "Automation" in `app.js`: same `renderSlide` / `reelCanvas` as the
   exports, no logo). Writes `output/<week>/<day>-<slug>/slide-NN.png`, `reel-NN.png`, `reel-NN.jpg` (same 9:16 slide as a
@@ -199,7 +201,7 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   Reels stretch and squeeze themselves: each template returns `holds` (moments that can wait), so reading time and voice fit under 25 s.
   `review.py <monday> [DAYS]` scores the finished videos (reel-review; needs `rapidocr-onnxruntime` and `pyspellchecker`); exit 1 under 90.
   `tests/` has each format with 4, 6 and 8 lifts. Outside the render hash of older weeks: edit this folder, not `app.js`,
-  `index.html`, the two render scripts or `fonts/` (those re-render every older week).
+  `index.html` or `fonts/` (those re-render every older week). An edit to `build.py` re-films every new-format Reel.
 - Voiceover: `weeks/<monday>.voice.md` (same `=== DAY | slug ===` headers; lines `hook:`, one per tier letter, `end:`)
   makes the same script also write `reel-voiced.mp4` (manifest `voicedVideo` / `voicedSeconds`): Kokoro TTS, owner's
   voice pick "Deep 3" = 70% am_puck + 30% am_fenrir, speed 1.15, pitch x0.93. Each line starts 0.1 s into its scene and a
@@ -222,7 +224,8 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   Story Reel headlines and asks (`head_lines`, end scene included) are balanced too (`rich_wrap_balanced`, owner, Dec 28 2026):
   no lone last word.
 - Incremental renders: `render-week.js` stores a per-post `hash` (post text, its voice.md block, the library files it
-  names, `app.js`, `index.html`, both render scripts, `fonts/`, the Pages URL) and keeps a post's files and manifest entry
+  names, `app.js`, `index.html`, `fonts/`, the Pages URL and a fixed value per render script, `CODE_PINS`: change it only when an
+  edit to that script has to re-render every week) and keeps a post's files and manifest entry
   when the hash matches; `animated-reel.py` skips posts whose `reelHash` equals `hash` (and that have reel-final.mp4 and
   cover.jpg). Captions are outside the hash and rewritten every run. `REP_FORCE=1` re-renders everything. The workflow
   therefore passes every week (or the one chosen on manual runs).
@@ -239,9 +242,14 @@ Use the in-page `ask()` dialog, never `confirm()`/`alert()` (blocked in sandboxe
   `library/`); file URLs are built from the manifest `folder` so local testing works. Private data (schedule, posted
   marks, analytics) only from the PRIVATE repo `rep-data` via the GitHub API with `rep.ghToken`; never cached in
   localStorage (only the token and pending edits are).
+- Two posts on one day (owner, Dec 30 2026): two headers with the same day in the week file, file order = posting order, two at
+  most. The 2nd is TikTok only (slides + TikTok caption). The 1st keeps the day's old links and keys; the 2nd uses
+  `#/post/<monday>/<DAY>/2`, `#/edit/<monday>/<DAY>/2` and `posts.<DAY>2` in the schedule file. Suggested TikTok times are 5+ hours
+  apart, the 2nd in the evening. One-post days must stay exactly as they were.
 - Status per day: draft (in the week file, not rendered) → rendering (an edit's PR merged, CI running; tracked in
   localStorage `rep.master.pending` and polled: Actions run for the merge sha, then the live manifest's `hash`) →
-  rendered → scheduled (a time in `rep-data/schedule/<monday>.json`) → posted (every scheduled platform marked posted).
+  rendered → scheduled (a time in `rep-data/schedule/<monday>.json`) → posted (every scheduled platform marked posted; with no
+  saved time, every platform of the post, and "Posted on TikTok" when only one is).
 - Edits: per-line fields of the post block (other lines untouched; an emptied field or bullet is removed), or the whole
   block as text; voice block; caption sections. Saved as one commit on a `master-edit/*` branch, PR, squash merge, branch
   deleted. Merging is the owner's tap ("Save & render").

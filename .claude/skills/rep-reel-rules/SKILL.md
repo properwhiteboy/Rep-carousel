@@ -5,7 +5,7 @@ description: Rules for @repexplains voice blocks (weeks/<monday>.voice.md), the 
 
 # Reel rules
 
-**Every post from Dec 30, 2026 gets a new-format Reel (rep-motion), silent unless its `.reels.md` entry says `reel-voice: on`.**
+**A day's 2nd post is TikTok only: no Reel and no voice block. Every other post from Dec 30, 2026 gets a new-format Reel (rep-motion), silent unless its `.reels.md` entry says `reel-voice: on`.**
 Its voice.md block is one line, `voice: off`: the new Reel makes its own voice lines from the words on screen, so none are written.
 Everything below about voice lines and scenes is for the old Reels, which a post without a `.reels.md` entry still gets.
 
